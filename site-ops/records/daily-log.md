@@ -143,3 +143,9 @@
 - 新しいページ: sukinobi fortnite-child-account が3日で表示23・クリック1・平均6.8位。okurinochizu の読者に /facilities/sumiregaoka-seien/ への検索流入（安中市から、2ページ・140秒）。
 - Google の取得: game-english-guide と minecraft-english-vs-coding は Dots の依頼が受理され 11/27 に取得。yodakubo-saijo は公開当日に登録。iphone-family-link は「取得済み・未登録」。
 - 実際の読者（11/26 以降）: sukinobi 検索4人（うち3人が fortnite-child-account）、okurinochizu 検索4人（上田市2・すみれケ丘聖苑1・立科町1）。送客は0。
+
+## 2026-11-29（日）日次（点検と計測のみ）
+- 点検: 異常なし。11/26 の表示 sukinobi 187・クリック0、okurinochizu 73（過去最多）・クリック2。直近7日 1,323 / 369。
+- okurinochizu の2クリックは斎場ページ（sakudaira-saijo 表示10・1クリック・9.2位、sumiregaoka-seien 表示4・1クリック・8位）。
+- sukinobi の検索からの読者（11/27 以降）: 13人。fortnite-child-account が5人で最多。送客は0。
+- iphone-family-link は 11/27 取得で登録済み。
