@@ -30,7 +30,6 @@
 軸は斎場の名前と「市名＋手続き」。全国向けの広い語は増やさない。候補が尽きたら既存ページの加筆・修正に切り替える。
 - 斎場ページどうしのリンク: 大星斎場と依田窪斎場は互いに触れているが、検証スクリプトが斎場ページ間の本文リンクを禁じているのでリンクしていない。次に斎場ページを直すとき、検証の例外と README の1行を足してリンクする
 - 大星斎場・依田窪斎場の補強: 広域連合のサイトが読めたら、火葬の開始時刻・友引の扱い・待合室・道順・ペット火葬の料金を公式の記載で足す(事実の追加なので14日ルールの例外)
-- 上田市の葬祭費(サジェスト「上田市 葬祭費の支給」) ← 11/30
 - 佐久市の葬祭費 ← 12/01
 - 上田市の死亡届(届け先・時間外・必要なもの) ← 12/02
 - 佐久市の死亡届 ← 12/03
@@ -66,7 +65,7 @@
 - 11/25(水) sukinobi: ロブロックスの時間制限(新規) → 公開済み /articles/roblox-time-limit（4d4924b・5d4963f）／okurinochizu: すみれケ丘聖苑に入れ替え → 公開済み /facilities/sumiregaoka-seien/（ac4781c）
 - 11/26(木) sukinobi: minecraft-english-vs-coding を「マイクラ英会話（小学生・オンライン）の選び方」に作り直す／okurinochizu: かぶら聖苑 → 両方とも公開済み（sukinobi 0f6510f・7491173、okurinochizu c4a87ec）
 - 11/27(金) sukinobi: iPhone とファミリーリンク(新規) → 公開済み /articles/iphone-family-link（ffa05ca）／okurinochizu: 依田窪斎場 → 公開済み /facilities/yodakubo-saijo/（22bf464）
-- 11/30(月) 週次（記録は 2026-11-30-weekly.md）: smartphone-parental-controls のタイトル短縮とリンク追加（8a5d2ae）。新規 sukinobi: PS5 のペアレンタルコントロールの解除 → 公開済み /articles/ps5-parental-controls-remove（07c0eb2）／okurinochizu: 上田市の葬祭費
+- 11/30(月) 週次（記録は 2026-11-30-weekly.md）: smartphone-parental-controls のタイトル短縮とリンク追加（8a5d2ae）。新規 sukinobi: PS5 のペアレンタルコントロールの解除 → 公開済み /articles/ps5-parental-controls-remove（07c0eb2）／okurinochizu: 上田市の葬祭費 → 公開済み /guides/ueda-funeral-benefit/（101990f）。市ごとの手続きのページは guides に regions 1件で足す（手順は okurinochizu の README「市町村ごとの手続きの記事」）
 - 12/01(火) 月次。sukinobi: Switch のみまもり設定はアカウントごとにできるか／okurinochizu: 佐久市の葬祭費
 - 12/02(水) sukinobi: フォートナイト英会話（小学生）／okurinochizu: 上田市の死亡届
 - 12/03(木) sukinobi: YouTube Kids は何歳まで／okurinochizu: 佐久市の死亡届

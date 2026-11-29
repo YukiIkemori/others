@@ -149,3 +149,9 @@
 - okurinochizu の2クリックは斎場ページ（sakudaira-saijo 表示10・1クリック・9.2位、sumiregaoka-seien 表示4・1クリック・8位）。
 - sukinobi の検索からの読者（11/27 以降）: 13人。fortnite-child-account が5人で最多。送客は0。
 - iphone-family-link は 11/27 取得で登録済み。
+
+## 2026-11-30（月）日次・週次
+- 点検: 異常なし。11/27 の表示 sukinobi 347（過去最多）・クリック3、okurinochizu 55・クリック2。直近7日 1,567 / 405。週次の数字と判定は 2026-11-30-weekly.md。
+- 公開: sukinobi「PS5のペアレンタルコントロールの解除方法は？解除できないときと年齢制限」/articles/ps5-parental-controls-remove。根拠: GSC「ps5 ペアレンタルコントロール 解除」10〜11位、サジェスト 解除方法・解除できない。
+- 公開: okurinochizu「上田市の葬祭費｜支給額50,000円・申請の窓口・必要なもの・期限」/guides/ueda-funeral-benefit/。根拠: サジェスト 上田市 葬祭費の支給。市ごとの手続きページの型（検証とテスト）も追加。
+- 週次の調整: sukinobi smartphone-parental-controls のタイトル短縮とリンク追加。Dots に登録リクエスト1件を依頼。
