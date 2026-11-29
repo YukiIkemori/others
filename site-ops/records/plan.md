@@ -10,10 +10,11 @@
 軸は「ゲーム名＋困りごと」の狭い語(検索語の実績とサジェストの両方がある語)。週2本は英語に近い語。
 - fortnite-child-account の補強: Epic の表示名の変更手順と回数、紐付けの解除の条件は、Epic のヘルプセンターが自動取得を拒否するため未確認のまま公開した。公式の記載を確かめられたら加筆する。12/06 以降に fortnite-parental-controls から新記事へリンクを足す
 - フォートナイト 保護者のメールアドレス(変更・入力できない) ※fortnite-parental-controls と重なるため、12/06 以降に独立させるか加筆かを決める
-- PS5 ペアレンタルコントロールの解除(解除方法・解除できない)
-- Switch のみまもり設定はアカウントごとにできるか
+- Switch のみまもり設定はアカウントごとにできるか ← 12/01。GSC「switch 見守り アカウントごと」10位
+- フォートナイト英会話(小学生) ← 12/02。サジェスト フォートナイト 英会話 小学生・比較
+- YouTube Kids は何歳まで(小学生の制限) ← 12/03。GSC「youtubeキッズ 何歳まで」9.7位、「youtube 小学生 制限」9.5位
+- PS5 の時間制限(あそぶ時間の設定・解除) ← 12/04。GSC「ps5 時間制限」8表示・37.5位
 - Netflix で子供に英語を見せる設定(音声・字幕・キッズプロフィール)。「netflix 子供 英語 おすすめ」は作品の推薦になるので、公式に確かめられる設定の話に限る
-- フォートナイト英会話(小学生)
 - ゲームを使うオンライン英会話・少人数レッスンの選び方
 - ゲームばかりの小学生、好きを学びにつなぐには
 - ゲームで英語は覚えられるか(効果と方法)
@@ -28,7 +29,6 @@
 ## okurinochizu の候補(平日毎日1本。上から。出したら消す)
 軸は斎場の名前と「市名＋手続き」。全国向けの広い語は増やさない。候補が尽きたら既存ページの加筆・修正に切り替える。
 - 斎場ページどうしのリンク: 大星斎場と依田窪斎場は互いに触れているが、検証スクリプトが斎場ページ間の本文リンクを禁じているのでリンクしていない。次に斎場ページを直すとき、検証の例外と README の1行を足してリンクする
-- smartphone-parental-controls から iphone-family-link へのリンク: Google の取得（最終 11/14）から14日後の 11/28 以降に足す。Chrome の制限は Google のページによって説明が分かれるので、その点も新記事に合わせる
 - 大星斎場・依田窪斎場の補強: 広域連合のサイトが読めたら、火葬の開始時刻・友引の扱い・待合室・道順・ペット火葬の料金を公式の記載で足す(事実の追加なので14日ルールの例外)
 - 上田市の葬祭費(サジェスト「上田市 葬祭費の支給」) ← 11/30
 - 佐久市の葬祭費 ← 12/01
@@ -45,7 +45,7 @@
 
 ## 触らないページ（Google の再取得待ち。URL検査で取得日が編集日より後になったら解除）
 - okurinochizu: /regions/komoro/ /regions/tomi/ /regions/sakuho/（11/09） /regions/koumi/（11/10） /regions/nagawa/（11/11） /regions/aoki/（11/13）
-- sukinobi: smartphone-parental-controls（11/14）
+- sukinobi: smartphone-parental-controls（11/14。11/30 にタイトル調整）
 
 ## Google が変更後の版を読んだページ（この日から14日は効果を見る。次に触れるのは下の日付以降）
 - 11/20〜21 取得 → 12/05 以降: okurinochizu /guides/hospital-transport/（未登録→登録済み） /regions/annaka/ /regions/saku/ /regions/ueda/ /regions/tomioka/ /guides/funeral-benefit/ /guides/chief-mourner/、sukinobi youtube-parental-controls（未登録→登録済み） roblox-parental-controls switch-parental-controls
@@ -57,7 +57,7 @@
 
 ## タイトル・見出しの調整の記録（1ページ1回。同じページは14日あける）
 - 11/23: sukinobi ps5-parental-controls、switch2-parental-controls（タイトル短縮）／okurinochizu karuizawa（家族葬の節とタイトル）
-- 次の週次(11/30)の候補: sukinobi switch-parental-controls・roblox-parental-controls（表示30前後。語がまとまっていれば）
+- 11/30: sukinobi smartphone-parental-controls（タイトル短縮、iphone-family-link へのリンク）。okurinochizu は対象なし
 
 ## 予定（日付は JST の朝の日次で実行。該当が無い日は点検と計測だけ）
 - 11/23(月) sukinobi: フォートナイトの子供アカウント(新規) → 公開済み /articles/fortnite-child-account（7e5ed8b）
@@ -66,11 +66,13 @@
 - 11/25(水) sukinobi: ロブロックスの時間制限(新規) → 公開済み /articles/roblox-time-limit（4d4924b・5d4963f）／okurinochizu: すみれケ丘聖苑に入れ替え → 公開済み /facilities/sumiregaoka-seien/（ac4781c）
 - 11/26(木) sukinobi: minecraft-english-vs-coding を「マイクラ英会話（小学生・オンライン）の選び方」に作り直す／okurinochizu: かぶら聖苑 → 両方とも公開済み（sukinobi 0f6510f・7491173、okurinochizu c4a87ec）
 - 11/27(金) sukinobi: iPhone とファミリーリンク(新規) → 公開済み /articles/iphone-family-link（ffa05ca）／okurinochizu: 依田窪斎場 → 公開済み /facilities/yodakubo-saijo/（22bf464）
-- 11/30(月) 週次: タイトル・見出しの調整（switch・roblox）。新規は両サイトとも候補リストの上から（okurinochizu: 上田市の葬祭費）
-- 12/01(火) 月次。新規は候補リストの上から（okurinochizu: 佐久市の葬祭費）
-- 12/04(金) okurinochizu: 年末年始の火葬場の休み（2026/27）を公式発表で確かめる（発表が無ければ 12/08 へ）
+- 11/30(月) 週次（記録は 2026-11-30-weekly.md）: smartphone-parental-controls のタイトル短縮とリンク追加（8a5d2ae）。新規 sukinobi: PS5 のペアレンタルコントロールの解除 → 公開済み /articles/ps5-parental-controls-remove（07c0eb2）／okurinochizu: 上田市の葬祭費
+- 12/01(火) 月次。sukinobi: Switch のみまもり設定はアカウントごとにできるか／okurinochizu: 佐久市の葬祭費
+- 12/02(水) sukinobi: フォートナイト英会話（小学生）／okurinochizu: 上田市の死亡届
+- 12/03(木) sukinobi: YouTube Kids は何歳まで／okurinochizu: 佐久市の死亡届
+- 12/04(金) sukinobi: PS5 の時間制限／okurinochizu: 年末年始の火葬場の休み（2026/27）を公式発表で確かめる（発表が無ければ 12/08 へ）
 - 12/05(土)〜12/07(月) 判定: annaka・saku・ueda・tomioka の「家族葬」の節、fortnite の加筆、hospital-transport と youtube の登録後の動き。結果で komoro・miyota・tateshina・tomi への展開を決める
-- 12/07(月) 週次: ps5・switch2 のタイトル調整を判定（11/23 取得）
+- 12/07(月) 週次: ps5・switch2 のタイトル調整を判定（11/23 取得）。調整候補: switch-parental-controls、roblox-parental-controls、fortnite-child-account（「スイッチ 始め方」の語）、okurinochizu ueda
 - 毎月1日: 表示上位5ページの事実を出典で確かめ直す（両サイト）。sukinobi の game-english-guide と minecraft-english-vs-coding の比較表（各9サービスの料金・体験）も毎月公式サイトで確かめ直す
 
 ## ユーザーにお願いしていること
@@ -88,3 +90,4 @@
   - 11/25 の返事: 3件とも受理。同日中に3件とも Google が取得した。依頼は完了。
 - 2026-11-27 の依頼: 作り直した2ページ（sukinobi game-english-guide、minecraft-english-vs-coding）の登録リクエスト。relay のイベント id: 2046fb35-5cb6-4c2e-afb1-096abb7c04d5
   - 11/27 の返事: 2件とも受理。同日（11/27 朝 JST）に2件とも Google が取得した。依頼は完了。
+- 2026-11-30 の依頼: sukinobi smartphone-parental-controls の登録リクエスト1件（週次のタイトル調整後）。返事は `node scripts/claude-relay.mjs inbox` か、送信時の id の thread で確かめる。
