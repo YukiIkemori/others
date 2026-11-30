@@ -1,4 +1,4 @@
-# 公開・作業の計画（2026-11-20 のレビューと 2026-11-23 の週次を受けて。ユーザー承認済み）
+# 公開・作業の計画（2026-11-20 のレビュー、2026-11-23 の週次、2026-12-01 の月次を受けて）
 
 方針(2026-11-22 に再調整、ユーザー指示): 表示を増やしながら、既存記事のタイトルと見出しを検索語に合わせていく。
 - 新しいページ: sukinobi も okurinochizu も平日毎日1本(okurinochizu は 2026-11-23 のユーザー指示で週2本から変更。候補が尽きたら既存ページの加筆・修正に切り替える)。狭くて勝てる語だけ(サジェストと GSC の根拠が必須)。全国向けの広い語は出さない。
@@ -7,40 +7,50 @@
 - 下の日付つきの予定は、その日の1本として優先する。予定の無い平日は、sukinobi の候補リストから1本選ぶ。
 
 ## sukinobi の候補(上から。出したら消す)
-軸は「ゲーム名＋困りごと」の狭い語(検索語の実績とサジェストの両方がある語)。週2本は英語に近い語。
-- fortnite-child-account の補強: Epic の表示名の変更手順と回数、紐付けの解除の条件は、Epic のヘルプセンターが自動取得を拒否するため未確認のまま公開した。公式の記載を確かめられたら加筆する。12/06 以降に fortnite-parental-controls から新記事へリンクを足す
-- フォートナイト 保護者のメールアドレス(変更・入力できない) ※fortnite-parental-controls と重なるため、12/06 以降に独立させるか加筆かを決める
-- Switch のみまもり設定はアカウントごとにできるか ← 12/01。GSC「switch 見守り アカウントごと」10位
-- フォートナイト英会話(小学生) ← 12/02。サジェスト フォートナイト 英会話 小学生・比較
-- YouTube Kids は何歳まで(小学生の制限) ← 12/03。GSC「youtubeキッズ 何歳まで」9.7位、「youtube 小学生 制限」9.5位
-- PS5 の時間制限(あそぶ時間の設定・解除) ← 12/04。GSC「ps5 時間制限」8表示・37.5位
-- Netflix で子供に英語を見せる設定(音声・字幕・キッズプロフィール)。「netflix 子供 英語 おすすめ」は作品の推薦になるので、公式に確かめられる設定の話に限る
-- ゲームを使うオンライン英会話・少人数レッスンの選び方
-- ゲームばかりの小学生、好きを学びにつなぐには
-- ゲームで英語は覚えられるか(効果と方法)
-- 英語のボイスチャットで使う言葉(海外の相手と遊ぶとき)
+12月の軸(2026-12-01 の月次で変更): レッスンを探す語(英会話・習い事)を週3本、「ゲーム名＋困りごと」を週2本。11月は保護者設定の記事から英語の記事へ進んだ読者が0人(検索から58人中)だったので、保護者設定の読者を増やすだけでは送客に届かない。
+- フォートナイト英会話(小学生) ← 12/02。GSC 18〜26位、サジェスト 小学生・比較・口コミ・中学生。比較の形にするなら出資関係の開示(代表の氏名は書かない)
+- eスポーツ・ゲームの習い事(小学生) ← 12/03。afterschool-schedule(表示0)の作り直し。サジェスト eスポーツ 習い事 小学生、ゲーム好き 子供 習い事
+- ゲームで使える英語・ボイスチャットの言葉 ← 12/04。サジェスト ゲームで使える英語 ボイスチャット、ゲームチャット よろしく 英語
+- ロブロックス英会話(小学生・オンライン) ← 12/07。公式にロブロックス対応を明記するサービスが3つ以上あるときだけ比較にする
+- ゲームで英語を覚える(game-english-progress の作り直し。表示0、取得 10/27) ← 12/08
+- PS5 のコミュニケーション機能の制限と解除(「使えません」) ← 12/09。GSC 10表示・9.8位、サジェスト9件
+- フォートナイトのボイスチャットと子供(設定・聞こえない・年齢) ← 12/10。サジェスト7件。fortnite-english とボイスチャットの英語の記事へつなぐ
+- フォートナイトが英語になった・日本語に戻す ← 12/11。サジェスト9件(game-english-settings の見出しで足りるか先に確かめる)
+- PS5 の時間制限(あそぶ時間の設定・解除)。GSC 20表示・9〜36位
 - ロブロックスを英語にする方法・英語で入力できない
-- Switch で遊べる英語のゲーム(子供)
-- eスポーツ・ゲームの習い事(小学生)
-- 英検の面接(2次)と小学生
-- 子供のゲーム課金(勝手に・返金・上限)
-- 保護者設定の狭い語: 「ps5 ペアレンタルコントロール 情報の取得に失敗しました」「switch2 みまもり 反映されない」「マイクラ ペアレンタルコントロールの制限により」
+- PS5 の子供アカウントを大人に変更。GSC 7表示・50位、サジェスト10件
+- マイクラ「保護者による使用制限」のメッセージ。サジェスト10件
+- ロブロックスのチャット制限。サジェスト10件(roblox-english へつなぐ)
+- フォートナイトの年齢制限(解除・間違えた)、子供の課金(制限・返金)、スプラトゥーン3 のボイスチャット、スクリーンタイムを勝手に解除された
+- Switch 2 のみまもり設定が反映されない(12/01 の switch-parental-controls-per-user と重ならない範囲で)
+- Netflix で子供に英語を見せる設定(音声・字幕・キッズプロフィール)
+- 作らないもの: 「YouTube Kids 何歳まで」の独立ページ(既存の youtube-parental-controls が6〜10位。タイトル調整で受ける)、「フォートナイト 保護者のメールアドレス」の独立ページ(fortnite-parental-controls に見出しを足す)、eスピの指名語(料金・評判・退会)や口コミの語
+- fortnite-child-account の補強: Epic の表示名の変更手順と回数、紐付けの解除の条件は未確認のまま。公式の記載を確かめられたら加筆する
+
+## sukinobi の既存ページの調整(日付は Google の取得から14日後)
+- 12/05 以降: youtube-parental-controls のタイトルを「YouTube Kidsは何歳まで？小学生の制限」から始め54字を詰める／roblox-parental-controls を「ロブロックスの保護者コントロール（ペアレンタルコントロール）」から始める／switch-parental-controls の英語へのリンクをコミュニケーションの節へ上げる
+- 12/06 以降: fortnite-parental-controls に「保護者のメールアドレスを入力できない・変更」の見出しを足し、英語へのリンクを75%の位置から保護者の同意の節(約24%)へ上げる
+- 12/07 以降: ps5-parental-controls・switch2-parental-controls の英語へのリンクをコミュニケーションの節へ上げる(タイトル短縮の判定と同時)
+- 12/08 以降: fortnite-child-account のタイトルを「スイッチでの始め方」から始める(GSC「フォートナイト スイッチ 始め方 子供」12表示・8.7位・クリック0)
+- 12/11 以降: game-english-guide に「オンライン」の語、minecraft-english-vs-coding の判定
+- 重なりの監視: 「フォートナイト 子供アカウント」が fortnite-parental-controls 側(14.8位)に出ている／「解除」の語が ps5-parental-controls 側(10〜11位)に出ている。12/14 に新ページへ移ったかを見る
 
 ## okurinochizu の候補(平日毎日1本。上から。出したら消す)
-軸は斎場の名前と「市名＋手続き」。全国向けの広い語は増やさない。候補が尽きたら既存ページの加筆・修正に切り替える。
-- 斎場ページどうしのリンク: 大星斎場と依田窪斎場は互いに触れているが、検証スクリプトが斎場ページ間の本文リンクを禁じているのでリンクしていない。次に斎場ページを直すとき、検証の例外と README の1行を足してリンクする
-- 大星斎場・依田窪斎場の補強: 広域連合のサイトが読めたら、火葬の開始時刻・友引の扱い・待合室・道順・ペット火葬の料金を公式の記載で足す(事実の追加なので14日ルールの例外)
-- 佐久市の葬祭費 ← 12/01
-- 上田市の死亡届(届け先・時間外・必要なもの) ← 12/02
-- 佐久市の死亡届 ← 12/03
-- 年末年始の火葬場の休み 2026/27(5斎場を公式発表で確かめる) ← 12/04
-- 富岡市の死亡届、富岡市の葬祭費、安中市の死亡届、安中市の葬祭費、小諸市の葬祭費(いずれもサジェストあり)
-- 上田市の火葬料金、上田市の直葬(サジェストあり。直葬は公的な費用と手続きだけで書けるか確かめてから)
-- 佐久市の樹木葬・永代供養(サジェストあり。公営の墓地・合葬の公式情報があれば。民間の霊園の紹介になるなら出さない)
-- 旧町村の語(望月・丸子・臼田・松井田の「葬儀場」): 支所の窓口と使う斎場の違いだけでは薄いので保留
-- 作らないもの: so-gi.com の対応地域の外の町村(甘楽町・下仁田町・川上村・南牧村など。サジェストに語が出ない)、「お悔やみ情報」(訃報の一覧を求める語)
-- 町村ページの斎場の説明は、専用ページができたら短くしてリンクで案内する(各ページ Google 取得から14日後)
-- komoro・miyota・tateshina・tomi への「家族葬」の節(12/05 に annaka・saku・ueda・tomioka の結果を見てから)
+12月の軸(2026-12-01 の月次で変更): 「市名＋家族葬・葬儀」と「市名＋火葬場・斎場名」。葬祭費・死亡届の市別ページは止める(11月の28日間、市名＋葬祭費・死亡届の表示が0。葬儀のあとの手続きで、葬儀社を選ぶ場面から遠い。上田市・佐久市の2本を試験として残し、12/14 に表示が10未満なら打ち切り)。新規の候補が少ないので、ユーザーの指示どおり既存ページの加筆・修正を1日1ページの枠に入れる。
+- 年末年始の火葬場の休み 2026/27(5斎場と、市役所の死亡届の年末年始) ← 12/02。サジェスト 火葬場 年末年始、上田市 火葬場 休み。各斎場ページの休業日の行からリンク
+- 上田市の直葬・火葬のみ(公的な費用と手続きだけで書けるとき) ← 12/03。サジェスト 上田市 直葬
+- ueda の H1・見出しに「葬儀・家族葬」を入れる(加筆・修正) ← 12/04(取得 11/20 から14日)。GSC「上田市 葬儀」22表示・19.4位
+- komoro に「家族葬」の節(短く。斎場ページへリンク) ← 12/07(12/05 の判定のあと)。GSC「小諸市 家族葬」6表示・35位
+- tomi に「家族葬」の節 ← 12/08。サジェスト 東御市 家族葬・葬儀場
+- sakudaira-saijo に「予約・駐車場(車の台数)」の加筆 ← 12/09(取得 11/23 から14日)。GSC 19表示・11.3位
+- miyota の「火葬場」の語の調整 ← 12/10(取得 11/23 から14日)。GSC「北佐久郡御代田町 火葬場」14表示・18位・1クリック
+- oboshi-saijo に「上田市の火葬場」の語と ueda からのリンク ← 12/11。GSC「上田市 火葬場・斎場」21表示・12〜17位
+- saku: 「佐久市 家族葬・葬儀」が表示0。先に検索結果を確かめてから直す
+- kabura-seien・tomioka: 「富岡市 葬儀場」(サジェスト)。「富岡市 家族葬」は送客先の so-gi.com の富岡ページと同じ語を争うので、順位を追わない
+- /facilities/ の説明文: 5斎場の名前で始めない形に直す(他県の斎場名で表示されている。優先度は低い)
+- 斎場ページどうしのリンク: 検証スクリプトの例外と README の1行を足して、大星斎場と依田窪斎場を相互にリンクする
+- 大星斎場・依田窪斎場の補強: 広域連合のサイトが読めたら、火葬の開始時刻・友引の扱い・待合室・道順・ペット火葬の料金を足す
+- 作らないもの: 葬祭費・死亡届の市別ページの続き(上の理由)、so-gi.com の対応地域の外の町村、「お悔やみ情報」、ペット火葬の独立ページ、「上田公益社」など事業者名の語、旧町村の語、miyota・tateshina への「家族葬」の節(ホールが無く需要も小さい)
 
 ## 触らないページ（Google の再取得待ち。URL検査で取得日が編集日より後になったら解除）
 - okurinochizu: /regions/komoro/ /regions/tomi/ /regions/sakuho/（11/09） /regions/koumi/（11/10） /regions/nagawa/（11/11） /regions/aoki/（11/13）
@@ -58,20 +68,18 @@
 - 11/23: sukinobi ps5-parental-controls、switch2-parental-controls（タイトル短縮）／okurinochizu karuizawa（家族葬の節とタイトル）
 - 11/30: sukinobi smartphone-parental-controls（タイトル短縮、iphone-family-link へのリンク）。okurinochizu は対象なし
 
-## 予定（日付は JST の朝の日次で実行。該当が無い日は点検と計測だけ）
-- 11/23(月) sukinobi: フォートナイトの子供アカウント(新規) → 公開済み /articles/fortnite-child-account（7e5ed8b）
-- 11/23(月) okurinochizu: 佐久平斎場の専用ページ(新規。/facilities/ の型も作る) → 公開済み /facilities/sakudaira-saijo/（a843356）。次の斎場は content.json の facilities に1件足す（手順は okurinochizu の README）。佐久平斎場を使う7地域のページには、本文の外に斎場ページへのリンク欄が付いた
-- 11/24(火) sukinobi: game-english-guide を「ゲーム英会話の選び方・比較（子供）」として作り直す（複数サービスを中立に並べる。ページ内に出資関係の開示。Discord の年齢の扱いは「各サービスに確認」と書く）／okurinochizu: 大星斎場 → 両方とも公開済み（sukinobi e205f76・9057dae、okurinochizu 006b86c）
-- 11/25(水) sukinobi: ロブロックスの時間制限(新規) → 公開済み /articles/roblox-time-limit（4d4924b・5d4963f）／okurinochizu: すみれケ丘聖苑に入れ替え → 公開済み /facilities/sumiregaoka-seien/（ac4781c）
-- 11/26(木) sukinobi: minecraft-english-vs-coding を「マイクラ英会話（小学生・オンライン）の選び方」に作り直す／okurinochizu: かぶら聖苑 → 両方とも公開済み（sukinobi 0f6510f・7491173、okurinochizu c4a87ec）
-- 11/27(金) sukinobi: iPhone とファミリーリンク(新規) → 公開済み /articles/iphone-family-link（ffa05ca）／okurinochizu: 依田窪斎場 → 公開済み /facilities/yodakubo-saijo/（22bf464）
-- 11/30(月) 週次（記録は 2026-11-30-weekly.md）: smartphone-parental-controls のタイトル短縮とリンク追加（8a5d2ae）。新規 sukinobi: PS5 のペアレンタルコントロールの解除 → 公開済み /articles/ps5-parental-controls-remove（07c0eb2）／okurinochizu: 上田市の葬祭費 → 公開済み /guides/ueda-funeral-benefit/（101990f）。市ごとの手続きのページは guides に regions 1件で足す（手順は okurinochizu の README「市町村ごとの手続きの記事」）
-- 12/01(火) 月次。sukinobi: Switch のみまもり設定はアカウントごとにできるか／okurinochizu: 佐久市の葬祭費
-- 12/02(水) sukinobi: フォートナイト英会話（小学生）／okurinochizu: 上田市の死亡届
-- 12/03(木) sukinobi: YouTube Kids は何歳まで／okurinochizu: 佐久市の死亡届
-- 12/04(金) sukinobi: PS5 の時間制限／okurinochizu: 年末年始の火葬場の休み（2026/27）を公式発表で確かめる（発表が無ければ 12/08 へ）
-- 12/05(土)〜12/07(月) 判定: annaka・saku・ueda・tomioka の「家族葬」の節、fortnite の加筆、hospital-transport と youtube の登録後の動き。結果で komoro・miyota・tateshina・tomi への展開を決める
-- 12/07(月) 週次: ps5・switch2 のタイトル調整を判定（11/23 取得）。調整候補: switch-parental-controls、roblox-parental-controls、fortnite-child-account（「スイッチ 始め方」の語）、okurinochizu ueda
+## 予定（日付は JST の朝の日次で実行）
+- 12/01(火) 月次（記録は 2026-12-01-monthly.md）。sukinobi: Switch のみまもり設定はアカウントごとにできるか／okurinochizu: 佐久市の葬祭費 → 公開済み /guides/saku-funeral-benefit/（ca05dbb）
+- 12/02(水) sukinobi: フォートナイト英会話（小学生）／okurinochizu: 年末年始の火葬場の休み
+- 12/03(木) sukinobi: eスポーツ・ゲームの習い事（afterschool-schedule の作り直し）／okurinochizu: 上田市の直葬・火葬のみ
+- 12/04(金) sukinobi: ゲームで使える英語・ボイスチャットの言葉／okurinochizu: ueda の H1・見出しの調整
+- 12/05(土)〜12/07(月) 判定: 「家族葬」の節（annaka・saku・ueda・tomioka）、fortnite-parental-controls・family-game-rules の加筆、ps5・switch2 のタイトル短縮
+- 12/07(月) 週次。調整候補: youtube-parental-controls、roblox-parental-controls、fortnite-parental-controls（見出しとリンクの位置）、switch・ps5・switch2（リンクの位置）。sukinobi: ロブロックス英会話／okurinochizu: komoro の「家族葬」の節
+- 12/08(火) sukinobi: ゲームで英語を覚える（game-english-progress の作り直し）／okurinochizu: tomi の「家族葬」の節
+- 12/09(水) sukinobi: PS5 のコミュニケーション機能の制限と解除／okurinochizu: sakudaira-saijo の加筆。karuizawa・tateshina・minecraft-parental-controls の判定
+- 12/10(木) sukinobi: フォートナイトのボイスチャットと子供／okurinochizu: miyota の調整
+- 12/11(金) sukinobi: フォートナイトが英語になった／okurinochizu: oboshi-saijo の加筆。game-english-guide・minecraft-english-vs-coding の判定
+- 12/14(月) 週次。葬祭費の2ページの表示を見て、市別の手続きページを続けるか決める。新しい計測（末尾の一文が見えた回数、英語へのリンクのクリック）の最初の2週間分を見る
 - 毎月1日: 表示上位5ページの事実を出典で確かめ直す（両サイト）。sukinobi の game-english-guide と minecraft-english-vs-coding の比較表（各9サービスの料金・体験）も毎月公式サイトで確かめ直す
 
 ## ユーザーにお願いしていること
@@ -90,3 +98,5 @@
 - 2026-11-27 の依頼: 作り直した2ページ（sukinobi game-english-guide、minecraft-english-vs-coding）の登録リクエスト。relay のイベント id: 2046fb35-5cb6-4c2e-afb1-096abb7c04d5
   - 11/27 の返事: 2件とも受理。同日（11/27 朝 JST）に2件とも Google が取得した。依頼は完了。
 - 2026-11-30 の依頼: sukinobi smartphone-parental-controls の登録リクエスト1件（週次のタイトル調整後）。返事は `node scripts/claude-relay.mjs inbox` か、送信時の id の thread で確かめる。
+  - 12/01: Dots のブラウザがタイムアウトして未実施との返事。同じ1件を依頼し直した（relay a3fdf898）。
+- 2026-12-01 の依頼（月次）: 長く取得されていない10ページの登録リクエスト（okurinochizu komoro・tomi・first-day・choose-funeral-company、sukinobi game-english-progress・choosing-english-lessons・understand-childs-game・japanese-support・siblings-online-lessons・reading-but-not-speaking）。数日に分けてよいと伝えた。返事は inbox で確かめる。
