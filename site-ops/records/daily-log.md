@@ -155,3 +155,10 @@
 - 公開: sukinobi「PS5のペアレンタルコントロールの解除方法は？解除できないときと年齢制限」/articles/ps5-parental-controls-remove。根拠: GSC「ps5 ペアレンタルコントロール 解除」10〜11位、サジェスト 解除方法・解除できない。
 - 公開: okurinochizu「上田市の葬祭費｜支給額50,000円・申請の窓口・必要なもの・期限」/guides/ueda-funeral-benefit/。根拠: サジェスト 上田市 葬祭費の支給。市ごとの手続きページの型（検証とテスト）も追加。
 - 週次の調整: sukinobi smartphone-parental-controls のタイトル短縮とリンク追加。Dots に登録リクエスト1件を依頼。
+
+## 2026-12-01（火）日次・月次
+- 点検: 異常なし。11/28 の表示 sukinobi 455（過去最多）・クリック5、okurinochizu 73・0。直近7日 1,870 / 442。月次の数字と方針は 2026-12-01-monthly.md。
+- 公開: sukinobi「Switchのみまもり設定はアカウントごとにできる？兄弟で使うときの決め方」/articles/switch-parental-controls-per-user。根拠: GSC「switch 見守り アカウントごと」10〜15位、サジェスト アカウントごと・ユーザーごと・兄弟。
+- 公開: okurinochizu「佐久市の葬祭費｜支給額50,000円・窓口と郵送・必要なもの・期限」/guides/saku-funeral-benefit/。根拠: サジェスト 佐久市 葬祭費。市別の手続きページはこの2本で止め、12/14 に続けるか決める。
+- 月次の修正: sukinobi に計測2つ（末尾の一文の表示、本文中リンクのクリック）を追加。比較記事2本の開示文から代表の姓を外した。
+- Dots: smartphone-parental-controls は Dots 側のタイムアウトで未実施 → 再依頼。月次で、長く取得されていない10ページの登録リクエストを依頼。

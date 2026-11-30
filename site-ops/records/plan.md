@@ -69,7 +69,7 @@
 - 11/30: sukinobi smartphone-parental-controls（タイトル短縮、iphone-family-link へのリンク）。okurinochizu は対象なし
 
 ## 予定（日付は JST の朝の日次で実行）
-- 12/01(火) 月次（記録は 2026-12-01-monthly.md）。sukinobi: Switch のみまもり設定はアカウントごとにできるか／okurinochizu: 佐久市の葬祭費 → 公開済み /guides/saku-funeral-benefit/（ca05dbb）
+- 12/01(火) 月次（記録は 2026-12-01-monthly.md）。sukinobi: Switch のみまもり設定はアカウントごとにできるか → 公開済み /articles/switch-parental-controls-per-user（8d933f5）。計測の追加と開示文の修正（d0bc7c6）／okurinochizu: 佐久市の葬祭費 → 公開済み /guides/saku-funeral-benefit/（ca05dbb）
 - 12/02(水) sukinobi: フォートナイト英会話（小学生）／okurinochizu: 年末年始の火葬場の休み
 - 12/03(木) sukinobi: eスポーツ・ゲームの習い事（afterschool-schedule の作り直し）／okurinochizu: 上田市の直葬・火葬のみ
 - 12/04(金) sukinobi: ゲームで使える英語・ボイスチャットの言葉／okurinochizu: ueda の H1・見出しの調整
@@ -83,6 +83,7 @@
 - 毎月1日: 表示上位5ページの事実を出典で確かめ直す（両サイト）。sukinobi の game-english-guide と minecraft-english-vs-coding の比較表（各9サービスの料金・体験）も毎月公式サイトで確かめ直す
 
 ## ユーザーにお願いしていること
+- （12/01 に質問中。返事が来るまで現状のまま）sukinobi の比較表で9サービスの名前を公式サイトへリンクするか／okurinochizu の斎場ページ（佐久平斎場・かぶら聖苑）に記事途中の相談の一文を入れるか
 - （見送り）GA4 のキーイベント・カスタム定義・内部トラフィック除外、ゲシピへの確認と流入数の共有依頼: Dots 経由の報告（11/21）ではユーザーが見送りと指示。送客は GA4 のイベント名での集計だけで数える。Discord の年齢の扱いは未確認のまま、記事では「各サービスに確認」と書く。
 - つばさ公益社・ゲシピ・tsam のサイトからのリンク、つばさホール各館の Google ビジネスプロフィール
 
@@ -93,6 +94,7 @@
   - 11/23 朝の返事: ps5・switch2 受理、minecraft は上限で拒否、okurinochizu の3件は未実施（翌日に再試行と報告あり）。日次で続きを確かめる。
   - 11/24 の返事: Search Console の1日の上限で残り4件は未実施のまま停止。miyota は 11/23 に Google が取得したので外し、11/25 に3件（karuizawa・tateshina・sukinobi minecraft）を依頼し直した（relay 098d5a60）。
 - 富岡市のサイト(www.city.tomioka.lg.jp)は、okurinochizu のリンク検査(Node の fetch)にだけ 503 を返し、curl には 200 を返す。停止ではないので、警告のままでよい。本文の確認は curl で行う
+- 任天堂の support.nintendo.com/jp/switch2/ と /jp/nintendo_account/ は、通常の取得に 403 を返す(12/01)。ブラウザのふりをした取得は回避にあたるので使わない。既存の switch2-parental-controls はこのうち15件を出典にしている(11/17 に読めた内容)。次の事実確認のとき、読めるページ(support-jp.nintendo.com の Q&A、nintendo.com/jp)で確かめ直す
 - 自動取得できない公式サイト（11/25 時点）: 上田地域広域連合 www.area.ueda.nagano.jp（接続を切られる）、安中市の例規集 www1.g-reiki.net/annaka（403）、Roblox と Epic のヘルプセンター（Cloudflare の確認画面）。回避はしない。読めた公式ページの範囲で書き、読めなかった点は本文に書かない
   - 11/25 の返事: 3件とも受理。同日中に3件とも Google が取得した。依頼は完了。
 - 2026-11-27 の依頼: 作り直した2ページ（sukinobi game-english-guide、minecraft-english-vs-coding）の登録リクエスト。relay のイベント id: 2046fb35-5cb6-4c2e-afb1-096abb7c04d5
