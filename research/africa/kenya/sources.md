@@ -74,11 +74,12 @@ Research checked 2026-12-01 (UTC). Recheck before publishing, especially entry c
 | https://www.auswaertiges-amt.de/de/service/laender/kenia-node/keniasicherheit-208058 | Auswärtiges Amt | Germany, Onward or return ticket, Ebola screening, Cash limits, Minors, Other vaccines and 4 more | kenya/entry.md — Germany | 2026-12-01 |
 | https://www.diplomatie.gouv.fr/fr/information-par-pays/kenya/conseils-aux-voyageurs-entree-sejour | Ministère de l’Europe et des Affaires étrangères | France, Visa extension | kenya/entry.md — France | 2026-12-01 |
 | https://www.etakenya.go.ke/faqs | Directorate of Immigration Services (Kenya eTA) | eTA documents and processing | kenya/entry.md — eTA documents and processing | 2026-12-01 |
-| https://www.ivisa.com/news/2026-10-14-ke-kenya-eta-mandatory-travel-health-insurance | www.ivisa.com | Insurance: conflicting report | kenya/entry.md — Insurance: conflicting report | 2026-12-01 |
-| https://www.officeholidays.com/countries/kenya/2027 | www.officeholidays.com | New Year's Day, Idd-ul-Fitr, Good Friday, Easter Monday, Labour Day, Idd-ul-Azha and 7 more | kenya/festivals-2027.md — New Year's Day | 2026-12-01 |
+| https://www.ivisa.com/news/2026-10-14-ke-kenya-eta-mandatory-travel-health-insurance | iVisa (secondary news) | Insurance: conflicting report | kenya/entry.md — Insurance: conflicting report | 2026-12-01 |
+| https://www.officeholidays.com/countries/kenya/2027 | Office Holidays (secondary calendar) | New Year's Day, Idd-ul-Fitr, Good Friday, Easter Monday, Labour Day, Idd-ul-Azha and 7 more | kenya/festivals-2027.md — New Year's Day | 2026-12-01 |
 | https://www.standardmedia.co.ke/sports/article/2001559710/kenya-to-host-2027-wrc-safari-rally-in-naivasha | www.standardmedia.co.ke | WRC Safari Rally Kenya | kenya/festivals-2027.md — WRC Safari Rally Kenya | 2026-12-01 |
 | https://www.gov.uk/foreign-travel-advice/kenya/warnings-and-insurance | UK Foreign, Commonwealth & Development Office | Lamu Cultural Festival, UK FCDO — areas advised against | kenya/festivals-2027.md — Lamu Cultural Festival | 2026-12-01 |
 | https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya | US CDC | Yellow fever vaccine (recommendation), Yellow fever certificate (entry), Malaria, Ebola (2026), Cholera | kenya/health.md — Yellow fever vaccine (recommendation) | 2026-12-01 |
+| https://travelhealthpro.org.uk/country/117/kenya | TravelHealthPro (UK NaTHNaC) | TravelHealthPro (UK) cross-check | kenya/health.md — TravelHealthPro (UK) cross-check | 2026-12-01 |
 | https://www.kenyans.co.ke/news/116647-kws-begin-charging-new-entry-fees-national-parks-starting-october-1 | www.kenyans.co.ke | Legal Notice in force | kenya/parks-and-safari.md — Legal Notice in force | 2026-12-01 |
 | https://www.olpejetaconservancy.org/ | www.olpejetaconservancy.org | Ol Pejeta Conservancy | kenya/parks-and-safari.md — Ol Pejeta Conservancy | 2026-12-01 |
 | https://www.kws.go.ke/ | Kenya Wildlife Service | Samburu and Buffalo Springs | kenya/parks-and-safari.md — Samburu and Buffalo Springs | 2026-12-01 |
@@ -143,7 +144,7 @@ Research checked 2026-12-01 (UTC). Recheck before publishing, especially entry c
 
 ### health.md
 
-- TravelHealthPro (UK) Kenya page not read (country id not found); fitfortravel certificate expired on 1 Dec 2026.
+- fitfortravel (NHS Scotland) certificate expired on 1 Dec 2026; page not used.
 - Amref Flying Doctors tourist membership price.
 
 ### parks-and-safari.md

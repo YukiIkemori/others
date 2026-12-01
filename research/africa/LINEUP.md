@@ -73,12 +73,12 @@ Wilson Airport (WIL) for safari flights, Mombasa Moi (MBA), Ukunda (UKA) for Dia
 | lake-naivasha-and-hells-gate | destination | rift-valley | Combine a boat on Lake Naivasha, Hell's Gate by bike and Crescent Island. |
 | laikipia-and-ol-pejeta | destination | central | Choose Ol Pejeta's day fee and camps, and Laikipia conservancies. |
 | diani-beach | destination | coast | Choose the beach, the flight to Ukunda or the SGR to Mombasa, and the marine park day. |
-| lamu | destination | coast | Gate: safety (Lamu County). Old Town by flight to Manda. |
+| watamu | destination | coast | Replaces `lamu` (gate FAILED, see Gate results). Choose a Watamu beach hotel, the marine park and the flight to Malindi. |
 | samburu | destination | central | Gate: safety. The northern reserves by flight or road. |
 | kenya-7-days | itineraries | Countrywide | Nairobi (1), Maasai Mara (3), Naivasha (2): six nights. Route map. |
 | kenya-10-days | itineraries | Countrywide | Nairobi (1), safari (5), Diani (3): nine nights; flight to the coast. Route map. |
 
-Alternates: `tsavo-east`, `watamu`.
+Alternates: `tsavo-east` (`watamu` now used in place of `lamu`).
 
 ## Tanzania
 
@@ -110,7 +110,7 @@ Dar es Salaam Julius Nyerere (DAR), Zanzibar Abeid Amani Karume (ZNZ).
 | tanzania-7-days | itineraries | Countrywide | Arusha (1), Tarangire (1), Serengeti (2), Ngorongoro (2): six nights on the northern circuit. Route map. |
 | tanzania-10-days | itineraries | Countrywide | Northern circuit (5), fly to Zanzibar: Stone Town (1), beach (3): nine nights. Route map. |
 
-Alternates: `pemba` (gate), `mafia-island`.
+Alternates: `pemba` (gate PASS). `mafia-island` dropped (gate FAILED, see Gate results).
 
 ## Namibia
 
@@ -214,3 +214,8 @@ Filled in as each country is researched (see each country's `safety.md`).
 | Kenya | samburu | PASS (caveat) | Germany: special caution in Samburu; France: “les régions excentrées des comtés … Isiolo sont déconseillées sauf raison impérative”, curfews in parts of Samburu County. | None; confirm on the French map that Buffalo Springs and Shaba are outside the orange zone |
 | Kenya | Nairobi–Mara and Amboseli roads (itineraries) | PASS | Canada: “Visitors travelling overland to certain game parks and reserves have been attacked by armed criminals.” | None; operator transfers in daylight |
 | Kenya | laikipia-and-ol-pejeta | PASS | US: reconsider travel through Nyahururu, Laikipia West and Laikipia North (Ol Pejeta is in Laikipia East). | None |
+| Tanzania | northern circuit (arusha, tarangire-and-lake-manyara, ngorongoro-crater, serengeti, kilimanjaro) | PASS | France: “il est conseillé de suivre scrupuleusement les consignes données par les opérateurs touristiques” (Arusha and Kilimanjaro regions). | None |
+| Tanzania | zanzibar-stone-town, zanzibar-beaches | PASS (caution) | Canada: “In Zanzibar, exercise increased caution in and around: Stone Town, Nungwi, Paje, Jambiani”; France reports rapes and attempted rapes of tourists in Paje and Jambiani. | None; the beaches guide steers solo travellers to secure hotels |
+| Tanzania | pemba (alternate) | PASS | Strictest zones (FCDO Cabo Delgado border strip; Germany south of Kisiju) are far to the south. | Kept as the alternate |
+| Tanzania | mafia-island (alternate) | FAILED | Germany: “Von nicht notwendigen Reisen … zu den Inseln und der Küstenregion südlich von Kisiju wird abgeraten.” | Dropped |
+| Tanzania | whole country (US) | Note | US Level 3: “Reconsider travel to Tanzania due to unrest, crime, terrorism, and targeting of gay and lesbian individuals.” Not advice against all or all-but-essential travel. | None; flagged for Yuki in the README |
