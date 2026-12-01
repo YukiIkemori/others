@@ -210,3 +210,7 @@ Filled in as each country is researched (see each country's `safety.md`).
 | South Africa | durban | PASS | France: “Être prudent, à toute heure, sur le front de mer.” Germany advises against the Durban CBD. | None |
 | South Africa | N2 Cape Town–Garden Route (10- and 14-day) | PASS | France: “l'autoroute N2 est sûre mais tout arrêt y est proscrit” (airport section). | None |
 | South Africa | Kruger by air (14-day) | PASS | UK: “SANParks advise against using the Numbi gate.” | None; guide names Phabeni, Paul Kruger or Malelane gates |
+| Kenya | lamu | FAILED | Germany: “Von nicht notwendigen Reisen in das Grenzgebiet zu Äthiopien, nach Lamu Island und Manda Island wird abgeraten.” | Replaced by the alternate `watamu` (PASS: south of Malindi, outside every restricted coastal zone) |
+| Kenya | samburu | PASS (caveat) | Germany: special caution in Samburu; France: “les régions excentrées des comtés … Isiolo sont déconseillées sauf raison impérative”, curfews in parts of Samburu County. | None; confirm on the French map that Buffalo Springs and Shaba are outside the orange zone |
+| Kenya | Nairobi–Mara and Amboseli roads (itineraries) | PASS | Canada: “Visitors travelling overland to certain game parks and reserves have been attacked by armed criminals.” | None; operator transfers in daylight |
+| Kenya | laikipia-and-ol-pejeta | PASS | US: reconsider travel through Nyahururu, Laikipia West and Laikipia North (Ol Pejeta is in Laikipia East). | None |
