@@ -1,0 +1,26 @@
+# Tanzania (including Zanzibar) · Partner inventory
+
+Research checked 2026-12-01 (UTC). Recheck before publishing, especially entry conditions, fares, fees, advisories and operating dates.
+
+| Fact | Value and scope | Source URL | Original-language excerpt or shared reference | Check date |
+|---|---|---|---|---|
+| Viator | Good: product URLs found by web search for Zanzibar day tours and northern-circuit safaris from Arusha. Viator returns 403 to scripts; titles from search results. | https://www.viator.com/Zanzibar/d5590-ttd | Search results only, 1 Dec 2026. | 2026-12-01 |
+| Stone Town · Viator d5590-193132P28 | "Stone Town, Prison Island, and Spice Farm Tour" (search-result title). Operator, TATO status and live price not verified. | https://www.viator.com/tours/Zanzibar/Spice-Tour-Stone-Town-Tour-Prison-Island/d5590-193132P28 | Search-result title; page not opened (Viator 403). | 2026-12-01 |
+| Stone Town · Viator d24350-313123P1 | "Stone Town, Spices, and Prison Island Full-Day Private Tour" (search-result title). Operator, TATO status and live price not verified. | https://www.viator.com/tours/Zanzibar-City/Zanzibar-Full-Day-Stone-Town-Tour-Prison-Island-Spice-Tour/d24350-313123P1 | Search-result title; page not opened (Viator 403). | 2026-12-01 |
+| Stone Town · Viator d5590-34358P7 | "Zanzibar Prison Island Tour from Stone Town" (search-result title). Operator, TATO status and live price not verified. | https://www.viator.com/tours/Zanzibar/Prison-Island-Tour/d5590-34358P7 | Search-result title; page not opened (Viator 403). | 2026-12-01 |
+| Zanzibar south · Viator d24350-262913P196 | "Mnemba, Joani Forest, Kuza Cave, Paje Beach & The Rock Private Tour" (search-result title). Operator, TATO status and live price not verified. | https://www.viator.com/tours/Zanzibar-City/Zanzibar-Stone-Town-Classic-Bike-Tour-Departure-from-Nungwi-Zanzibar/d24350-262913P196 | Search-result title; page not opened (Viator 403). | 2026-12-01 |
+| Ngorongoro · Viator d5593-129926P47 | "Ngorongoro Crater Full-Day Trip from Arusha" (search-result title). Operator, TATO status and live price not verified. | https://www.viator.com/tours/Arusha/Full-Day-Trip-to-Ngorongoro-Crater-From-Arusha-Town/d5593-129926P47 | Search-result title; page not opened (Viator 403). | 2026-12-01 |
+| Northern circuit · Viator d5593-19352P1 | "Arusha Private 4-Day Tarangire Serengeti and Ngorongoro Safari" (search-result title). Operator, TATO status and live price not verified. | https://www.viator.com/tours/Arusha/4-Day-Safari-from-Arusha-Tarangire-Serengeti-and-Ngorongoro/d5593-19352P1 | Search-result title; page not opened (Viator 403). | 2026-12-01 |
+| Northern circuit · Viator d5593-260280P4 | "Serengeti and Ngorongoro 3-Day Lodge Safari from Arusha" (search-result title). Operator, TATO status and live price not verified. | https://www.viator.com/tours/Arusha/3-Days-Serengeti-and-Ngorongoro-Lodge-Safari/d5593-260280P4 | Search-result title; page not opened (Viator 403). | 2026-12-01 |
+| Stone Town · GetYourGuide t449158 | "Zanzibar: Day Trip Stone Town, Spice Tour, Prison Island" (search-result title). Not opened. | https://www.getyourguide.com/zanzibar-city-l872/zanzibar-day-trip-stone-town-spice-tour-prison-island-t449158/ | Search-result title. | 2026-12-01 |
+| Safari and beach · GetYourGuide t917214 | "Tanzania: 9-Day Safari and Zanzibar Beach Tour" (search-result title). Not opened. | https://www.getyourguide.com/zanzibar-city-l872/tanzania-9-day-safari-and-zanzibar-beach-tour-t917214/ | Search-result title. | 2026-12-01 |
+| Safari and beach · GetYourGuide t845806 | "11 Days Tanzania Big Five Wildlife Safari and Zanzibar Beach" (search-result title). Not opened. | https://www.getyourguide.com/en-gb/arusha-l505/11-days-tanzania-big-five-wildlife-safari-and-zanzibar-beach-t845806/ | Search-result title. | 2026-12-01 |
+| GetYourGuide · listing pages | Arusha, Moshi, Kilimanjaro and Ngorongoro listing and day-trip pages exist (search results); no single Ngorongoro day-trip product URL captured. | https://www.getyourguide.com/arusha-l505/day-trips-tc172/ | Search results 1 Dec 2026. | 2026-12-01 |
+| Klook | Zanzibar activities: 188625 Stone Town & Prison Island day tour with snorkelling; 86717 Stone Town & spice farm walking tour; 161928 Prison Island & Nakupenda sandbank tour. | https://www.klook.com/en-US/activity/188625-zanzibar-stone-town-prison-island-full-day-tour-with-snorkeling/ | Search result title: “Zanzibar Stone Town & Prison Island Day Tour with Snorkeling - Klook” | 2026-12-01 |
+| 12Go | Sells Dar es Salaam–Zanzibar ferries (Azam Marine and Zan Fast Ferries operator pages) and DAR–ZNZ flights; price snippets in search results date from 2024. Pages not opened (12Go bot check). | https://12go.com/en/operator/azam-marine | Search result title: “Azam Marine - Ferry Tickets” | 2026-12-01 |
+| Stay22 | Suitable for Arusha, Karatu, Stone Town and Zanzibar beach hotels; weak for park camps that sell mainly through operators. | https://www.stay22.com/ | Platform-level fit. | 2026-12-01 |
+
+## Open questions
+
+- Viator and GetYourGuide operators: check TATO membership before linking safaris.
+- A GetYourGuide Ngorongoro day trip and a Kilimanjaro trek product URL.
