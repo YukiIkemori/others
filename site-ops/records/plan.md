@@ -101,3 +101,4 @@
 - 2026-11-30 の依頼: sukinobi smartphone-parental-controls の登録リクエスト1件（週次のタイトル調整後）。返事は `node scripts/claude-relay.mjs inbox` か、送信時の id の thread で確かめる。
   - 12/01: Dots のブラウザがタイムアウトして未実施との返事。同じ1件を依頼し直した（relay a3fdf898）。
 - 2026-12-01 の依頼（月次）: 長く取得されていない10ページの登録リクエスト（okurinochizu komoro・tomi・first-day・choose-funeral-company、sukinobi game-english-progress・choosing-english-lessons・understand-childs-game・japanese-support・siblings-online-lessons・reading-but-not-speaking）。数日に分けてよいと伝えた。返事は inbox で確かめる。
+- 2026-12-02 の再依頼（ユーザー指示「dotsに依頼してよ、改めて」）: 11/30〜12/01 の11件が Dots 側のブラウザ接続のタイムアウトで未実施だったので、同じ11件をまとめて依頼し直した。返事は inbox と thread で確かめる。
