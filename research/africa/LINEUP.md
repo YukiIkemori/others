@@ -144,7 +144,7 @@ Alternate: `skeleton-coast` (gate PASS).
 
 ## Rwanda
 
-Regions: `kigali`, `north` (Volcanoes National Park, Musanze), `west` (Lake Kivu, Nyungwe), `east` (Akagera).
+Regions: `kigali`, `north` (Volcanoes National Park, Musanze), `west` (Nyungwe; Lake Kivu dropped after the gate), `east` (Akagera).
 Gateway: Kigali International (KGL).
 
 | Guide | Kind | Region | Booking decision |
@@ -153,7 +153,7 @@ Gateway: Kigali International (KGL).
 | entry-rwanda | planning | Countrywide | Visa on arrival or online, the East Africa Tourist Visa, passport validity and the plastic-bag ban. |
 | transport-rwanda | planning | Countrywide | Choose a driver-guide, a hire car or buses between Kigali and the parks. |
 | best-time-rwanda | planning | Countrywide | Match the dry seasons to trekking and the rains. |
-| where-to-stay-rwanda | planning | Countrywide | Compare Kigali, Musanze and the Volcanoes lodges, Lake Kivu and Akagera. Three named places per area. |
+| where-to-stay-rwanda | planning | Countrywide | Compare Kigali, Musanze and the Volcanoes lodges, Nyungwe and Akagera (Lake Kivu dropped after the gate). Three named places per area. |
 | festivals-and-events-rwanda | planning | Countrywide | Plan around public holidays, Umuganda Saturdays, Kwita Izina and the Genocide commemoration period. |
 | food-rwanda | planning | Countrywide | Read a menu: brochettes, isombe and the buffet lunch. |
 | money-rwanda | planning | Countrywide | Budget in francs (RWF) with USD permits, cards and mobile money. |
