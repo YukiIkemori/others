@@ -140,7 +140,7 @@ Regions: `central` (Windhoek), `south` (Sossusvlei, Fish River Canyon), `coast` 
 | namibia-10-days | itineraries | Countrywide | Self-drive loop: Windhoek, Sossusvlei, Swakopmund, Etosha. Route map. |
 | namibia-14-days | itineraries | Countrywide | Self-drive loop adding Damaraland and more nights. Route map. |
 
-Alternate: `skeleton-coast`.
+Alternate: `skeleton-coast` (gate PASS).
 
 ## Rwanda
 
@@ -219,3 +219,5 @@ Filled in as each country is researched (see each country's `safety.md`).
 | Tanzania | pemba (alternate) | PASS | Strictest zones (FCDO Cabo Delgado border strip; Germany south of Kisiju) are far to the south. | Kept as the alternate |
 | Tanzania | mafia-island (alternate) | FAILED | Germany: “Von nicht notwendigen Reisen … zu den Inseln und der Küstenregion südlich von Kisiju wird abgeraten.” | Dropped |
 | Tanzania | whole country (US) | Note | US Level 3: “Reconsider travel to Tanzania due to unrest, crime, terrorism, and targeting of gay and lesbian individuals.” Not advice against all or all-but-essential travel. | None; flagged for Yuki in the README |
+| Namibia | all lineup guides (windhoek, sossusvlei, swakopmund, etosha, damaraland, fish-river-canyon, itineraries) | PASS | Canada: “Namibia - Exercise a high degree of caution”; high caution only along the Angola border, which no guide visits. No government advises against any area. | None |
+| Namibia | skeleton-coast (alternate) | PASS | France restricts only the Sperrgebiet: “dans l’extrême sud-ouest du pays, entre Lüderitz et Oranjemund”. | Kept as the alternate |
