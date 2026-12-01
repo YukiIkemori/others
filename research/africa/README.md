@@ -22,7 +22,7 @@
 
 ガイド構成の変更は3件。ケニアの `lamu` はドイツの勧告で不合格となり `watamu` に差し替え、タンザニアの代替候補 `mafia-island` は不合格で削除（代替は `pemba`）、ルワンダの `lake-kivu` は米国とドイツの勧告で不合格となり `musanze` に差し替えた（`rwanda-9-days` からもキブ湖を外した）。南アフリカ、ナミビア、モーリシャスは全ガイドが合格。
 
-**推奨する編集の着手順は、南アフリカ、ケニア、ナミビア、モーリシャス、タンザニア、ルワンダ。** 南アフリカは出典数が最多で、入国は査証免除、全ガイドが合格している。ケニアは提携商品が豊富で、安全判定による差し替えも済んでいる。ナミビアは自社サイトと旅行会社の料金表が揃い、全ガイドが合格。モーリシャスは25国籍すべて査証不要だが、宿の料金が販売サイトの掲載値にとどまる。タンザニアは公式の査証料金と公園料金が読めず、米国のレベル3を記事でどう扱うか決める必要がある。ルワンダはガイドを差し替えたうえ、ドイツの国境地域の範囲が未確定。CLAUDE.md の国の優先順（南アフリカ、ケニア、タンザニア、ナミビア、ルワンダ、モーリシャス）とはタンザニアとモーリシャスの位置が異なる。どちらで進めるかは Yuki さんが決める。
+**推奨する編集の着手順は、南アフリカ、ケニア、ナミビア、モーリシャス、タンザニア、ルワンダ。** 南アフリカは出典数が最多で、入国は査証免除、全ガイドが合格している。ケニアは提携商品が豊富で、安全判定による差し替えも済んでいる。ナミビアは自社サイトと旅行会社の料金表が揃い、全ガイドが合格。モーリシャスは25国籍すべて査証不要だが、宿の料金が販売サイトの掲載値にとどまる。タンザニアは公式の査証料金と公園料金が読めず、米国のレベル3を記事でどう扱うか決める必要がある。ルワンダはガイドを差し替えたうえ、ドイツの国境地域の範囲が未確定。AfricaVela の作業ルール（`YukiIkemori/africa`）にある国の優先順（南アフリカ、ケニア、タンザニア、ナミビア、ルワンダ、モーリシャス）とはタンザニアとモーリシャスの位置が異なる。どちらで進めるかは Yuki さんが決める。
 
 ## English handoff
 
@@ -53,7 +53,7 @@ Research checked 1 December 2026. Each country folder holds twelve files: `entry
 - Rwanda `lake-kivu` FAILED. US (Do not travel): “Rubavu District within 10 kilometers of the Democratic Republic of the Congo (DRC) border due to armed violence.” Germany: “Von nicht notwendigen Reisen in die Grenzregionen zur Demokratischen Republik Kongo wird abgeraten.” Replaced by the alternate `musanze`; `rwanda-9-days` drops Lake Kivu and reaches Nyungwe via Huye.
 - Flag, not a failure: the US Level 3 "Reconsider travel" for the whole of Tanzania.
 
-**Recommended editorial order:** South Africa, Kenya, Namibia, Mauritius, Tanzania, Rwanda. South Africa has the widest evidence, visa-free entry for all but one nationality check, and no failed gate. Kenya has the richest partner inventory and its lineup change is settled. Namibia has own-site and operator rate tables and no failed gate. Mauritius is visa-free for all 25 nationalities but its room rates come from listing sites. Tanzania waits on official visa and park tariffs and a decision on how to present the US Level 3. Rwanda carries a lineup change and an unmapped German border zone. This differs from the country priority order in CLAUDE.md (Tanzania third, Mauritius last); the priority order stands unless Yuki changes it.
+**Recommended editorial order:** South Africa, Kenya, Namibia, Mauritius, Tanzania, Rwanda. South Africa has the widest evidence, visa-free entry for all but one nationality check, and no failed gate. Kenya has the richest partner inventory and its lineup change is settled. Namibia has own-site and operator rate tables and no failed gate. Mauritius is visa-free for all 25 nationalities but its room rates come from listing sites. Tanzania waits on official visa and park tariffs and a decision on how to present the US Level 3. Rwanda carries a lineup change and an unmapped German border zone. This differs from the country priority order in the AfricaVela working rules (`YukiIkemori/africa`) (Tanzania third, Mauritius last); the priority order stands unless Yuki changes it.
 
 ## Coverage and source notes
 
