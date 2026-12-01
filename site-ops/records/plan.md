@@ -29,7 +29,7 @@
 
 ## sukinobi の既存ページの調整(日付は Google の取得から14日後)
 - 12/05 以降: youtube-parental-controls のタイトルを「YouTube Kidsは何歳まで？小学生の制限」から始め54字を詰める／roblox-parental-controls を「ロブロックスの保護者コントロール（ペアレンタルコントロール）」から始める／switch-parental-controls の英語へのリンクをコミュニケーションの節へ上げる
-- 12/06 以降: fortnite-parental-controls に「保護者のメールアドレスを入力できない・変更」の見出しを足し、英語へのリンクを75%の位置から保護者の同意の節(約24%)へ上げる
+- 12/06 以降: fortnite-parental-controls に「保護者のメールアドレスを入力できない・変更」の見出しと、Epic 側の時間制限・年齢によるチャットの上限・13歳未満の支払い上限（safety.epicgames.com に記載）を足し、英語へのリンクを75%の位置から保護者の同意の節(約24%)へ上げる
 - 12/07 以降: ps5-parental-controls・switch2-parental-controls の英語へのリンクをコミュニケーションの節へ上げる(タイトル短縮の判定と同時)
 - 12/08 以降: fortnite-child-account のタイトルを「スイッチでの始め方」から始める(GSC「フォートナイト スイッチ 始め方 子供」12表示・8.7位・クリック0)
 - 12/11 以降: game-english-guide に「オンライン」の語、minecraft-english-vs-coding の判定
