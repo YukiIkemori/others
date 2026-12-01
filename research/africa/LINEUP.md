@@ -206,3 +206,7 @@ Filled in as each country is researched (see each country's `safety.md`).
 
 | Country | Guide or road | Result | Strictest advice (quote) | Change |
 |---|---|---|---|---|
+| South Africa | johannesburg (gateway) | PASS | Germany advises against the Johannesburg CBD; France: avoid Hillbrow, Berea, Alexandra and Yeoville. No advice against travel to the city. | None |
+| South Africa | durban | PASS | France: “Être prudent, à toute heure, sur le front de mer.” Germany advises against the Durban CBD. | None |
+| South Africa | N2 Cape Town–Garden Route (10- and 14-day) | PASS | France: “l'autoroute N2 est sûre mais tout arrêt y est proscrit” (airport section). | None |
+| South Africa | Kruger by air (14-day) | PASS | UK: “SANParks advise against using the Numbi gate.” | None; guide names Phabeni, Paul Kruger or Malelane gates |
