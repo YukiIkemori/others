@@ -198,7 +198,7 @@ Regions: `north`, `west`, `south`, `east`, `port-louis`. Gateway: Sir Seewoosagu
 | mauritius-7-days | itineraries | Countrywide | Two bases (west and north or east). Route map. |
 | mauritius-10-days | itineraries | Countrywide | Three bases around the island. Route map. |
 
-Alternate: `rodrigues`.
+Alternate: `rodrigues` (not needed: every Mauritius guide passes the gate).
 
 ## Gate results
 
@@ -226,3 +226,5 @@ Filled in as each country is researched (see each country's `safety.md`).
 | Rwanda | volcanoes-national-park, gorilla-trekking-rwanda | PASS (caution) | Germany: terror risk “in der Nähe des Volcanoes-Nationalparks”; FCDO: DRC artillery hit Kinigi sector in 2022. Germany's border-region advice is unmapped. | None; flag in the README |
 | Rwanda | nyungwe | PASS (caution) | FCDO: militants fired on a bus “on Nyamagabe-Rusizi road, in Nyungwe Forest” (June 2023); FCDO and US zones cover only Rusizi District within 10 km of the DRC (incl. Kamembe Airport). | None; reach the park from Huye, not via Kamembe |
 | Rwanda | kigali, akagera | PASS | France: “L’ensemble du pays est en vigilance renforcée (en jaune).” | None |
+| Mauritius | port-louis, grand-baie-and-the-north, flic-en-flac-and-the-west | PASS | US Level 2 (secondary report, official page 403): “exercise increased caution due to crime”. FCDO: “Petty crime is common, particularly in tourist areas such as Port Louis, Grand Baie and Flic en Flac.” | None |
+| Mauritius | le-morne, chamarel-and-black-river-gorges, belle-mare-and-the-east, blue-bay-and-mahebourg, itineraries | PASS | France: “L’ensemble du pays est placé en zone de vigilance normale.” No area advised against by any of the five. | None |
