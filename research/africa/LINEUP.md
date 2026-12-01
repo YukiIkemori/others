@@ -159,17 +159,17 @@ Gateway: Kigali International (KGL).
 | money-rwanda | planning | Countrywide | Budget in francs (RWF) with USD permits, cards and mobile money. |
 | health-and-safety-rwanda | planning | Countrywide | Compare the advice for the DRC border, malaria and yellow fever. |
 | solo-female-travel-rwanda | planning | Countrywide | Transfers, moto-taxis and staffed accommodation. |
-| rwanda-trip-cost | planning | Countrywide | Price the 9-day itinerary for two sharing, in three budgets (gorilla permits included). |
+| rwanda-trip-cost | planning | Countrywide | Price ten days for two sharing (the 9-day itinerary plus a last Kigali night), in three budgets (gorilla permits included). |
 | gorilla-trekking-rwanda | planning | north | The permit price, how to buy it, the age limit, the rules and the fitness the trek needs. |
 | kigali | destination | kigali | The Kigali Genocide Memorial, markets and a base. |
 | volcanoes-national-park | destination | north | Gorillas, golden monkeys, Dian Fossey's grave hike and where to stay. |
-| lake-kivu | destination | west | Gate: DRC border. Gisenyi (Rubavu), Kibuye (Karongi) and the lake. |
+| musanze | destination | north | Replaces `lake-kivu` (gate FAILED, see Gate results). Musanze town as the base for Volcanoes: lodges and transfers to Kinigi. |
 | nyungwe | destination | west | Chimpanzee tracking, the canopy walk and permits. |
 | akagera | destination | east | A savannah safari with self-drive or park vehicles. |
 | rwanda-5-days | itineraries | Countrywide | Kigali (1), Volcanoes (3). Route map. |
-| rwanda-9-days | itineraries | Countrywide | Kigali, Akagera, Volcanoes, Lake Kivu, Nyungwe. Route map. |
+| rwanda-9-days | itineraries | Countrywide | Kigali, Akagera, Volcanoes, Nyungwe (via Huye, not the Lake Kivu road). Lake Kivu dropped after the safety gate. Route map. |
 
-Alternate: `musanze` as its own guide.
+Alternate: `musanze` promoted to replace `lake-kivu` (gate FAILED). `lake-kivu` dropped.
 
 ## Mauritius
 
@@ -221,3 +221,8 @@ Filled in as each country is researched (see each country's `safety.md`).
 | Tanzania | whole country (US) | Note | US Level 3: “Reconsider travel to Tanzania due to unrest, crime, terrorism, and targeting of gay and lesbian individuals.” Not advice against all or all-but-essential travel. | None; flagged for Yuki in the README |
 | Namibia | all lineup guides (windhoek, sossusvlei, swakopmund, etosha, damaraland, fish-river-canyon, itineraries) | PASS | Canada: “Namibia - Exercise a high degree of caution”; high caution only along the Angola border, which no guide visits. No government advises against any area. | None |
 | Namibia | skeleton-coast (alternate) | PASS | France restricts only the Sperrgebiet: “dans l’extrême sud-ouest du pays, entre Lüderitz et Oranjemund”. | Kept as the alternate |
+| Rwanda | lake-kivu (Gisenyi/Rubavu, Kibuye/Karongi) | FAILED | US: “Rubavu District within 10 kilometers of the Democratic Republic of the Congo (DRC) border due to armed violence.” (Do not travel). Germany: “Von nicht notwendigen Reisen in die Grenzregionen zur Demokratischen Republik Kongo wird abgeraten.” | Replaced by the alternate `musanze`; `rwanda-9-days` drops Lake Kivu |
+| Rwanda | musanze (alternate) | PASS (caution) | Canada: high caution only “in the section of Volcanoes National Park (Musanze district) along the border with the DRC”. | Promoted to the lineup |
+| Rwanda | volcanoes-national-park, gorilla-trekking-rwanda | PASS (caution) | Germany: terror risk “in der Nähe des Volcanoes-Nationalparks”; FCDO: DRC artillery hit Kinigi sector in 2022. Germany's border-region advice is unmapped. | None; flag in the README |
+| Rwanda | nyungwe | PASS (caution) | FCDO: militants fired on a bus “on Nyamagabe-Rusizi road, in Nyungwe Forest” (June 2023); FCDO and US zones cover only Rusizi District within 10 km of the DRC (incl. Kamembe Airport). | None; reach the park from Huye, not via Kamembe |
+| Rwanda | kigali, akagera | PASS | France: “L’ensemble du pays est en vigilance renforcée (en jaune).” | None |
