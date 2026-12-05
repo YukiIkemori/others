@@ -8,7 +8,6 @@
 
 ## sukinobi の候補(上から。出したら消す)
 12月の軸(2026-12-01 の月次で変更): レッスンを探す語(英会話・習い事)を週3本、「ゲーム名＋困りごと」を週2本。11月は保護者設定の記事から英語の記事へ進んだ読者が0人(検索から58人中)だったので、保護者設定の読者を増やすだけでは送客に届かない。
-- eスポーツ・ゲームの習い事(小学生) ← 12/03。afterschool-schedule(表示0)の作り直し。サジェスト eスポーツ 習い事 小学生、ゲーム好き 子供 習い事
 - ゲームで使える英語・ボイスチャットの言葉 ← 12/04。サジェスト ゲームで使える英語 ボイスチャット、ゲームチャット よろしく 英語
 - ロブロックス英会話(小学生・オンライン) ← 12/07。公式にロブロックス対応を明記するサービスが3つ以上あるときだけ比較にする
 - ゲームで英語を覚える(game-english-progress の作り直し。表示0、取得 10/27) ← 12/08
@@ -32,12 +31,11 @@
 - 12/07 以降: ps5-parental-controls・switch2-parental-controls の英語へのリンクをコミュニケーションの節へ上げる(タイトル短縮の判定と同時)
 - 12/08 以降: fortnite-child-account のタイトルを「スイッチでの始め方」から始める(GSC「フォートナイト スイッチ 始め方 子供」12表示・8.7位・クリック0)
 - 12/11 以降: game-english-guide に「オンライン」の語、minecraft-english-vs-coding の判定
+- 12/07 の週次で検討: 「解除・できない」の語が当たっている（ps5-parental-controls-remove が3日で表示339・クリック19）。Switch・Switch 2・YouTube・ロブロックス・マイクラの「解除・できない」を候補に足すか。ただし読者は増えても送客には遠い語なので、レッスンを探す語の週3本は崩さない
 - 重なりの監視: 「フォートナイト 子供アカウント」が fortnite-parental-controls 側(14.8位)に出ている／「解除」の語が ps5-parental-controls 側(10〜11位)に出ている。12/14 に新ページへ移ったかを見る
 
 ## okurinochizu の候補(平日毎日1本。上から。出したら消す)
 12月の軸(2026-12-01 の月次で変更): 「市名＋家族葬・葬儀」と「市名＋火葬場・斎場名」。葬祭費・死亡届の市別ページは止める(11月の28日間、市名＋葬祭費・死亡届の表示が0。葬儀のあとの手続きで、葬儀社を選ぶ場面から遠い。上田市・佐久市の2本を試験として残し、12/14 に表示が10未満なら打ち切り)。新規の候補が少ないので、ユーザーの指示どおり既存ページの加筆・修正を1日1ページの枠に入れる。
-- 上田市の直葬・火葬のみ(公的な費用と手続きだけで書けるとき) ← 12/03。サジェスト 上田市 直葬
-- ueda の H1・見出しに「葬儀・家族葬」を入れる(加筆・修正) ← 12/04(取得 11/20 から14日)。GSC「上田市 葬儀」22表示・19.4位
 - komoro に「家族葬」の節(短く。斎場ページへリンク) ← 12/07(12/05 の判定のあと)。GSC「小諸市 家族葬」6表示・35位
 - tomi に「家族葬」の節 ← 12/08。サジェスト 東御市 家族葬・葬儀場
 - sakudaira-saijo に「予約・駐車場(車の台数)」の加筆 ← 12/09(取得 11/23 から14日)。GSC 19表示・11.3位
@@ -70,8 +68,8 @@
 ## 予定（日付は JST の朝の日次で実行）
 - 12/01(火) 月次（記録は 2026-12-01-monthly.md）。sukinobi: Switch のみまもり設定はアカウントごとにできるか → 公開済み /articles/switch-parental-controls-per-user（8d933f5）。計測の追加と開示文の修正（d0bc7c6）／okurinochizu: 佐久市の葬祭費 → 公開済み /guides/saku-funeral-benefit/（ca05dbb）
 - 12/02(水) sukinobi: フォートナイト英会話（小学生） → 公開済み /articles/fortnite-english-lessons（b53d544・78f0e16）／okurinochizu: 年末年始の火葬場の休み → 公開済み /guides/year-end-crematorium/（2cd61ba）
-- 12/03(木) sukinobi: eスポーツ・ゲームの習い事（afterschool-schedule の作り直し）／okurinochizu: 上田市の直葬・火葬のみ
-- 12/04(金) sukinobi: ゲームで使える英語・ボイスチャットの言葉／okurinochizu: ueda の H1・見出しの調整
+- 12/03(木) 未実行（セッション停止）→ 12/05(土) に回収: sukinobi afterschool-schedule の作り直し → 公開済み（8dca900）、fortnite-english-lessons の画像差し替え（f1cbf58）／okurinochizu 上田市の直葬 → 公開済み /guides/ueda-direct-cremation/（50f3e9b）、year-end-crematorium の画像差し替え（26b1843）
+- 12/04(金) 未実行（セッション停止）→ 12/05(土) に回収: okurinochizu ueda の H1 と日程の見出しに「葬儀・家族葬」（a1dadc2・4513a8a。判定は Google の取得から14日後）／sukinobi ゲームで使える英語フレーズ（作業中）
 - 12/05(土)〜12/07(月) 判定: 「家族葬」の節（annaka・saku・ueda・tomioka）、fortnite-parental-controls・family-game-rules の加筆、ps5・switch2 のタイトル短縮
 - 12/07(月) 週次。調整候補: youtube-parental-controls、roblox-parental-controls、fortnite-parental-controls（見出しとリンクの位置）、switch・ps5・switch2（リンクの位置）。sukinobi: ロブロックス英会話／okurinochizu: komoro の「家族葬」の節
 - 12/08(火) sukinobi: ゲームで英語を覚える（game-english-progress の作り直し）／okurinochizu: tomi の「家族葬」の節
