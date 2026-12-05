@@ -180,3 +180,9 @@
 - 新しい計測（12/01〜）: 末尾の一文が画面に入ったのは2回（読者65人に対して）、本文中リンクのクリック1回。送客は0。
 - okurinochizu yodakubo-saijo が3日で表示13・クリック3・5.6位。検索からの読者5人。
 - Dots: 11件の登録リクエストは 12/02 にすべて受理。10件は同日に取得された。
+- 遅れの回収（12/03・12/04 の予定分を 12/05 に公開）:
+  - sukinobi「ゲーム好きな小学生の習い事は？eスポーツ・英会話・プログラミングの選び方」/articles/afterschool-schedule（作り直し。根拠: サジェスト eスポーツ 習い事 小学生、ゲーム 好き 小学生 習い事）。
+  - sukinobi「ゲームで使える英語フレーズ18｜「よろしく」とgg・afkなど略語の意味」/articles/game-english-phrases（新規。根拠: サジェスト ゲームで使える英語フレーズ、ゲーム チャット 英語 よろしく、ゲーム 英語 略語、gg 意味 ゲーム。略語は辞書で確認）。
+  - okurinochizu「上田市の直葬（火葬のみ）｜公的な費用・手続き・火葬までの流れ」/guides/ueda-direct-cremation/（新規。根拠: サジェスト 上田市 直葬）。
+  - okurinochizu /regions/ueda/ の H1 と日程の見出しに「葬儀・家族葬」（調整。根拠: GSC 上田市 葬儀 19.4位・上田市 家族葬 14.6位）。
+  - 画像の差し替え: sukinobi fortnite-english-lessons、okurinochizu year-end-crematorium。
