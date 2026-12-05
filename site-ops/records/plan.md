@@ -51,7 +51,7 @@
 - 作らないもの: 葬祭費・死亡届の市別ページの続き(上の理由)、so-gi.com の対応地域の外の町村、「お悔やみ情報」、ペット火葬の独立ページ、「上田公益社」など事業者名の語、旧町村の語、miyota・tateshina への「家族葬」の節(ホールが無く需要も小さい)
 
 ## 触らないページ（Google の再取得待ち。URL検査で取得日が編集日より後になったら解除）
-- okurinochizu: /regions/komoro/ /regions/tomi/ /regions/sakuho/（11/09） /regions/koumi/（11/10） /regions/nagawa/（11/11） /regions/aoki/（11/13）
+- okurinochizu: /regions/sakuho/（11/09） /regions/koumi/（11/10） /regions/nagawa/（11/11） /regions/aoki/（11/13）
 - sukinobi: smartphone-parental-controls（11/14。11/30 にタイトル調整）
 
 ## Google が変更後の版を読んだページ（この日から14日は効果を見る。次に触れるのは下の日付以降）
@@ -61,6 +61,7 @@
 - 11/23 取得 → 12/07 以降: okurinochizu /regions/miyota/（11/11 の版）。/facilities/sakudaira-saijo/ は公開当日の 11/23 に取得・登録済み
 - 11/25 取得 → 12/09 以降: okurinochizu /regions/karuizawa/（11/23 に家族葬の節を追加した版） /regions/tateshina/（10/14 以来の取得）、sukinobi minecraft-parental-controls（11/04 以来の取得）。いずれも Dots の登録リクエスト（11/25 受理）の直後
 - 11/27 取得 → 12/11 以降: sukinobi game-english-guide（11/24 の作り直し後） minecraft-english-vs-coding（11/26 の作り直し後）
+- 12/02 取得 → 12/16 以降: okurinochizu /regions/komoro/ /regions/tomi/（11/11 の版が初めて読まれた） /guides/first-day/ /guides/choose-funeral-company/、sukinobi game-english-progress ほか英語の記事5本（Dots の登録リクエスト後）。komoro・tomi への「家族葬」の節は 12/16 以降に回す
 
 ## タイトル・見出しの調整の記録（1ページ1回。同じページは14日あける）
 - 11/23: sukinobi ps5-parental-controls、switch2-parental-controls（タイトル短縮）／okurinochizu karuizawa（家族葬の節とタイトル）
@@ -82,7 +83,7 @@
 - 毎月1日: 表示上位5ページの事実を出典で確かめ直す（両サイト）。sukinobi の game-english-guide と minecraft-english-vs-coding の比較表（各9サービスの料金・体験）も毎月公式サイトで確かめ直す
 
 ## ユーザーにお願いしていること
-- OpenAI の API キー（環境変数 OPENAI_API_KEY）が期限切れ（12/02 に確認。api.openai.com が 401 expired_secret_key）。新しいキーを環境の設定に入れてもらう。入るまでは画像を生成せず、既存の画像を一時的に使う。キーが入ったら差し替える: sukinobi fortnite-english-lessons（プロンプトは docs/image-prompts.txt）、okurinochizu year-end-crematorium（プロンプトは docs/editorial-images.md。暫定の画像は guide-welfare-funeral-interlude の複製）。サブエージェントに資格情報の入力フォームを出させない（依頼文に書く）
+- （解決済み 12/05）OpenAI の API キー: ユーザーが入力フォームで新しいキーを保存した（環境のネットワークシークレット、api.openai.com）。環境変数 OPENAI_API_KEY には古い値が残っているが、プロキシがヘッダーを差し替えるので既存のスクリプトはそのまま動く。サブエージェントには資格情報の入力フォームを出させない
 - （見送り）GA4 のキーイベント・カスタム定義・内部トラフィック除外、ゲシピへの確認と流入数の共有依頼: Dots 経由の報告（11/21）ではユーザーが見送りと指示。送客は GA4 のイベント名での集計だけで数える。Discord の年齢の扱いは未確認のまま、記事では「各サービスに確認」と書く。
 - つばさ公益社・ゲシピ・tsam のサイトからのリンク、つばさホール各館の Google ビジネスプロフィール
 
@@ -102,3 +103,4 @@
   - 12/01: Dots のブラウザがタイムアウトして未実施との返事。同じ1件を依頼し直した（relay a3fdf898）。
 - 2026-12-01 の依頼（月次）: 長く取得されていない10ページの登録リクエスト（okurinochizu komoro・tomi・first-day・choose-funeral-company、sukinobi game-english-progress・choosing-english-lessons・understand-childs-game・japanese-support・siblings-online-lessons・reading-but-not-speaking）。数日に分けてよいと伝えた。返事は inbox で確かめる。
 - 2026-12-02 の再依頼（ユーザー指示「dotsに依頼してよ、改めて」）: 11/30〜12/01 の11件が Dots 側のブラウザ接続のタイムアウトで未実施だったので、同じ11件をまとめて依頼し直した。返事は inbox と thread で確かめる。
+  - 12/02 の返事: 11件すべて受理。12/02（JST）に10件を Google が取得（komoro・tomi・first-day・game-english-progress など）。smartphone-parental-controls だけは 12/05 時点でまだ 11/14 の取得のまま。
