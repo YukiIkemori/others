@@ -186,3 +186,8 @@
   - okurinochizu「上田市の直葬（火葬のみ）｜公的な費用・手続き・火葬までの流れ」/guides/ueda-direct-cremation/（新規。根拠: サジェスト 上田市 直葬）。
   - okurinochizu /regions/ueda/ の H1 と日程の見出しに「葬儀・家族葬」（調整。根拠: GSC 上田市 葬儀 19.4位・上田市 家族葬 14.6位）。
   - 画像の差し替え: sukinobi fortnite-english-lessons、okurinochizu year-end-crematorium。
+
+## 2026-12-06（日）日次（点検と計測のみ）
+- 点検: 異常なし。昨日の公開は4件とも成功。GSC は 12/03 までで変わらず（sukinobi 514・クリック21、okurinochizu 92・クリック2。直近7日 2,961 / 547）。
+- sukinobi の検索からの読者: 12/04 以降の2日余りで41人（ps5-parental-controls-remove 19人）。末尾の一文の表示1回、本文中リンクのクリック1回、送客0。okurinochizu は 12/04 以降0人。
+- Google の取得: 昨日の新規2本（game-english-phrases、ueda-direct-cremation）は当日に登録。afterschool-schedule の作り直し、ueda の見出し、smartphone-parental-controls のタイトルはまだ読まれていない → 明日の週次で Dots に依頼。
