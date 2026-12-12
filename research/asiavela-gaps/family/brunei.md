@@ -1,6 +1,6 @@
 # brunei · family
 
-ブルネイ市内の短期滞在。チャイルドシート規則の適用範囲でタクシーの例外の読み方に注意。
+ブルネイのシートベルト規則はタクシーとハイヤーを公共車両の除外から外す。6歳未満等の例外条件を確認。水上集落への渡し賃は交渉制。王室宝物館と別のイスラム文化展示館の料金を区別。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -17,9 +17,24 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | Malaria risk in children | WHO identifies infants and under-fives as particularly vulnerable. Check the exact overnight itinerary with a travel clinician before choosing prevention. | https://www.who.int/news-room/questions-and-answers/item/malaria | Infants and children under 5 years of age | 2026-12-12 |
+| Family arrival | Immigration FAQ's family question requires registration for each person intending to enter. Do not treat one adult submission as covering the entire family. | https://www.immigration.gov.bn/Borang%20PDF/FAQS%20E-ARRIVAL%20CARD.pdf#page=2 | Each individual intended to enter | 2026-12-12 |
+| Seat belts • regulation 4 | Indexed 2022 legislation, direct PDF unavailable. For covered vehicles a driver without reasonable excuse commits an offence if a child travels unbelted, subject to reg. 4(2). Read with reg. 3 above. | https://www.agc.gov.bn/AGC%20Images/LAWS/ACT_PDF/R/CHAPTER%20068%20RG10%20%282022%29.pdf#page=6 | without reasonable excuse | 2026-12-12 |
+| Child restraint exception | Below six, use of restraint appropriate to height and weight is an exception to the belt clause. Not a separate universal car-seat mandate and not evidence of taxi equipment. | https://www.agc.gov.bn/AGC%20Images/LAWS/ACT_PDF/R/CHAPTER%20068%20RG10%20%282022%29.pdf#page=6 | appropriate to his height and weight | 2026-12-12 |
+| Infant provision | Below one, strapped carry-cot appears in statutory exceptions. Medical and disability exceptions also specified. Legal text only, not an equipment recommendation. | https://www.agc.gov.bn/AGC%20Images/LAWS/ACT_PDF/R/CHAPTER%20068%20RG10%20%282022%29.pdf#page=6 | carry-cot is restrained by straps | 2026-12-12 |
+| Kampong Ayer • water taxi | Tourism board describes negotiable fare, approximately BND 1 for a standard river crossing. No fixed child tariff established. Distinguish charter tours. | https://www.bruneitourism.com/wp-content/uploads/2025/03/Brunei-River-Heritage-Trail_compressed.pdf#page=1 | Fares are negotiable | 2026-12-12 |
+| Bandar Seri Begawan • bus | Tourism guide says fares start at BND 1. No age-specific reduction established. Verify current route operation. | https://www.bruneitourism.com/wp-content/uploads/2025/03/Brunei-River-Heritage-Trail_compressed.pdf#page=1 | bus fares start from BND1.00 | 2026-12-12 |
+| Royal Brunei • online booking | Child and infant bookings with accompanying adult aged at least 18 in same transaction. Infant must be older than seven days and under two on flight date. | https://www.flyroyalbrunei.com/japan/ja/help-support/frequently-asked-questions/booking-with-royal-brunei-airlines/ | more than seven (07) days old | 2026-12-12 |
+| Royal Brunei • infant baggage | Without a seat 10 kg checked. For ticketed seat or child ticket follow ticket allowance. | https://www.flyroyalbrunei.com/singapore/en/information/traveling-with-infants-children/ | checked baggage allowance of 10kgs | 2026-12-12 |
+| Royal Brunei • aircraft child seat | Operator describes own car seats ages six months to three years, requires purchased seat and compliant equipment. Confirm approval before travel. | https://www.flyroyalbrunei.com/singapore/en/information/traveling-with-infants-children/ | 6 months to 3 years old | 2026-12-12 |
+| Royal Brunei • bassinet | Economy bassinet places limited. Infant no more than 12 months, 10 kg and 60 cm. Arrange in advance. | https://www.flyroyalbrunei.com/singapore/en/information/traveling-with-infants-children/ | not more than 12 months | 2026-12-12 |
+| Royal Brunei • meals | Request infant or child meal no later than 24 hours before scheduled departure. | https://www.flyroyalbrunei.com/singapore/en/information/traveling-with-infants-children/ | 24 hours prior | 2026-12-12 |
+| Islamic Khazanah Hall | Non-residents BND 6 ages 6–12, BND 10 age 13+. Children five and below free except Galeri Plus Package. Not the Royal Regalia Museum. | https://www.bkishhb-en.gov.bn/visits/ | NON-RESIDENTS OF BRUNEI | 2026-12-12 |
+| Khazanah • timing | Closed Fridays. Gallery 09:00–17:00, counter to 16:30. Ramadan gallery closes 15:00 and counter 14:00. | https://www.bkishhb-en.gov.bn/visits/ | Open daily except Fridays | 2026-12-12 |
+| Jerudong Park • pricing category | Operator directs tourists to non-resident pricing. Do not use resident package amounts. | https://www.jerudongpark.com/faq | qualified under non-resident | 2026-12-12 |
+| Education • date boundary | Ministry calendar examined is for 2026 only. No 2027 school dates inferred from fixed public observances. | https://www.moe.gov.bn/CalendarDownloads/Kalendar%202026.pdf#page=1 | TAHUN 2026 MASIHI | 2026-12-12 |
+| Typhoid | CDC lists longer stays, visiting friends and relatives or poor sanitation and unsafe water among indications for vaccine discussion. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/brunei | poor sanitation and unsafe water | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as uncommon in Brunei. Rabies vaccines are typically available throughout most of the country. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/brunei | not commonly found in Brunei. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-水上タクシー料金、遊園地の身長制限、子ども本人の入国カードは未確認。車両規則PDFの全体取得はエラーで、確認できた第2・3条の範囲に限定。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+片親入国時の同意・出生証明、自走レンタカーの分類、タクシーの座席供給、バスと水上タクシーの小児額、王室宝物館と遊園地の旅行者小児額、学校の2027年休暇は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
