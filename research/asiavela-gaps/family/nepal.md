@@ -1,6 +1,6 @@
 # nepal · family
 
-カトマンズ・ポカラ・チトワンを比較。10歳未満の無料ビザには米国籍と日数の例外があり、既存記事の一律表記に注意。
+観光局の入場料表でカトマンズ、バクタプル、パタンを区別。アンナプルナ保全区許可とTIMSは別制度。10歳未満の免除を全行程に広げない。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -18,9 +18,23 @@
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
 | Embassy wording | Embassy guidance for children under 10 says free and instructs applicants to indicate 30 days on the form. Resolve nationality and longer stays against Immigration’s explicit qualifications above. | https://sp.nepalembassy.gov.np/pages/tourist-visa-24/ | must indicate a duration of 30 days | 2026-12-12 |
+| Entry • nationality and route | Immigration birth certificate plus boarding pass instruction is for Indian minors arriving from or departing to India. Not a general rule for all foreign tourists. | https://pia.immigration.gov.np/doi-notice-file/Notices-202612061821217474.pdf#page=2 | minors (Indian) | 2026-12-12 |
+| Kathmandu Durbar Square | NTB foreign tariff NPR 1,000 including Tribhuvan Museum, below ten free. Do not apply automatically to all Durbar squares. | https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees | Below 10 years free | 2026-12-12 |
+| Bhaktapur Durbar Square | Foreign USD 18 or NPR 1,800, below ten free. National Art Museum has separate listing. | https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees | Bhaktapur Durbar Square | 2026-12-12 |
+| Patan and Lumbini | Foreign NPR 1,000 including Patan Museum, Lumbini NPR 700. Neither row establishes a visiting child's discount. Confirm before budgeting. | https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees | including Patan Museum | 2026-12-12 |
+| Stupas | Foreign Swayambhu NPR 200 and Boudha NPR 400, under ten free at both. Not a temple-wide policy. | https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees | Boudha Stupa | 2026-12-12 |
+| Thamel • Garden of Dreams | Foreign base NPR 400. Remarks give under five free and 5–11 NPR 50, confirm foreign application as remarks do not state nationality. | https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees | Below 5 years free | 2026-12-12 |
+| Patan • Central Zoo | Foreign ages 4–12 NPR 250, standard NPR 1,000. Under four status not stated here. | https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees | children 4-12 years | 2026-12-12 |
+| Annapurna • conservation permit | NTNC portal exempts below ten. Lists foreign NPR 3,000 and SAARC NPR 1,000 including tax. Does not settle other permits or local fees. | https://epermit.ntnc.org.np/ | Children below 10 years do not require a permit | 2026-12-12 |
+| Chandragiri • cable car | Ages 11 or younger require a companion aged 15 or older. Not a ticket discount. | https://www.chandragirihills.com/faq/ | passenger aged 15 or above | 2026-12-12 |
+| Poon Hill • route scope | NTB lists Poon Hill–ABC for licensed guide and agency TIMS. Check short trek separately and do not transfer conservation permit age exemption. | https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card | Poon Hill-ABC Trek | 2026-12-12 |
+| Trekking with children | NTB suggests 3–4 days for Poon Hill or Dhampus depending on age. Not a medical clearance or guarantee of acclimatisation. | https://ntb.gov.np/en/plan-your-trip/trip-ideas/travel-with-children | Depending on the age of your child | 2026-12-12 |
+| Government holidays | Home ministry has a BS 2083 holiday publication. Do not infer all 2027 Gregorian school breaks from this listing. | https://moha.gov.np/en/page/government-and-public-holidays-in-2083 | Government and Public Holidays in 2083 | 2026-12-12 |
+| Japanese encephalitis | CDC flags certain short rural stays for vaccine consideration. Distinguish Chitwan activities from brief city-only stays. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/nepal | visiting rural areas | 2026-12-12 |
+| Typhoid | Recommended for most travellers to Nepal by CDC. Vaccine does not replace food and water precautions. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/nepal | Typhoid vaccine is not 100% effective | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO recorded no national use law at survey date. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-npl.pdf | National child restraints use law No | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as common in Nepal. Rabies vaccines may only be available in larger suburban/urban medical facilities. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/nepal | commonly found in Nepal. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-ダサインは暦の年区分と学校休暇、山道の高度別の運行とバス小児運賃、ビザの片親書類が未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+欧米等の片親・未成年入国書類、現行の車種別拘束具、都市間バス・ペワ湖ボート、国内線外国人割引、宿泊地別高所判断、学校休暇、移動設備は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
