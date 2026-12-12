@@ -12,6 +12,7 @@
 | Roaming | Confirm international roaming and charges with home operator before travel. | https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf#page=3 | international roaming is enabled | 2026-12-12 |
 | Alipay | Shanghai government describes pre-arrival registration with foreign number. Does not establish card eligibility. | https://english.shanghai.gov.cn/en-UsefulApps/20240312/f2968c5dcb2d41c895643afa9219ce89.html | use a foreign number for registration | 2026-12-12 |
 | Access restrictions | UK government lists Google, Facebook, YouTube and X as permanently blocked in mainland China. Other sites may be affected. | https://www.gov.uk/foreign-travel-advice/china/safety-and-security | Some services are permanently blocked | 2026-12-12 |
+| China Telecom regional tariff | unconfirmed. The Shaanxi operator page returned a request-frequency message. No price, geographic availability or plan eligibility verified here. | https://wx.sx.189.cn/sx_postage_show/h5/pcDetails?id=551 | 您的请求过于频繁 | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
