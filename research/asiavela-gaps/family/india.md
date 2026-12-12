@@ -1,6 +1,6 @@
 # india · family
 
-デリー・アグラ・ジャイプールを結ぶ列車では、5〜11歳の寝台確保の有無で家族予算が変わる。
+デリー、アグラ、ジャイプル、ウダイプルの年齢区分と各公館の査証要件を整理。デリーの冬休みは2027年1月1〜15日。湖上遊覧の公表料金は既存10日旅程と同じく期限切れ。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -19,9 +19,26 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | Malaria risk in children | WHO identifies infants and under-fives as particularly vulnerable. Check the exact overnight itinerary with a travel clinician before choosing prevention. | https://www.who.int/news-room/questions-and-answers/item/malaria | Infants and children under 5 years of age | 2026-12-12 |
+| Vilnius • visa FAQ | Infants and minors need separate passports and visas. For solo travel or with one parent the mission instructs submission of written consent from both parents in English. Verify jurisdiction and application channel. | https://www.eoivilnius.gov.in/faq-visa.php | written consent from both parents | 2026-12-12 |
+| Toronto • tourist visa file | Minor consent form signed by both parents and copy of birth certificate naming both. Not a determination of what every e-Visa traveller must show on arrival. | https://www.cgitoronto.gov.in/page/information-booklet-visa/ | having both parents’ name | 2026-12-12 |
+| Tbilisi • under 18 | Mission's visa checklist includes birth certificate and both parents' passport pages. Additional single-parent or guardian evidence may include custody orders or death certificate. Separate from travelling with just one of two parents. | https://www.eoitbilisi.gov.in/page/types-of-visa-document-requirement/ | proof of single parent status | 2026-12-12 |
+| Delhi Darshan • DTC | AC sightseeing bus published adult INR 200 and ages 5–12 INR 100 without seat entitlement. Confirm operation before planning. Does not price scheduled city bus journeys. | https://dtc.delhi.gov.in/dtc/sight-seeing-tours | Rs.100/- for the children | 2026-12-12 |
+| Jaipur Metro • earlier manual | 2018 manual says free with adult below 3 feet (printed as 90 cm), normal fare above. Exact conversion, boundary and current applicability unconfirmed. Do not reuse on Delhi Metro. | https://transport.rajasthan.gov.in/content/dam/transport/metro/Passenger%20Information/Bussiness%20Manual/Business%20Manual%20Updated%20upto%2029.06.2018.pdf#page=22 | under 3 feet (90cm) | 2026-12-12 |
+| Air India • checked luggage | Infant entitlement lists one collapsible stroller, carrycot or infant car seat. Not three items and not a promise of cabin delivery. | https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html | one collapsible stroller/carrycot/infant car seat | 2026-12-12 |
+| Air India • cabin | No stroller on flight per infant guidance. Free bassinets may be requested subject to availability, not assured on a specific domestic leg. | https://www.airindia.com/content/air-india/in/en/travel-information/first-time-flyers/expected-mothers-infants.html | We do not allow strollers on the flight. | 2026-12-12 |
+| Delhi airport • pushchairs | Free strollers at information desks, leave at boarding gate. This is terminal equipment, not the airline's baggage policy. | https://www.newdelhiairport.in/family-at-del/ | available at information desks | 2026-12-12 |
+| Delhi airport • departure | Family facilities across terminals 1, 2 and 3. Baby rooms have changing tables, feeding seats and hot and cold water stations. | https://www.newdelhiairport.in/baby-care-room/departure/ | baby-changing tables | 2026-12-12 |
+| Delhi • Qutb Minar | ASI site entry free below 15. Separate from transport, guides and other sites. | https://asi.nic.in/pages/WorldHeritageQutbMinar | Children below 15 years | 2026-12-12 |
+| Delhi • Humayun’s Tomb | ASI lists under-15 free entry for this monument. | https://asi.nic.in/pages/WorldHeritageHumayunTomb | Children below 15 years | 2026-12-12 |
+| Agra Fort | ASI lists free entry for children below 15. Check extras separately. | https://asi.nic.in/pages/WorldHeritageAgraFort | Children below 15 years | 2026-12-12 |
+| Fatehpur Sikri | ASI lists free entry below 15. Do not infer shuttle or guide inclusion. | https://asi.nic.in/pages/WorldHeritageFatehpurSikri | Children below 15 years | 2026-12-12 |
+| Taj Mahal • mausoleum ambiguity | Separate INR 200 mausoleum ticket with regular ticket. Same page waives entry below 15 including foreign visitors but does not explicitly allocate the supplement for those children. Verify before costing. | https://tajmahal.gov.in/ticketing.aspx/ | additional ticket of Rs.200/- | 2026-12-12 |
+| Udaipur • City Palace Museum | Operator FAQ updated 4 Oct 2023 gives same Indian and foreign pricing. Below five free, 5–18 category INR 150, standard INR 400. Reconfirm dated figures. Different palace from Jaipur. | https://citypalacemuseum.org/docs/faq.pdf#page=1 | entry ticket is priced at INR 150 | 2026-12-12 |
+| Udaipur • facilities | Museum FAQ names feeding and changing rooms. Electric transfers from palace gates have a charge. Verify availability on day. | https://citypalacemuseum.org/docs/faq.pdf#page=2 | Baby changing and feeding rooms | 2026-12-12 |
+| Udaipur • facility cross-check | Visit page also lists childcare room and accessible toilet. Does not confirm step-free access to all galleries. | https://citypalacemuseum.org/planyourvisit | Childcare Room | 2026-12-12 |
+| Lake Pichola • expired boat tariff | Jagmandir Island Palace excursion 1 Apr 2025–31 Mar 2026 only. Child regular INR 300, sunset 450, adults 600 / 800. Child age not established. Matches expiry warning in the ten-day itinerary. No current estimate. | https://www.hrhhotels.com/boat-charters.php | 01-04-2025 to 31-03-2026 | 2026-12-12 |
+| Delhi • school break | Directorate of Education 2026–27 vacation schedule shows 1–15 January 2027 inclusive for schools under this Delhi circular. Do not extrapolate to Rajasthan or Uttar Pradesh or infer sold-out dates. | https://www.edudel.nic.in/upload/upload_2025_26/SchoolBranch_Mandatory220WorkingDaysinAcademicYear202627_dt_21012026_57.pdf#page=1 | 01.01.2027 (Friday) to 15.01.2027 | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-デリーメトロの身長条件、バスと州別の例外、保護者同意書の国籍別要件は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+e-Visaでの片親入国時の全国一律書類、タージ本廟の子ども追加券、アンベール城、ジャイプル市宮殿、湖上遊覧の現行年齢・額、デリーメトロの無料身長・ベビーカー条件、タクシー・自走レンタカー例外、宿泊共通条件、デリー以外の学校暦は未確認。
