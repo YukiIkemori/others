@@ -1,6 +1,6 @@
 # kazakhstan · family
 
-アルマトイの山岳観光と都市間移動を分ける。鉄道は7歳未満の座席有無、車は前後の座席で条件が異なる。
+アルマトイ発の越境旅程は鉄道とバスの小児区分、査証申請と鉄道乗車時の親権書類を区別。シンブラクはスキー券と別の観光運賃を確認。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -16,9 +16,23 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
+| London mission • visa applicants | Legal representatives submit and sign for minors with child's birth certificate copy and parent identity documents. Visa application only, not universal entry evidence. | https://www.gov.kz/org/mfa-london/press/article/details/198798?lang=en | copy of the child's birth certificate | 2026-12-12 |
+| Rail • documents | Carrier requires birth certificate or passport for children travelling with parents at both purchase and boarding. Without legal guardian, notarised consent from both parents at boarding. | https://railways.kz/en/news2026/national-carrier-reminds-passengers-rules-transporting-children/ | notarized consent from both parents | 2026-12-12 |
+| International rail • ages | Under five free without own seat, 5–10 child rate. For 10–15 the carrier quotes half for Kazakhstan segment and full abroad. Check overlapping tenth birthday and actual train operator. | https://railways.kz/en/news2026/national-carrier-reminds-passengers-rules-transporting-children/ | interstate travel | 2026-12-12 |
+| Rail • on board | National carrier mentions children's content and adapted menus in restaurant cars. Confirm train has a restaurant car before relying on meals. | https://railways.kz/en/news2026/national-carrier-reminds-passengers-rules-transporting-children/ | menus adapted for children | 2026-12-12 |
+| Domestic road fares | Government passenger guidance: one under seven free without separate place, seated children under 15 at half, excluding taxis. Fare condition only, not safety advice. | https://beta.egov.kz/org/almobl/press/article/details/54832 | кроме такси | 2026-12-12 |
+| International bus • carrier restriction | 5–12 band half full ticket for international road services operated by Kazakhstan carriers. Verify operator nationality and endpoints before applying to Bishkek. Not a private transfer. | https://beta.egov.kz/org/almobl/press/article/details/54832 | перевозчиками Республики Казахстан | 2026-12-12 |
+| FlyArystan • fare basis | Ages 2–14 get 50% off Flex according to fare FAQ. Do not halve Economy or assume all-in discount. | https://www.flyarystan.com/en/support/fares | 50% discount on the "Flex" fare | 2026-12-12 |
+| Medeu–Shymbulak • sightseeing | Pedestrian one way age 6–14 KZT 2,000, adult 15+ KZT 7,000, either direction. Not a ski pass. Under-six tourist tariff unconfirmed. | https://shymbulak.com/info/tariffs | Детский от 6 до 14 лет | 2026-12-12 |
+| Gondola return | Standard Shymbulak Ticket both ways KZT 4,000 child / 12,000 adult on pedestrian table. Separate from 360° product. | https://shymbulak.com/info/tariffs | Shymbulak Ticket в оба направления | 2026-12-12 |
+| Three-day ticket | Same table lists one ascent and descent within three days KZT 5,500 child / 12,000 adult, resort ticket offices only. Not unlimited rides. | https://shymbulak.com/info/tariffs | продажа только в кассах курорта | 2026-12-12 |
+| School breaks • 2026–27 | Education ministry: winter 28 Dec 2026–10 Jan 2027 inclusive, additional first grade break 8–14 Feb 2027. | https://www.gov.kz/org/edu/press/news/details/1266458?lang=ru | с 8 по 14 февраля 2027 года | 2026-12-12 |
+| Spring • school dates | 22–28 Mar 2027 inclusive, fourth quarter ends 25 May. School dates distinct from statutory Nauryz days. | https://www.gov.kz/org/edu/press/news/details/1266458?lang=ru | с 22 по 28 марта 2027 года | 2026-12-12 |
+| Tick exposure | CDC recommends TBE vaccine for extensive tick exposure in endemic areas based on route and activities. Assess rural trekking, not automatically every Almaty stop. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/kazakhstan | exposure to ticks | 2026-12-12 |
+| Typhoid | CDC lists poor sanitation or unsafe water including rural areas among reasons to consider typhoid vaccine. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/kazakhstan | poor sanitation and unsafe water | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO records a national use law. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-kaz.pdf | National child restraints use law Yes | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as common in Kazakhstan. Rabies vaccines are typically available throughout most of the country. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/kazakhstan | commonly found in Kazakhstan. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-登山用と観光用の券種、デング熱の地域評価、2027年の振替休日と入国時の同意書は要確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+査証免除時の片親入国書類、国際列車の満10歳、国際バスの満12歳、チャリンの小児料金、車種別例外、駅の乳幼児設備、2027年祝日振替は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
