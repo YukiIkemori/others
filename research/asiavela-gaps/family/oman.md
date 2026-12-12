@@ -1,6 +1,6 @@
 # oman · family
 
-マスカット・ニズワ・砂漠へ車で移動。マシーラ島の船賃はワディ・シャーブの渡し船に流用しない。
+マスカットからニズワ、スールの自走旅程で、ニズワ博物館と砦を区別。ラス・アル・ジンズは外来見学の6歳と12歳が重複する。幼児用座席の違反項目をアラビア語で確認。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -17,9 +17,22 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
+| Conditional short stay | Foreign ministry's visa waiver for eligible visitors is up to 14 days, not extendable. Check list and extra second-list conditions. Passport at least six months, return ticket, hotel reservation, insurance and funds. | https://www.fm.gov.om/en/visitors/entry-visas/ | a confirmed hotel reservation | 2026-12-12 |
+| Family eligibility | Ministry extends this facility to spouse and children even if not nationals of that country. Confirm mixed passports and legal relationship proof before use. Does not settle consent requirements. | https://www.fm.gov.om/en/visitors/entry-visas/ | husband, wife, and children | 2026-12-12 |
+| Car seats • offence text | Justice ministry table specifies failure to use a child seat for children younger than four. Consistent with age three and under. No taxi or self-drive exemption established by this row. | https://www.mjla.gov.om/images/library/file/Book99328.pdf#page=471 | عدم استخدام كرسي الأطفال | 2026-12-12 |
+| Parked vehicle | Royal Oman Police violations list covers leaving children alone inside with ignition key inside. Do not leave a child in a parked vehicle at any time. | https://www.rop.gov.om/mTraffic/TOPayment/ar/trafficfines.htm | ترك الأطفال بمفردهم فى المركبة | 2026-12-12 |
+| Oman Air • minimum age | Below seven days only for emergency medical treatment with approved certificate. One infant per adult. Request bassinet at reservation, subject to availability. | https://services.omanair.com/in/en/special-services | only one infant is permitted | 2026-12-12 |
+| Oman Air • siblings | Clause 7.3: under two individually accompanied by adult. For the two-to-five band, accompanying person 18+ or sibling 16+. Check exact fifth birthday separately. | https://services.omanair.com/ca/en/conditions-carriage | brother or sister of the child | 2026-12-12 |
+| Oman Air • solo | Five to under 12 travelling without an adult requires prior agreement. Check service arrangements and fees on actual flight. | https://services.omanair.com/ca/en/conditions-carriage | only with our prior agreement | 2026-12-12 |
+| Nizwa Museum | Foreign OMR 2, Omani OMR 1, under ten free. Not the fort, Bahla or a combined pass. | https://experienceoman.om/en/destinations/al-dakhiliyah/nizwa-museum | Children under 10 years old enjoy free entry | 2026-12-12 |
+| Nizwa Fort | Tourism board marks wheelchair accessibility and on-site ticket desk. Does not establish pushchair access to tower or a free child age. | https://experienceoman.om/en/destinations/al-dakhiliyah/nizwa-fort | Wheelchair Accessible | 2026-12-12 |
+| Ras Al Jinz • non-resident day visitors | Tourist outside-guest turtle viewing OMR 12 adult 12+, OMR 6 ages 6–12, 0–6 free. Both boundaries overlap. Verify before quoting a six- or twelve-year-old. Separate Omani rates. | https://rasaljinz-turtlereserve.com/en/turtle-viewing/index.html | Tourist Child – 6 OMR Per Child | 2026-12-12 |
+| Turtle viewing • planning | Outside visitors to arrive 20:30 for 21:00 or 04:45 for 05:00. Times can change. Check before planning overnight drives with children. | https://rasaljinz-turtlereserve.com/en/turtle-viewing/index.html | by 4:45 am | 2026-12-12 |
+| Ras Al Jinz • visitor centre | Operator describes chargeable visitor centre entry. Do not assume viewing prices cover museum admission or apply as child tariff. | https://rasaljinz-turtlereserve.com/en/facilities/ | Entry is on chargeable basis | 2026-12-12 |
+| Yellow fever • routing | CDC threshold nine months for risk-country travel including over 12 hours of airport transit. Also lists Rwanda and Tanzania. Check full itinerary rather than nationality alone. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/oman | addition of Rwanda and Tanzania | 2026-12-12 |
+| Rabies | CDC reports occasional infected dogs and wildlife exposure in Oman. Discuss animal contact risk before mountain or camp stays. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/oman | sometimes found in Oman | 2026-12-12 |
+| Typhoid | CDC recommends for most travellers, with food and water precautions. Confirm child eligibility. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/oman | Typhoid vaccine is not 100% effective | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-ニズワ城と砂漠ツアーの年齢条件、外国籍児の免査証条件、陸路バス、タクシーの例外は確認不足。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+片親同意書と出生証明、レンタカー・タクシーの特例、砦入場とバスの小児額、フェリー上限、ウミガメ観察の満6歳・12歳、空港のおむつ台、2027年学校休暇と祝日振替は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
