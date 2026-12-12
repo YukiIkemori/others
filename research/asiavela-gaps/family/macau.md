@@ -17,6 +17,7 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
+| Conditional arrival authorisation | Only where eligible for and needing authorisation at a checkpoint, age under 12 MOP 100 single or 150 multiple. Does not apply to ordinary visa-exempt stays. | https://www.gov.mo/en/services/ps-1474/ps-1474b/ | Children under the age of 12 | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
