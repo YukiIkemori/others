@@ -1,6 +1,6 @@
 # jordan · family
 
-アンマン・ペトラ・ワディラム向け。ペトラでは10〜11歳は日中無料でも夜間は無料対象外。
+アンマンの空港・自動車博物館、ペトラ昼夜、アカバ航路を区別。ヨルダン旅券児の出国と外国籍児の入国は別。2027年の冬休みと夏休み開始を確認。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -15,9 +15,25 @@
 | Measles before international travel | US CDC recommends an early MMR dose at 6–11 months, followed by the routine series. Check the child’s national schedule and individual eligibility with a clinician. This is not an entry rule. | https://www.cdc.gov/measles/travel/ | early dose at ages 6–11 months | 2026-12-12 |
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
+| Exit • Jordanian passport | UK government guidance for children with Jordanian passports leaving without their father requires his signed permission letter, even after British-passport entry. Not a general foreign visitor entry rule. | https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements | cannot depart Jordan without a letter of permission signed by their father | 2026-12-12 |
+| Departure with mother | US government warns that exit may be stopped without paternal consent. Confirm nationality, custody orders and documents with Jordanian immigration before travel. | https://travel.state.gov/en/international-travel/travel-advisories/jordan.html | may prevent minor children traveling with their mothers | 2026-12-12 |
+| Aqaba ferry • documents | Arab Bridge Maritime specifies formal written security approval certified by police for a Jordanian child travelling without a guardian. Not a requirement established for every one-parent crossing. | https://cms.abmaritime.com.jo/index.php/node/54 | certified by the police authorities | 2026-12-12 |
+| Aqaba → Nuweiba • historical only | Operator table dated 12 August 2023, one way USD 15 infants, USD 85 older than two. Exact second birthday and current supplements unresolved. | https://cms.abmaritime.com.jo/node/32 | Infants 15 USD Older than 2 years 85 USD | 2026-12-12 |
+| Aqaba return • historical only | Same 2023 round trip USD 30 infants, USD 150 over two. Check current ticket separately from departure charges. | https://cms.abmaritime.com.jo/node/32 | Infants 30 USD Older than 2 years 150 USD | 2026-12-12 |
+| Petra evening event | Listed JOD 30 per person with under-10 exemption. Do not carry over the daytime under-12 waiver to ages 10–11. | https://visitpetra.jo/en/Thingstodo/75 | 30 Jordanian Dinars per person | 2026-12-12 |
+| Amman • Royal Automobile Museum | Tourism table lists JOD 2 for non-resident under-12s compared with free resident under-12 admission. Separate audio guide charge. | https://international.visitjordan.com/page/17/entrance-fees/ | Non Resident children under 12 years: 2 JDs | 2026-12-12 |
+| Mujib • Siq water trail 2026 | RSCN gives 2–3 hours for the self-guided water trail, JOD 23 non-Jordanian column. Neither a child tariff nor evidence of eligibility at 0–12. | https://www.rscn.org.jo/uploaded_files/reservation/Mujib%20Biosphere%20Reserve%20Trails%202026.pdf#page=2 | Siq Trail (self-guided) | 2026-12-12 |
+| Royal Jordanian • infant equipment | Infant fare allows a collapsible stroller, carrying basket or infant car seat. Cabin carriage depends on space. | https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage | subject to the availability of space | 2026-12-12 |
+| Queen Alia Airport • care | Baby rooms list changing tables, pump power and nappy disposal. No guarantee every toilet has a table. | https://www.qaiairport.com/en/airport-journey/ | Power outlets for electric breast pumps | 2026-12-12 |
+| Queen Alia • play | After security near North and South boarding gates, ages 2–12, with parental supervision space. | https://www.qaiairport.com/en/airport-journey/ | Designed for children aged 2 to 12 | 2026-12-12 |
+| Front seat • separate restriction | PSD traffic text lists under-10s in front seats of passenger cars and shared transport as an offence. Check latest consolidation for taxi and rental classification. | https://psd.gov.jo/media/devj2owl/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B1.pdf#page=15 | دون سن العاشرة في المقاعد االمامية | 2026-12-12 |
+| Unattended vehicle | Same text separately lists leaving under-10s unaccompanied in a running vehicle. | https://psd.gov.jo/media/devj2owl/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B1.pdf#page=15 | داخل المركبة وهي تعمل دون مرافق | 2026-12-12 |
+| Winter break • 2026/27 | Education calendar reported by national agency for government, private and UNRWA schools, 5–23 January 2027. Second term 24 January. | https://www.petra.gov.jo/GetSimple/index.php/ar/news/2027-7 | حتى السبت 23 كانون الثاني 2027 | 2026-12-12 |
+| Summer break • 2027 | Same calendar starts student summer holidays 21 June 2027. Does not establish hotel demand. | https://www.petra.gov.jo/GetSimple/index.php/ar/news/2027-7 | الاثنين 21 حزيران 2027 | 2026-12-12 |
+| Typhoid • Jordan | CDC recommends vaccination for most travellers and cautions that it does not give full protection. Assess age with clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/jordan | Typhoid vaccine is not 100% effective. | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO recorded no national use law at survey date. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-jor.pdf | National child restraints use law No | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as common in Jordan. Rabies vaccines are typically available throughout most of the country. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/jordan | commonly found in Jordan. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-死海での年齢別遊泳条件、ワディラム車両、デング熱、2027年の学校休暇は未確認。渡航判断は最新の地域別勧告で別途確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+一般外国籍児の片親同意書・出生証明の入国要件、タクシーと自走レンタカーの現行例外、JETT割引額、国内線運賃、船の満2歳・現行総額、ダナ・ムジブの参加下限、2027祝日とデングの地域別評価は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
