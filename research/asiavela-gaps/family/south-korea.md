@@ -1,6 +1,6 @@
 # south-korea · family
 
-ソウル・慶州・釜山間では、6歳未満が座席を確保するかで運賃が変わる。旧正月と秋夕の日程も要確認。
+仁川空港鉄道、ソウル、慶州、釜山で異なる年齢区分を照合。釜山の対象交通は外国籍児童も登録済み小児カードで無料。南山、昌徳宮、海雲台の運賃・入場条件を分けた。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -17,9 +17,29 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Malaria risk in children | WHO identifies infants and under-fives as particularly vulnerable. Check the exact overnight itinerary with a travel clinician before choosing prevention. | https://www.who.int/news-room/questions-and-answers/item/malaria | Infants and children under 5 years of age | 2026-12-12 |
+| AREX categories | Airport railroad terms dated 26 Dec 2025 include foreign children. Infant under six, child six to under 13 or elementary school pupil. Use this edition instead of older express age cutoffs. | https://www.arex.or.kr/file/%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80%282025.12.26.%29.pdf#page=8 | 외국인을 포함합니다 | 2026-12-12 |
+| AREX express | Fare annex shows KRW 9,500 child between Seoul Station and either Incheon T1 or T2. Distinguish express fare table from all-stop train or promotional checkout. | https://www.arex.or.kr/file/%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80%282025.12.26.%29.pdf#page=36 | 9,500원 | 2026-12-12 |
+| AREX seat rule | Express art. 33 treats an infant in a designated seat, or each additional infant beyond one per guardian, as a child. Group rules separate. | https://www.arex.or.kr/file/%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80%282025.12.26.%29.pdf | 유아에게 좌석을 지정할 때 | 2026-12-12 |
+| Seoul subway | Tourism board June 2026 table, ages 6–12 KRW 550 on T-money or single journey within 10 km. Distance supplements matter for the Suwon day trip. | https://english.visitseoul.net/taxi | Child (6-12) | 2026-12-12 |
+| Seoul city bus | Child 6–12 trunk/branch KRW 550 card or cash in new fare columns. Rapid bus KRW 1,500. Up to three infants/toddlers per guardian ride free. | https://english.seoul.go.kr/policy/transportation/modes-of-transport/bus/ | Three infants and toddlers | 2026-12-12 |
+| Busan child pass | Ages 6–12 including foreigners ride designated municipal and village buses and urban rail free using a child transport card with birth date registered. Register at convenience store or via app. Cash excluded. | https://www.busan.go.kr/depart/childtransport | 어린이(외국인 포함) | 2026-12-12 |
+| Excluded trips | Donghae line and intercity section of bus 2000 excluded. City wording varies for the city section. Confirm that section separately. No extension to KTX. | https://www.busan.go.kr/depart/childtransport | 2000번 시외 구간 | 2026-12-12 |
+| Busan cash fallback | City table lists KRW 400 cash on ordinary city buses for children, KRW 600 for ordinary night buses. Card concession separate. | https://www.busan.go.kr/depart/ahcard02 | 일반버스 | 2026-12-12 |
+| Namsan cable car | Ages 36 months through 12 pay KRW 8,500 one way or 11,500 return. Age 13+ standard KRW 11,000 or 15,000. Tower admission separate. | https://cablecar.co.kr/usage.html | 소인 (36개월 ~ 12세) | 2026-12-12 |
+| Changdeokgung Secret Garden | Ages 7–18 pay KRW 2,500 garden admission even with free general grounds entry. Adults KRW 5,000 plus general admission where applicable. General ticket required. | https://royal.khs.go.kr/ENG/contents/E702000000.do?schGroupCode=cdg&schGroupCodeNm=Changdeokgung | Youth (age 7~18) | 2026-12-12 |
+| Timed palace visit | Garden limited to 100 per session. Late arrivals cannot enter or receive a refund. Allow time for general entry before the booked slot. | https://royal.khs.go.kr/ENG/contents/E702000000.do?schGroupCode=cdg&schGroupCodeNm=Changdeokgung | NO ENTRY and NO REFUND | 2026-12-12 |
+| Gyeongju age rule | City admissions FAQ lists ages 7–12 as children and six and under free at designated sites including Donggung and Wolji. Do not use the subway threshold here. | https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4838 | 만 7세이상 | 2026-12-12 |
+| Donggung and Wolji | KRW 1,000 child, 2,000 youth and 3,000 adult. Opening 09:00–22:00 with ticket sales ending 21:30. Evening time limit is not a suggested bedtime. | https://www.gyeongju.go.kr/tour/page.do?area_uid=50&cmd=2&mnu_uid=4716 | 어린이 1,000원 | 2026-12-12 |
+| Haeundae age proof | Beach Train and Sky Capsule free under 36 months. Carry age documentation. Two adults, one older child and one infant below that threshold use a three-person capsule in the operator example. | https://main.bluelinepark.com/eng/faqList.do | infants under 36 months | 2026-12-12 |
+| Sky Capsule cost | KRW 50,000 for two, 55,000 for three and 60,000 for four per capsule. Confirm five-person exceptions directly because the displayed birth year can age out. | https://www.bluelinepark.com/eng/fare.do | a fee per 1 sky capsule | 2026-12-12 |
+| Pushchair rule | Operator requires strollers folded in both the Beach Train and Sky Capsule. This does not establish step-free access at all stations. | https://main.bluelinepark.com/eng/faqList.do | Please fold the strollers | 2026-12-12 |
+| Incheon changing facilities | Airport lists changing stations, sinks, sterilizers and water dispensers in infant rest areas. T1 public 1F locations near arrivals B and E. Check separate T2 map. | https://www.airport.kr/ap_en/1477/subview.do | diaper-changing station | 2026-12-12 |
+| Korean Air lap infant | Airline infant booking panel states free domestic travel and 10% of normal adult fare internationally. Infant minimum seven days, guardian at least 18. Indexed text, direct page unavailable. | https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-children | Free of charge Domestic flights | 2026-12-12 |
+| Second infant | One adult with two infants needs a child fare and separate seat for one infant. Choose child category when buying an occupied seat. Indexed text. | https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-children | two infants | 2026-12-12 |
+| Korean Air domestic checks | Infant allowance includes one folding stroller plus one car seat or bassinet. Child allowance adds these to adult entitlement. Cabin stowage not inferred. | https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage/free-baggage | 折りたたみ式ベビーカー1台 | 2026-12-12 |
+| Car safety | Government guidance specifies child restraint with belt for under-sixes and recommends appropriate restraints for ages 6–13. Verify hired vehicle equipment. Do not infer a taxi exemption. | https://www.korea.kr/multi/visualNewsView.do?newsId=148926127 | 6세 미만의 영유아 | 2026-12-12 |
+| Japanese encephalitis | NaTHNaC describes usual May–November season with possible cases outside it. Vaccination not routine for short city trips. Review longer rural stays separately with a clinician. | https://travelhealthpro.org.uk/country/120/korea-south | May to November | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-ソウル交通改定後の小児額、デング熱の地域評価と済州島の船賃は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+片親書類、タクシー例外とレンタカーの装備、広域バス・南海岸の船賃、宿泊の共通条件、デング熱の地域評価、2027年の学校別休暇は未確認。空港鉄道は約款の基本額と購入時割引を再確認。
