@@ -37,6 +37,9 @@
 | Visit / transit application | Immigration Department requires parent or legal guardian signature on application for under-16s. Visa application rule only, no conclusion about letters for visa-free entry or onward Macau travel. | https://www.immd.gov.hk/eng/services/visas/visit_transit.html | parent or legal guardian | 2026-12-12 |
 | School holidays • evidence limit | Education Bureau publishes general holidays and an example whole-day calendar for 2026/27. The example does not establish uniform closures. | https://www.edb.gov.hk/cd/calendar_e/default.html | An Example of a Whole-day School Calendar | 2026-12-12 |
 | Malaria • local surveillance | October 2026 Centre for Health Protection summary places last indigenous case in 1998. Distinguish imported reports and seek separate advice for onward destinations. | https://www.chp.gov.hk/files/pdf/global_malaria_risk_summary_2026.pdf#page=1 | last indigenous case was reported in 1998 | 2026-12-12 |
+| Lantau itinerary • cable car uphill only | Single standard HKD 205 adult / 100 child. Crystal HKD 240 / 135. Use these single fares for continuing overland to Tai O, not the return product. | https://www.np360.com.hk/en/tickets-promotions/tickets-tours/other-tickets/single-round-trip-cable-car-ticket | Single Trip | 2026-12-12 |
+| Seven-day itinerary • Cotai Water Jet | Hong Kong purchase to Taipa, Cotai Class base HKD 192 weekday day / 209 weekend or public holiday day / 242 night. Ticket required from first birthday. Public holidays in either jurisdiction count. | https://www.cotaiwaterjet.com/ferry-schedule/hongkong-macau-taipa | Children aged one year or older | 2026-12-12 |
+| Cotai city route • child reduction | Under 12 may receive HKD/MOP 20 off a full fare ticket, excluding VIP Cabin. Apply to the itinerary's Cotai operator only. No assumption about free seats under one. | https://www.cotaiwaterjet.com/our-ferries/faq.html | per full fare ticket | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
