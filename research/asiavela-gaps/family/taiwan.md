@@ -1,6 +1,6 @@
 # taiwan · family
 
-台北・日月潭・台南を巡る場合は身長と年齢の両方で判定。高鉄と台北MRTの同伴条件は別。
+台北から日月潭・嘉義・阿里山へ。鉄道とバスは無料人数と座席の条件が異なる。日月潭の船は各社設定。華信航空は膝上と座席利用で区別し、故宮北院は国籍不問。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -16,9 +16,27 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
+| Taiwan Railway • conventional lines | Under 12. Height test under 115 cm free, 115 to under 150 child fare. Show proof for a taller under-six to travel free or a child at least 150 cm but under 12 to pay child fare. | https://www.railway.gov.tw/tra-tip-web/tip/file/874f7267-da06-40e2-9ba7-c17856a45335#page=3 | children under 12 years old | 2026-12-12 |
+| Taiwan Railway • seat | Up to two free children per adult or full-ticket passenger. Excess children and those needing their own reserved seat require child tickets. | https://www.railway.gov.tw/tra-tip-web/tip/file/874f7267-da06-40e2-9ba7-c17856a45335#page=3 | 2 free children per companion | 2026-12-12 |
+| Nantou Bus • child fare | Operator contract gives half fare at 115 to under 150 cm for eligible children, or at 150 cm and above with proof of age under 12. Carry ID. Check exact age 12 separately. | https://ntbus.com.tw/contract.htm | 得購買半票 | 2026-12-12 |
+| Nantou Bus • free rides | Under 115 cm or taller and under six with proof. No seat. Per paying adult one free on reserved services, two on unreserved, additional children half fare. | https://ntbus.com.tw/contract.htm | 對號車最多以一人為限 | 2026-12-12 |
+| Sun Moon Lake • boats | Scenic area authority explicitly leaves ticket pricing to boat operators. No lake-wide child rate. Verify the chosen fleet and package separately. | https://www.sunmoonlake.gov.tw/explore/Faqs?a=57 | 由船家自行訂價 | 2026-12-12 |
+| Chiayi–Alishan • fare base | NT$600 full fare on the Alishan and cypress carriage main-line table. Use the operator's separate child rule, not the THSR table. | https://afrch.forest.gov.tw/EN/0000119 | Cypress wooden carriage (Full Fare) | 2026-12-12 |
+| Forest Railway • half price | 115 to under 150 cm, also taller children under 12 with ID. Below 115 cm or under six with ID if taller, free subject to seat and party limits. | https://afrch.forest.gov.tw/0000270 | 票價按成人票價半數 | 2026-12-12 |
+| Forest Railway • seat | For individual families the free allowance excludes children travelling alone, occupying a seat or beyond two per ticket holder. Group rules differ. | https://afrch.forest.gov.tw/0000270 | 免費孩童但佔座位者 | 2026-12-12 |
+| Alishan • branch fares | Zhushan NT$150 full / 75 half. Shenmu and Zhaoping each NT$100 full / 50 half. These are branch fares only. | https://afrch.forest.gov.tw/0000270 | 半價75元 | 2026-12-12 |
+| Mandarin Airlines • lap infant | Domestic, under two without a seat free, one per accompanying adult. Original proof at purchase and boarding. | https://www.mandarin-airlines.com/Content/%E6%97%85%E5%AE%A2%E9%A0%88%E7%9F%A5-2016100014-32 | 未滿二歲之不占位兒童 | 2026-12-12 |
+| Mandarin Airlines • seat | Under 12 occupying a seat pays 90% of unrestricted one-year domestic economy fare with original documents. Do not apply to promotional prices. | https://www.mandarin-airlines.com/Content/%E6%97%85%E5%AE%A2%E9%A0%88%E7%9F%A5-2016100014-32 | 全額客運票價九折 | 2026-12-12 |
+| Taipei • National Palace Museum | Northern branch Exhibition Hall I, under 18 free regardless of nationality. General individual admission NT$350. | https://www.npm.gov.tw/Articles.aspx?l=1&sno=02007004 | 年齡未滿18歲者。（不分國籍） | 2026-12-12 |
+| Taipei 101 • observatory | Ticket page states free below 115 cm. Separate Taiwanese preschool ID rule. Do not use school group pricing for visiting families or infer Skyline460 eligibility. | https://www.taipei-101.com.tw/tw/observatory/ticket/information3 | Children under 115 cm tall are free. | 2026-12-12 |
+| Taipei Metro • pushchairs | Operator directs pushchair users to lifts and warns against taking a pushchair on an escalator. | https://www.metro.taipei/cp.aspx?n=1CA42956BE125ECD&s=C173FAF89B446F92 | 請改搭電梯 | 2026-12-12 |
+| THSR • onboard facilities | Changing facilities in all train toilets and breastfeeding room in car 5. Distinct from station facilities. | https://en.thsrc.com.tw/ArticleContent/5e3b8b4d-ca1e-447d-b95b-fd7e4e5cccda | Breastfeeding Room is located in Car 5. | 2026-12-12 |
+| Restraints • second tier | Highway Police guidance for covered vehicles, including rentals under Art. 2 above. For 逾二歲至四歲以下 and 十八公斤以下 secure the child in a rear-seat child restraint, rear-facing preferred. One child per seat. | https://www.hpb.npa.gov.tw/ch/app/faq/view?id=2606&module=faq&serno=A24675 | 優先選用後向幼童用座椅 | 2026-12-12 |
+| Arrival card • scope | Immigration requires foreign nationals to submit before arrival unless exempt. This notice does not establish a parental consent rule or a minor exemption. | https://twac.immigration.gov.tw/notice | before arriving in Taiwan | 2026-12-12 |
+| School breaks • baseline only | Education ministry Art. 4 default winter 21 Jan–10 Feb and summer 1 Jul–29 Aug. These are general rules, not confirmed 2027 local term dates. | https://edu.law.moe.gov.tw/LawContent.aspx?KeyWord=%E5%90%84%E7%B4%9A%E5%AD%B8%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%9C%9F%E5%81%87%E6%9C%9F%E8%BE%A6%E6%B3%95&id=FL008424&media=print | 寒假：二十一日 | 2026-12-12 |
+| Mountain extensions | NaTHNaC flags altitude illness at destinations from 2,500 m. Assess actual sleeping elevation and ascent rate before applying to a mountain itinerary. | https://travelhealthpro.org.uk/country/218/taiwan | rate of ascent | 2026-12-12 |
+| Malaria • context | WHO lists Taiwan as certified malaria-free in November 1965. Historical surveillance alone cannot establish a child's prophylaxis needs. | https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who | certified malaria-free in November 1965 | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-マラリアの地域評価、日月潭の遊覧船と長距離バス、動物園の6歳以上の外国人料金は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+日月潭各船社の小児額、南投客運の区間額、タクシー分類と別規則、外国籍未成年の片親渡航書類、添い寝の共通基準、地域別の2027年確定休暇とマラリアの現行旅行勧告は未確認。
