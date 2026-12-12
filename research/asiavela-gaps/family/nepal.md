@@ -17,6 +17,7 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
+| Embassy wording | Embassy guidance for children under 10 says free and instructs applicants to indicate 30 days on the form. Resolve nationality and longer stays against Immigration’s explicit qualifications above. | https://sp.nepalembassy.gov.np/pages/tourist-visa-24/ | must indicate a duration of 30 days | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
