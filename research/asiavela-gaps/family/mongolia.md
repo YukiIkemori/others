@@ -1,6 +1,6 @@
 # mongolia · family
 
-ウランバートルのチンギス・ハーン博物館には外国人児童の別料金あり。市街地のタクシー例外はゴビへの車移動に広げない。
+ナーダム法定休暇は改正後の7月10〜15日。2026年だけの延長と分けた。ゴビの専用車には市街地タクシーの例外を転用できない。MIATの割引証明、フンヌ航空の国内線荷物も確認。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@
 | Hunnu Air | When one adult accompanies two infants, one must have a seat at the child fare and an approved forward-facing car seat under airline policy. The other travels on lap. Confirm exact age 2 and equipment suitability before booking. | https://www.hunnuair.com/en/junior | One adult passenger can accomodate 2 infants | 2026-12-12 |
 | Road travel | Passenger cars require weight and height appropriate additional seats or restraints for children under 10. Check exceptions in rule 23.8. | https://transportation.police.gov.mn/resource/traffic/media/huuli/1_____________________________________________.pdf#page=36 | 10 хүртэлх насны хүүхдийг | 2026-12-12 |
 | Taxi and height exceptions | Rule 23.8 note permits adult lap carriage in rear only in a settlement taxi if compliance impossible. Separate rear belt provision above 140 cm. Legal exceptions are not safety recommendations. | https://legalinfo.mn/mn/detail?lawId=208663 | Суурин газарт суудлын таксигаар | 2026-12-12 |
-| Public holiday law | Published Labour Law lists Naadam 11–15 July. Verify amendments and the 2027 schedule before quoting closures. | https://investmongolia.gov.mn/wp-content/uploads/2023/11/Law-on-Labor-1.pdf?v=20261115121635#page=39 | 11th, 12th, 13th, 14th and 15th of July | 2026-12-12 |
+| Public holiday law | Older translation lists Naadam 11–15 July. Superseded for planning by the amended holiday law below. | https://investmongolia.gov.mn/wp-content/uploads/2023/11/Law-on-Labor-1.pdf?v=20261115121635#page=39 | 11th, 12th, 13th, 14th and 15th of July | 2026-12-12 |
 | Malaria | WHO lists Mongolia in its non-endemic historical category, dated 1963. | https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who | Mongolia \| \| 1963 | 2026-12-12 |
 | Winter | UK health advice flags Ulaanbaatar air pollution especially in winter and greater vulnerability of children. | https://www.gov.uk/foreign-travel-advice/mongolia/health | air pollution in Ulaanbaatar | 2026-12-12 |
 | Hepatitis A | CDC includes infant travel vaccination at 6–11 months. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/mongolia | Infants 6 to 11 months old | 2026-12-12 |
@@ -17,9 +17,25 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
 | UK travel advice | Adults travelling with children other than their own should carry a notarised parent or guardian letter. This UK advice does not establish a Mongolian immigration rule for every nationality. | https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements | a notarised letter from the parents | 2026-12-12 |
+| Border scope • citizenship | Border agency's posted procedure §1.2 concerns Mongolian citizens under 18 going abroad. Do not turn these exit controls into foreign visitor consent requirements. | https://border.gov.mn/news/293/single/476 | Монгол Улсын иргэн 18 нас хүртэлх | 2026-12-12 |
+| Budapest • visa file | Parent or legal guardian may submit for under-18s. Child's appearance may still be required. Application procedure, not a general border exemption. | https://budapest.mfa.gov.mn/en-frequently-asked-questions/ | may request the child’s presence | 2026-12-12 |
+| Visa exclusion | Mission's F3 provision concerns under-16s with at least one Mongolian parent. Do not apply this birth-certificate checklist to unrelated tourist visa categories. | https://budapest.mfa.gov.mn/en-visa-general-information/ | at least one Mongolian parent | 2026-12-12 |
+| MIAT • age bands | Carrier lists 90% off base fare for lap infants below two and 25% off base for 2 to under 12. Taxes and other charges excluded. Verify eligible inventory before use. | https://www.miat.com/mn/news/infant-child-discount | үндсэн үнээс 25% хөнгөлөлттэй | 2026-12-12 |
+| MIAT • proof | Discount page lists birth certificate, passport and guardianship evidence. Confirm document combination for the traveller. Airline requirements distinct from immigration. | https://www.miat.com/mn/news/infant-child-discount | Асран хамгаалагч болохыг нотлох | 2026-12-12 |
+| Hunnu Air • domestic flight | Domestic table lists one checked piece, infant 10 kg, economy 15 kg, business 32 kg. Do not assume additional stroller allowance for the lake connection. | https://www.hunnuair.com/en/travelinfo | not exceeding 10 kg | 2026-12-12 |
+| Domestic rail • transport rules | §2.5.1 up to three children aged 0–4 without separate places free per passenger, recorded on ticket. From the fourth buy child ticket. Verify current carrier terms. Not K23. | https://mrt.gov.mn/upload/files/Tumur_Zamaar_Zorchigch_Achaa_Teeverleh_durem.pdf#page=2 | 0-4 насны 3 хүртэлх | 2026-12-12 |
+| Domestic rail • seating | §2.5 lists a seated concession ticket for 5 to under 12. Amount not established by this clause. | https://mrt.gov.mn/upload/files/Tumur_Zamaar_Zorchigch_Achaa_Teeverleh_durem.pdf#page=2 | хөнгөлөлттэй зорчих тасалбар | 2026-12-12 |
+| Road passenger services | Rule 8.1.9 lists ages 0–5 under parental care free, six to under 12 with seat at half adult tariff on specified international, intercity and local services. Check operator. Not a private Gobi vehicle quote. | https://legalinfo.mn/mn/detail?lawId=210718 | том хүний 50 хувийн тарифаар | 2026-12-12 |
+| Ulaanbaatar • bus offer | Aug 2026 city child programme reports MNT 200 and three transfers. Eligibility for visitors and card issue unconfirmed. Do not cost as automatic visitor fare. | https://www.gov.mn/news/n/8828 | гурван удаа дамжин суух | 2026-12-12 |
+| South Gobi museum | Venue lists foreign MNT 20,000 and a free 0–16 group, without explaining overlap. Check foreign children's status separately. Not Chinggis Khaan Museum. | https://museum.om.gov.mn/Post/7 | 0-16 насны хүүхэд | 2026-12-12 |
+| Naadam • corrected dates | Legal database holiday law as amended June 2022 lists 10–15 July. Indexed official text, clean law link unavailable for direct verification. Prefer this range to older translation, confirm annual changes. | https://legalinfo.mn/mn/detail?lawId=399 | 7 дугаар сарын 10, 11, 12, 13, 14, 15 | 2026-12-12 |
+| Naadam • special 2026 change | Government made 16–17 July 2026 rest days, yielding a ten-day break including weekends. Do not roll forward to 2027. | https://www.gov.mn/news/n/afd7 | нийт 10 хоног | 2026-12-12 |
+| Capital school year | 2026–27 four-term structure. Capital moves to independent work in third December week then three weeks off. Independent work is not itself vacation. | https://moe.gov.mn/post/181750 | гурван долоо хоног амарна | 2026-12-12 |
+| Summer • school stages | Primary after May classes, middle and upper from second week of June under ministry description. Check school-specific dates. | https://moe.gov.mn/post/181750 | тавдугаар сарын хичээл дуусмагц | 2026-12-12 |
+| Trek and camp health | CDC recommends tick-borne encephalitis vaccination for extensive exposure in endemic areas. Assess actual route around forests and lake with clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/mongolia | exposure to ticks | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO recorded no national use law at survey date. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-mng.pdf | National child restraints use law No | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as common in Mongolia. Rabies vaccines may only be available in larger suburban/urban medical facilities. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/mongolia | commonly found in Mongolia. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-ゴビの移動日、鉄道と国内便の小児料金、デング熱、外国人未成年者の入国書類は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+片親での外国人入国、運転手付き車・レンタカーの座席供給、ゲル宿泊条件、各公園と乗馬の年齢、国際列車の割引、2027年の振替、駅の乳児設備は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
