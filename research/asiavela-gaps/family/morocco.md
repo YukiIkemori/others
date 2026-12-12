@@ -1,6 +1,6 @@
 # morocco · family
 
-マラケシュの庭園は10歳未満、鉄道では4歳未満が無料条件の目安。高速列車の固定額を他路線に適用しない。
+ラバトのトラムは4歳未満膝上・7歳未満同伴・ベビーカー折畳み。CTMは4歳から全額。片親の推奨書類と第三者同行の要件、私用車前席の禁止を分離。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -17,9 +17,27 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
+| Visa applications only | Consular form requires a separate application per passport for children where a visa is needed. No inference about consent for visa-exempt visitors. | https://www.consulat.ma/sites/default/files/inline-files/Arabe%20-%20Formulaire-visa.pdf#page=3 | demande séparée obligatoire pour chaque passeport | 2026-12-12 |
+| Entry • French traveller guidance | France advises a valid passport for minors and recommends evidence of kinship such as a birth-certificate or family-book copy. Confirm with Moroccan immigration. | https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour | copie de l’acte de naissance ou du livret de famille | 2026-12-12 |
+| Mother travelling alone with child | French guidance recommends paternal authorisation. Divorced accompanying parent advised to carry custody judgment copy. Do not turn recommendations into universal entry law. | https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour | autorisation du père si l’enfant voyage avec sa mère seulement | 2026-12-12 |
+| Unaccompanied or third party | Same French guidance calls for parental authorisation with legalised signatures in these cases. Distinguish travel with a parent. | https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour | autorisation de ses parents revêtue de leur signature légalisée | 2026-12-12 |
+| Exit • Moroccan parent | US advisory flags possible departure difficulty for a US-passport child born to a Moroccan parent without that parent's permission, even after divorce. | https://travel.state.gov/en/international-travel/travel-advisories/morocco.html | without the Moroccan parent’s permission | 2026-12-12 |
+| CTM coach • under 4 | No fare for one under-4 per adult, on lap throughout. Not a reserved seat. | https://ctm.ma/aide-et-faq-ctm/ | à raison d’un enfant par adulte | 2026-12-12 |
+| CTM coach • 4 and up | CTM requires a seat and full fare from 4. Use route-specific fare, not rail discounts. | https://ctm.ma/aide-et-faq-ctm/ | Il doit payer un billet plein tarif | 2026-12-12 |
+| Rabat–Salé tram • fares | Under 4 travels free on accompanying adult's lap. Under 7 must be accompanied. | https://www.tram-way.ma/fr/tram-mode-demploi/ | Les enfants de moins de sept ans doivent être accompagnés | 2026-12-12 |
+| Rabat–Salé • pushchairs | Use centre doors on all trams. Operator requires folding on board. | https://www.tram-way.ma/fr/tram-mode-demploi/ | Les poussettes sont acceptées à condition qu'elles soient pliées | 2026-12-12 |
+| Casablanca • Tramway and Busway | Under 4 free with an adult. Do not transfer Rabat rules. | https://www.casatramway.ma/propos/foire-aux-questions | enfants de moins de 4 ans peuvent se déplacer gratuitement | 2026-12-12 |
+| Air • seat and discount | Royal Air Maroc describes an individual seat and child discount for ages “2 to 12” at departure. Percentage varies with destination and ticket, verify exact 12th birthday and domestic quote. | https://www.royalairmaroc.com/sa-en/children-and-pregnancy/children | The discount percentage varies depending on the destination | 2026-12-12 |
+| Marrakech • Jamaâ el-Fna museum | Foundation lists MAD 10 under 18 and students, MAD 40 foreigners. Confirm overlapping foreign minor category before pricing. Museum only. | https://www.fnm.ma/museums/40 | Moins de 18 ans et étudiants 10 DH | 2026-12-12 |
+| Front seat • article 8 | Justice ministry text prohibits under-10s in front seats of private cars. Check rental classification. Article alone does not settle taxis or rear child restraints. | https://adala.justice.gov.ma/api/uploads/2026/09/10/%D9%85%D9%80%D8%B1%D8%B3%D9%80%D9%88%D9%85%20%D8%B1%D9%82%D9%80%D9%85%202.10.420%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%82-1789047194315.pdf#page=6 | طفل تقل سنه عن عشر (10) سنوات في المقاعد الأمامية للسيارات الخاصة | 2026-12-12 |
+| Back seat • agency advice | NARSA reiterates rear seating below 10. No taxi exemption inferred. | https://www.narsa-securiteroutiere.ma/fr/pour-un-voyage-en-toute-securite-conseils-aux-conducteurs-et-voyageurs-a-loccasion-de-laid-al-adha/ | enfants de moins de dix ans | 2026-12-12 |
+| Belt fit • safety guidance | NARSA describes shoulder belt position clear of the neck. Not an age-only release from a statutory restraint duty. | https://www.narsa-securiteroutiere.ma/fr/ce-quil-faut-savoir-pour-bien-attacher-vos-enfants-en-voiture/ | sans appuyer sur le cou | 2026-12-12 |
+| Fixed holidays | National calendar lists 11 January independence manifesto, 14 January Amazigh New Year and 30 July Throne Day. No assumption about extra school closure days. | https://maroc.ma/fr/le-maroc/fetes-nationales-et-religieuses | Nouvel an amazigh | 2026-12-12 |
+| Movable holidays | National calendar uses 1 Shawwal for Eid al-Fitr. Await dated announcements for Gregorian planning. | https://maroc.ma/fr/le-maroc/fetes-nationales-et-religieuses | Aïd Al-Fitr | 2026-12-12 |
+| Typhoid • Morocco | CDC recommends vaccination for most travellers, alongside safe food and water practices. Confirm individual age eligibility. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/morocco | Typhoid vaccine is not 100% effective | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO recorded no national use law at survey date. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-mar.pdf | National child restraints use law No | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as common in Morocco. Rabies vaccines are typically available throughout most of the country. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/morocco | commonly found in Morocco. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-メルズーガ方面バス、デング熱、入国時の同意書、チャイルドシートの車種別条文、2027年の休暇日程を確認できず。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+モロッコ入管による国籍別の片親書類、タクシー例外と自走レンタカーの車両区分・補助具義務、タンジェ航路、ヴォルビリスの外国児料金、2027年学校休暇、デング地域評価は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
