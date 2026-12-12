@@ -15,6 +15,7 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
+| eVisa applicants | Each child and infant needs a separate eVisa even when listed in a parent’s passport. Determine nationality eligibility first. | https://www.evisa.e-gov.kg/ | including infants and children | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
