@@ -1,6 +1,6 @@
 # uae · family
 
-ドバイ・シャルジャ・アブダビ周遊では、メトロの無料基準と車の安全座席基準は別。春休みの時期も確認。
+ドバイ、シャルジャ、アブダビを結ぶ旅程で船便別の無料年齢と博物館の料金を確認。チャイルドシートは4歳当日の扱いが連邦英訳と行政案内で異なる。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -17,9 +17,25 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
+| Different surnames | Lisbon mission advises proof such as birth certificate or guardianship evidence for different surnames. Advice rather than an automatic refusal rule. | https://www.mofa.gov.ae/en/missions/lisbon/search | proof of our relationship | 2026-12-12 |
+| Non-parent travel | Kerala mission says grandparents need written approval from parent or guardian. For stepchildren travelling without biological parent it lists written parental responsibility proof. Verify itinerary and jurisdiction. | https://www.mofa.gov.ae/en/Missions/Kerala/Contact-Us/FAQS | written proof of parental responsibility | 2026-12-12 |
+| Emirates • visa application | Carrier's UAE visa documentation includes Arabic or English birth certificate copy for minors. Confirm specific sponsor and channel. Not a blanket visa-free entry rule. | https://www.emirates.com/us/english/before-you-fly/visa-passport-information/uae-visa-information/ | For minors, a birth certificate copy | 2026-12-12 |
+| Abu Dhabi public buses | Abu Dhabi Mobility fare notice states below ten free. Basic Service scope excludes intercity services. Do not project to Dubai or Ras Al Khaimah coach legs. | https://admobility.gov.ae/en/news/tariffs-for-public-bus-services | free for those under the age of ten | 2026-12-12 |
+| Dubai Ferry • FR1/FR2 | RTA promotion table: under five free, standard one-way AED 50 Silver, 70 Gold. Check current route operation. Not a universal marine tariff. | https://rta.ae/wps/portal/rta/ae/home/promotion/journey-through-waterways | Children under 5 years ride for free | 2026-12-12 |
+| Dubai • round trips | RTA service details list free under two for Dubai Abra TR6 and Dubai Ferry FR4 round trips. Do not transfer FR1/2 terms. | https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=358 | for roundtrips only | 2026-12-12 |
+| Abu Dhabi • family taxis | Tourism board lists four- or seven-seat family taxis for women and people travelling with children under ten. No child seat guarantee. | https://visitabudhabi.ae/en/plan-your-trip/getting-around-abu-dhabi/taxis | children under ten years old | 2026-12-12 |
+| Dubai • hire cars | Dubai Tourism driving guidance calls for approved car seats. Confirm age, fit and equipment with rental provider. Not evidence of a taxi exception. | https://www.visitdubai.com/plan-your-trip/getting-around-dubai/taxi-and-car-rentals | secured in approved car seats | 2026-12-12 |
+| Road law • age discrepancy | English text Art. 31 BIS provides for dedicated protection seats for ages four or younger in vehicles with rear seats, subject to medical documentation. Differs at four from below-four agency wording. Verify current Arabic text and applicability. | https://uaelegislation.gov.ae/en/legislations/1020/download#page=12 | four years old or younger | 2026-12-12 |
+| Front seat • verify | English text uses over ten OR at least 145 cm. Do not infer permission at the age or height boundary or extrapolate to all taxis without confirming current regulation. | https://uaelegislation.gov.ae/en/legislations/1020/download#page=12 | at least 145 cm tall | 2026-12-12 |
+| Sharjah Museum of Islamic Civilization | Under two free, ages 2–12 AED 5, ages 13+ AED 10. School group arrangements separate. | https://sharjahmuseums.ae/en-us/museums/sharjah-museum-of-islamic-civilization | Children (2-12years): 5.00AED | 2026-12-12 |
+| Louvre Abu Dhabi • access | Indexed regulations require adult escort under 13. Single strollers available to borrow free, double-wide strollers barred from galleries. Clean PDF not directly accessible, confirm current conditions. | https://www.louvreabudhabi.ae/-/media/documents-2021/visitor-regulations-english.pdf | double-wide strollers are not allowed | 2026-12-12 |
+| Museum of the Future • supervision | Ticket terms require children 15 or younger to be accompanied by parent or guardian over 21. Verify age-specific ticket price separately. | https://museumofthefuture.ae/en/ticket-terms-and-conditions | parent or guardian over the age of 21 | 2026-12-12 |
+| DXB • pushchairs | Emirates Terminal 3 offers complimentary strollers in departures and connections. No claim about arrivals or other terminals. | https://www.emirates.com/english/family/at-the-airport/ | complimentary stroller in departures and connections | 2026-12-12 |
+| School year • scope | Public and private schools following Ministry curriculum. Students' last day 2 July 2027, staff 9 July. Check international-school calendars separately. | https://www.moe.gov.ae/en/guides/Documents/Academic-Calender-2026-2027/Academic-Calender-2026-2027-En.pdf#page=2 | 02 July 2027 | 2026-12-12 |
+| Yellow fever | CDC entry table: from risk countries at nine months and above including airport transit longer than 12 hours. Check full routing before a combined Oman trip. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/united-arab-emirates | travelers ≥9 months old | 2026-12-12 |
+| Rabies | CDC reports occasional infected dogs and wildlife risk. Discuss likely animal contact and post-exposure care access. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/united-arab-emirates | sometimes found in the United Arab Emirates | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO records a national use law. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-are.pdf | National child restraints use law Yes | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-ブルジュ・ハリファ、長距離バスと船、未成年の入国同意書、2027年宗教祝日の確定日は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+タクシー免除・機材の供給、現行アラビア語法令の満4歳と前席条件、片親入国書類の一律要件、首長国間バスと展望台の小児額、学校別の休みは未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
