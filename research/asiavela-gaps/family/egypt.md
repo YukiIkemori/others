@@ -1,6 +1,6 @@
 # egypt · family
 
-カイロ・ギザ・ルクソール向け。6歳未満の無料入場、学生料金、別売り体験を区別する。
+米国向けの片親書類、学校種別の始業日、ギザからアスワンの外国人学生料金と6歳未満免除を分離。アブシンベルは省庁表と券売表示が異なる。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -17,9 +17,29 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
+| Relationship evidence | US State Department Egypt advice says to carry a birth-certificate copy or alternative proof of legal relationship for each child. Check Egyptian immigration for nationality-specific formalities. | https://travel.state.gov/en/international-travel/travel-advisories/egypt.html | a copy of each child’s birth certificate | 2026-12-12 |
+| One parent • US guidance | For one parent travelling, the US advisory requires notarised consent from the absent parent or proof of sole custody. Do not generalise to every passport without Egyptian confirmation. | https://travel.state.gov/en/international-travel/travel-advisories/egypt.html | must show proof of sole custody | 2026-12-12 |
+| Egyptian nationality • exit | US guidance includes dual US/Egyptian minors in the notarised written permission rule when travelling without the relevant parent or guardian. | https://travel.state.gov/en/international-travel/travel-advisories/egypt.html | All Egyptian minors, including dual U.S. citizens | 2026-12-12 |
+| Rail booking • Cairo to Upper Egypt | The ENR portal shown restricts reservations to Egyptian nationals. No inference about counter sales, other portals or child eligibility. | https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home | Reservation is for Egyptian nationality only | 2026-12-12 |
+| Air • birthday during trip | EgyptAir requires a child ticket for the return when the passenger has moved out of infant status. | https://www.egyptair.com/en/fly/special-services/Pages/baby-care.aspx | a child ticket must be issued | 2026-12-12 |
+| Air • newborns | EgyptAir excludes healthy, non-premature newborns in the first seven days. Premature babies have separate clearance conditions. | https://www.egyptair.com/en/fly/special-services/Pages/baby-care.aspx | within the first seven days after birth | 2026-12-12 |
+| Air • carrycot | Request a bulkhead position at booking at least 48 hours ahead. Front seat reservation may attract a fee depending on class. | https://www.egyptair.com/en/fly/special-services/Pages/baby-care.aspx | a seat reservation fee for the front seat may apply | 2026-12-12 |
+| Giza • foreign area admission | Ministry lists adult EGP 700, student EGP 350. Excludes pyramid interiors including the Great Pyramid. Student proof required, no automatic 6–12 price. | https://egymonuments.gov.eg/archaeological-sites/giza-plateau/ | Area entry: Adult: EGP 700/ Student: EGP 350 | 2026-12-12 |
+| Cairo • NMEC only | National Museum of Egyptian Civilization, foreign adult EGP 550, student EGP 300, under 6 free. Separate from GEM. | https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec | adults: 550 EGP/ students: 300 EGP | 2026-12-12 |
+| Luxor • Valley of the Kings | Under 6 free. Student ID required with age ceiling 24. Check separately ticketed tombs. | https://egymonuments.com/locations/details/ValleyOfKings | Free entry for children below 6 years | 2026-12-12 |
+| Valley of the Kings • rates | Foreign visitor adult EGP 750, eligible student EGP 375. Aged 6–12 alone does not establish student eligibility. | https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/ | Adult: EGP 750/ Student: EGP 375 | 2026-12-12 |
+| Aswan • Philae | Under 6 free at site, student ID required. Does not price the boat crossing. | https://egymonuments.com/details/PhilaeTemple | Free entry for children below 6 years | 2026-12-12 |
+| Philae • admission | Foreign adult EGP 550, student EGP 275. Panorama has separate listing. | https://egymonuments.gov.eg/archaeological-sites/philae/ | Adult: EGP 550/ Student: EGP 275 | 2026-12-12 |
+| Abu Simbel • ministry table | Foreign adult/student EGP 750/375 standard, 1,200/600 on 22 February and 22 October. Confirm current payable amount before quoting. | https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel/ | Adult: EGP 1200/ Student: EGP 600 | 2026-12-12 |
+| Abu Simbel • ticket site | Under 6 free. First displayed standard pair EGP 822/445.5 differs from ministry. Category labels and reason for difference unconfirmed, do not infer a surcharge. | https://www.egymonuments.com/locations/details/AbuSimbelTemple | EGP 445.5 | 2026-12-12 |
+| Alexandria • Kom el Shoqafa | Catacombs admit under-6s free. Student tariff requires valid ID, maximum age 24. | https://egymonuments.com/en/locations/details/KomelShoqafaCatacombs | Free entry for children below 6 years | 2026-12-12 |
+| Nile • schistosomiasis | CDC specifically advises avoiding freshwater contact including wading in the Nile and irrigation canals. | https://portugues.cdc.gov/yellow-book/hcp/africa-middle-east/egypt.html | including in the Nile River or irrigation canals | 2026-12-12 |
+| Cruise planning | CDC notes varying onboard medical provision. Check access before Luxor–Aswan sailing with children. | https://portugues.cdc.gov/yellow-book/hcp/africa-middle-east/egypt.html | Onboard medical services vary greatly | 2026-12-12 |
+| Dengue • Egypt | CDC reports increasing dengue in Egypt including among visitors. No city-specific incidence inferred. | https://portugues.cdc.gov/yellow-book/hcp/africa-middle-east/egypt.html | Dengue is increasingly being reported in Egypt | 2026-12-12 |
+| Schools • 2026–27 | State Information Service reports international schools start 6 September 2026, public schools 12 September. These are term starts only. | https://sis.gov.eg/en/media-center/news/egypt-s-education-minister-stresses-adherence-to-sept-6-12-school-start-dates/ | September 12 at public schools and September 6 at international schools | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO recorded no national use law at survey date. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-egy.pdf | National child restraints use law No | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as common in Egypt. Rabies vaccines may only be available in larger suburban/urban medical facilities. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/egypt | commonly found in Egypt. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-寝台列車・ナイル川クルーズ・紅海の船、GEM通常券の外国人6歳以上の額、乳児の国内線実額は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+エジプト入管での各国籍別の片親書類、鉄道・地下鉄・長距離バス・船の子ども運賃、国内航空割引率、タクシーと自走レンタカーの現行法、GEM通常券の現行額（直リンク本文取得不可）、2027年休暇は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
