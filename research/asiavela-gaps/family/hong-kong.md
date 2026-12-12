@@ -1,6 +1,6 @@
 # hong-kong · family
 
-香港島と九龍を往復する日は、天星小輪の上下階と曜日、MTRの券種を分ける。中環駅に育児設備あり。
+空港快線、長洲、ランタオ島、マカオ延長を区別。M+と香港故宮は6歳以下と7〜11歳を分け、M+のベビーカー貸出も確認。旅程内に国内線区間はなく、越境船は別運賃。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -16,9 +16,28 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
+| Airport Express • Hong Kong | Ages 3–11 single or same-day return, HKD 60 Octopus / QR Code column versus HKD 65 Airport Express QR Code Ticket column. Contactless bank card pays adult Octopus rate. | https://www.mtr.com.hk/en/customer/tickets/tf_index.html | Child (aged 3-11) | 2026-12-12 |
+| Airport Express • Kowloon and Tsing Yi | Same child columns respectively HKD 52.50 / 57.50 at Kowloon and HKD 36.50 / 40 at Tsing Yi. Do not treat these as multi-day round trips. | https://www.mtr.com.hk/en/customer/tickets/tf_index.html | Single Journey／Same Day Return | 2026-12-12 |
+| Tourist Octopus • sold version | China T-Union tourist card age 3–11 HKD 110 comprising HKD 42 non-refundable cost and HKD 68 stored value. Separate from card bundled with two airport rides. | https://www.mtr.com.hk/en/customer/tickets/tf_index.html | stored usable value of HK$68 | 2026-12-12 |
+| MTR • pushchair | Operator safety guide directs passengers with a pram to lifts. Do not assume a step-free path at every street exit. | https://www.mtr.com.hk/archive/corporate/en/publications/images/MTR-TravelSafely-Booklet-2022-en.pdf#page=3 | always use the lift | 2026-12-12 |
+| Central–Cheung Chau • Mon–Sat | Transport Department from 1 April 2026, non-holidays ages 3–11 single HKD 8.30 ordinary class, 13 deluxe, 16.40 fast. | https://www.td.gov.hk/filemanager/en/content_1408/Traffic%20Advice%20Service%20and%20Fare%20Adjustments%20of%20Six%20Major%20Outlying%20Island%20Ferry%20Routes%201%20Apr%202026%20English.pdf#page=2 | $8.3 $13.0 $16.4 | 2026-12-12 |
+| Cheung Chau • Sundays and public holidays | Same child single HKD 12.40 ordinary, 19 deluxe, 23.80 fast. Under three with adult free in both day bands. | https://www.td.gov.hk/filemanager/en/content_1408/Traffic%20Advice%20Service%20and%20Fare%20Adjustments%20of%20Six%20Major%20Outlying%20Island%20Ferry%20Routes%201%20Apr%202026%20English.pdf#page=2 | $12.4 $19.0 $23.8 | 2026-12-12 |
+| Cheung Chau • return restriction | Holiday return product requires starting on the island. Exclude from a Central-origin visitor calculation. | https://www.td.gov.hk/filemanager/en/content_1408/Traffic%20Advice%20Service%20and%20Fare%20Adjustments%20of%20Six%20Major%20Outlying%20Island%20Ferry%20Routes%201%20Apr%202026%20English.pdf#page=2 | first trip must start from Cheung Chau | 2026-12-12 |
+| Macau extension • TurboJET | 25 Apr 2026 tariff for Outer Harbour / Taipa, age 1–11 discount $18 per trip in Economy and Super only. Economy base $194 weekday day, $212 weekend or holiday day, $242 night. Not an airport ferry tariff. | https://www2.turbojet.com.hk/announcement/fare-adjustment-effective-from-april-25-2026/ | $18 per trip discount | 2026-12-12 |
+| New Lantao Bus | Under 12 half adult single fare rounded up to next HKD 0.10 where needed, except specified routes. Confirm Tai O service tariff separately. | https://www.nlb.com.hk/sc/passenger-information/notice-to-passengers | 除特別指定的路線外 | 2026-12-12 |
+| New Lantao Bus • no seat | Accompanied under-fours not occupying seats ride free, maximum two per adult passenger. | https://www.nlb.com.hk/sc/passenger-information/notice-to-passengers | 每位成人乘客可免費帶同最多兩名 | 2026-12-12 |
+| Tsim Sha Tsui • sightseeing bus | Citybus sightseeing service from Kai Tak Cruise Terminal to Tsim Sha Tsui notice lists HKD 48.40 single, half fare under 12. Selected dates only. Do not generalise to regular city routes. | https://mobile.citybus.com.hk/pdf/E202601394a03.pdf#page=4 | Half fare for Children under the age of 12 | 2026-12-12 |
+| Ngong Ping 360 • cable car | Ages 0–2 free, 3–11 child tariff, under-12s need companion aged 15 or above. Age proof may be requested. | https://www.np360.com.hk/en/tickets-promotions/tickets-tours/cable-car-tickets | person aged 15 or above | 2026-12-12 |
+| Ngong Ping 360 • return | Child HKD 150 Standard, HKD 220 Crystal, HKD 185 mixed Crystal and Standard. Standard adult HKD 295. Excludes attractions. | https://www.np360.com.hk/en/tickets-promotions/tickets-tours/cable-car-tickets | Round Trip Cable Car Ride from Standard Cabin | 2026-12-12 |
+| M+ • West Kowloon | Through six no ticket. Children 7–11 HKD 100 concession, standard HKD 190. Confirm student status separately for older children. | https://www.mplus.org.hk/en/plan-your-visit/ | children ages 7 to 11 | 2026-12-12 |
+| M+ • family sets | Listed combinations HKD 250 one adult plus one child, HKD 400 two adults plus one child. Verify combo conditions with ticket selection. | https://www.mplus.org.hk/en/plan-your-visit/ | Kid & Adult Combo | 2026-12-12 |
+| M+ • pushchair | Permitted inside galleries. Free loans first come, first served. Availability cannot be guaranteed. | https://www.mplus.org.hk/en/plan-your-visit/ | baby strollers in the galleries | 2026-12-12 |
+| Hong Kong Palace Museum • Galleries 1–7 | Up to six free. Ages 7–11 HKD 35 regular dated slot or HKD 45 flex within specified month. Adult HKD 70 or 90 respectively. | https://www.hkpm.org.hk/en/visit/ticket/ | children (age 7 to 11) | 2026-12-12 |
+| Palace Museum • special exhibition | Silk Roads, 11 Dec 2026 to 5 May 2027. Child concession regular HKD 75, flex HKD 90. Keep this dated exhibition separate from general admission. | https://www.hkpm.org.hk/en/visit/ticket/ | 11.12.2026 – 05.05.2027 | 2026-12-12 |
+| Visit / transit application | Immigration Department requires parent or legal guardian signature on application for under-16s. Visa application rule only, no conclusion about letters for visa-free entry or onward Macau travel. | https://www.immd.gov.hk/eng/services/visas/visit_transit.html | parent or legal guardian | 2026-12-12 |
+| School holidays • evidence limit | Education Bureau publishes general holidays and an example whole-day calendar for 2026/27. The example does not establish uniform closures. | https://www.edb.gov.hk/cd/calendar_e/default.html | An Example of a Whole-day School Calendar | 2026-12-12 |
+| Malaria • local surveillance | October 2026 Centre for Health Protection summary places last indigenous case in 1998. Distinguish imported reports and seek separate advice for onward destinations. | https://www.chp.gov.hk/files/pdf/global_malaria_risk_summary_2026.pdf#page=1 | last indigenous case was reported in 1998 | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-迪士尼の一般券、ピークトラムの現行年齢区分、空港バス、マラリアの地域評価は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+山頂纜車の現行料金は本文取得不可。大澳行き11番の区間運賃と例外、旅客タクシーとレンタカーの車両区分、片親・査証免除入境時の追加書類、学校ごとの休暇、共通の宿泊条件は未確認。
