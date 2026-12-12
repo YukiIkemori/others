@@ -1,6 +1,6 @@
 # uzbekistan · family
 
-タシケント・サマルカンド・ブハラは鉄道の席数を先に計算。子の入国特例は同伴者と旅券に条件がある。
+都市交通と長距離バスでは小児の扱いが異なる。運輸省FAQは出生証明ともう一人の親の同意を挙げるが入国要件とは分ける。前席の拘束具規則も確認。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -14,9 +14,24 @@
 | Measles before international travel | US CDC recommends an early MMR dose at 6–11 months, followed by the routine series. Check the child’s national schedule and individual eligibility with a clinician. This is not an entry rule. | https://www.cdc.gov/measles/travel/ | early dose at ages 6–11 months | 2026-12-12 |
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
+| Border • legal representative | Government text for under-16s requires foreign passport or biometric travel document and legal representative. Duration tied to accompanying person's entry visa, capped at 90 days. Confirm if adult enters visa-free. | https://gov.uz/en/advice/NaN/document/1580 | сопровождаемых их законными представителями | 2026-12-12 |
+| Bus station • documents | Transport ministry bus FAQ on free travel below five asks for birth certificate and other parent's consent document. Check with carrier for visiting families. Not an immigration instruction. | https://gov.uz/ru/mintrans/faq?activity_id=539 | согласие второго родителя | 2026-12-12 |
+| City public transport | Government guide lists children below seven for free carriage, excluding taxis. Confirm service and whether a seat is needed. Separate from intercity tariffs. | https://gov.uz/ru/advice/NaN/document/339 | детей в возрасте до 7 лет | 2026-12-12 |
+| City transport • prams | Same free carriage list includes a child's pram. No implication of step-free stations or unfolded use. | https://gov.uz/ru/advice/NaN/document/339 | другой специальной коляски | 2026-12-12 |
+| Bus • own child | One child below five free without a separate place. Five to ten gets own seat with 50% off full fare. Check exact tenth birthday and route. | https://gov.uz/ru/advice/73/document/1717 | без предоставления отдельного места | 2026-12-12 |
+| Bus • siblings | Guidance for two or more under ten says one free, others seated at half off. Confirm which child qualifies if all are at least five. Do not extrapolate to rail. | https://gov.uz/ru/advice/73/document/1717 | один из них перевозится бесплатно | 2026-12-12 |
+| Bus • seating | Six front places are reserved collectively for passengers with preschool children, pregnant riders, elderly and disabled people. Not individual seat guarantees. | https://gov.uz/ru/advice/73/document/1717 | 6 передних мест | 2026-12-12 |
+| Uzbekistan Airways | One child under two per adult may travel without separate seat. Airline separately quotes EUR 10 for sale of unaccompanied child carriage domestically. Not the regular child fare. | https://www.uzairways.com/assets/mag/spr2026.pdf#page=131 | fee of 10 euros | 2026-12-12 |
+| Front seat • rule 159 | 22 October 2025 legal version prohibits under-12s up front without a special child restraint. Check amendments and vehicle class. Do not treat WHO historical coding as clearance. | https://lex.uz/uz/acts/-5953883?ONDATE=22.10.2025+00 | bolalarni ushlab turuvchi maxsus qurilma | 2026-12-12 |
+| Restraint guidance | Decree's awareness provision promotes special seats under seven and belts with retention device from seven to under 12. Do not read outreach language as a universal rental obligation. | https://lex.uz/uz/docs/-5953883 | maxsus bolalar oʻrindigʻida | 2026-12-12 |
+| Rear seat • distinction | Government belt advice lists under-12s seated in rear among exceptions. This concerns seat belts only. Verify changes before relying, especially in a taxi. | https://gov.uz/ru/advice/NaN/document/327 | на заднем сиденье автомобиля | 2026-12-12 |
+| Samarkand • Registan | Official sales page splits Uzbek citizens and foreign guests first. Foreign child price unconfirmed at selection page. Do not reuse local concession. | https://tickets.registon.uz/ | Xorijiy mehmon | 2026-12-12 |
+| School breaks • general regulation | Autumn six calendar days starting 4 Nov, winter 14 from 28 Dec, spring seven from 21 Mar. Standing pattern, not a confirmed 2027 calendar. | https://gov.uz/ru/advice/65/document/1522 | зимние каникулы - 14 календарных дней | 2026-12-12 |
+| Typhoid | CDC recommends consideration for poor sanitation or unsafe water, long visits or visiting friends and relatives. Discuss age suitability before rural extensions. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/uzbekistan | poor sanitation and unsafe water | 2026-12-12 |
+| Hepatitis B | CDC recommends vaccination for unvaccinated travellers of all ages going to Uzbekistan. Check child's existing series. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/uzbekistan | unvaccinated travelers of all ages | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO recorded no national use law at survey date. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-uzb.pdf | National child restraints use law No | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as common in Uzbekistan. Rabies vaccines may only be available in larger suburban/urban medical facilities. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/uzbekistan | commonly found in Uzbekistan. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-レギスタン広場の外国人小児料金、デング熱の地域評価、2027年ナヴルーズ連休日程は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+外国人の片親入国書類、バス複数児と満10歳の扱い、車種別・後席の最新適用、レギスタン等の外国籍児童料金、2027年の学校別振替、駅のおむつ台は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
