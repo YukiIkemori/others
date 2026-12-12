@@ -1,6 +1,6 @@
 # uae · connectivity
 
-ドバイ・アブダビの7日間。到着時の無料枠と有料の音声付きプランを分け、ネット通話は当局の条件を参照。
+ドバイ入国時のdu無料枠、アブダビ空港の24時間窓口、ドバイ発のシャルジャ・アブダビ行きRTAバスWi-Fiを照合。音声アプリはTDRAの許可範囲に限定。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -12,7 +12,24 @@
 | Voice and video over internet | TDRA warns use is likely illegal unless service is provided by or with a licensee or approved by TDRA. Technical availability is insufficient. | https://tdra.gov.ae/en/FAQs | approved by TDRA | 2026-12-12 |
 | Abu Dhabi AUH | Airport confirms free Wi-Fi throughout its terminal. | https://www.zayedinternationalairport.ae/en/flights-and-check-in/connecting-at-auh/things-to-do-at-auh | complimentary high-speed Wi-Fi throughout the terminal | 2026-12-12 |
 | Network | e& mobile coverage map has technology and location controls. Check Al Ain and Ras Al Khaimah individually. No continuous desert coverage inferred. | https://prodnew.etisalat.ae/en/c/coverage-map.html | Enter Any Location | 2026-12-12 |
+| Visitor limit | TDRA permits up to two SIMs per provider for visitors. Passport registration is time-limited and subject to the operator’s terms. | https://tdra.gov.ae/en/FAQs | two SIM cards per service provider | 2026-12-12 |
+| e& issuance | Have the physical passport and visa copy available. e& limits Visitor Line orders to two per passport. Online payments require 3-D Secure cards. | https://www.eand.ae/en/c/mobile/add-ons/visitor-line-terms-and-conditions.html | physical passport and visa copy | 2026-12-12 |
+| e& expiry | Line validity follows the arrival visa, separate from purchased bundle durations. e& provides SMS status notices and disallows refunds on purchased plans. | https://www.eand.ae/en/c/mobile/add-ons/visitor-line-terms-and-conditions.html | validity of your VISA | 2026-12-12 |
+| e& pack types | Support lists visitor packs for 24 or 48 hours and 7, 14 or 28 days. Do not assume all expire after 28 days. | https://prodnew.etisalat.ae/en/c/support/mobile/prepaid/visitor-line/overview-and-benefits.html | 24 hours, 48 hours | 2026-12-12 |
+| Dubai immigration offer | Dubai Tourism’s March 2025 guidance lists a complimentary du SIM with 10 GB for 24 hours at DXB or DWC immigration for travellers above 18 on transit, visit or arrival visas and GCC citizens. Check current issue at the desk. | https://www.visitdubai.com/en/articles/sim-card-for-tourists | above the age of 18 | 2026-12-12 |
+| du digital entry | Operator’s indexed shop offers 10 GB for 24 hours with digital activation. The public shop needs JavaScript. Recheck before relying on the offer. | https://shop.du.ae/en/personal/prepaid/du-tourist-prepaid-plans | 10 GB data valid for 24 hrs | 2026-12-12 |
+| du unlimited tourist tiers | Indexed operator shop lists AED 199 for 7 days and 100 local/international minutes, AED 299 for 14 days and 200 minutes, AED 499 for 28 days and 400 minutes. Final checkout, destination list and fair use unconfirmed. | https://shop.du.ae/en/personal/prepaid/du-tourist-prepaid-plans | 28 days validity AED 499 | 2026-12-12 |
+| du corroboration | Operator manual also shows unlimited 7 and 14-day tiers at AED 199 and 299. This older document alone does not confirm ongoing sales. | https://www.du.ae/sites/duaediscovery/common/pdfs/du-Tourist-Sim-Manual-Digital-V1.pdf#page=4 | Unlimited Data | 2026-12-12 |
+| Dubai e& locations | DXB lists e& at T1, T2 main terminal and T3 arrivals. No T1 hall or hours inferred. | https://dubaiairports.ae/experiences/services/details/etisalat | Terminal 3 - Arrivals | 2026-12-12 |
+| Abu Dhabi alternative | Virgin Mobile sells SIMs and eSIMs around the clock after immigration at AUH arrivals. Store on right and kiosk on left. | https://www.zayedinternationalairport.ae/en/shop-dine-and-experience/shopping/shops/virgin-mobile | Arrivals after immigration | 2026-12-12 |
+| Permitted internet calling | TDRA lists Microsoft Teams, Zoom, BOTIM and GoChat. Google Meet is listed for meetings only. Do not generalise to every calling feature or unlisted app. | https://tdra.gov.ae/en/about/tdra-sectors/information-and-digital-government/departments/policy-and-programs-department/internet-guidelines | Google Meet (Meeting only) | 2026-12-12 |
+| e& money eligibility | Terms §§3.1–3.2 require UAE residence, age 18+, Emirates ID, phone number and face picture. A non-resident tourist cannot qualify with a visitor line alone. | https://www.eandmoney.com/content/dam/ewallet/docs/terms-and-conditions-en.pdf#page=2 | a resident of the UAE | 2026-12-12 |
+| Roaming example | Singtel Singapore lists 5G roaming with both Etisalat and du. Rates and eligibility depend on home subscription. Do not extend a UAE domestic pack to Oman. | https://www.singtel.com/personal/products-services/mobile/roaming/destination/united-arab-emirates-uae | Preferred du | 2026-12-12 |
+| Dubai airport Wi-Fi | Dubai Airports announced unlimited free passenger Wi-Fi at DXB and DWC in 2016. Historical launch, no speed or current sign-in claim. | https://media.dubaiairports.ae/passengers-enjoy-unlimited-free-high-speed-wi-fi-at-dxb-and-dwc | unlimited free high-speed Wi-Fi | 2026-12-12 |
+| Dubai intercity buses | Dubai RTA reports free Wi-Fi on all 259 of its intercity buses in July 2025, explicitly including Dubai–Sharjah and Dubai–Abu Dhabi journeys. No extension to other operators or the Jebel Jais road. | https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/providing-free-wi-fi-on-all-intercity-buses | 259 intercity buses | 2026-12-12 |
+| Old Dubai connections | Free Wi-Fi listings include Al Ghubaiba bus and marine stations, Union and Ibn Battuta bus stations and Al Seef marine station. Not a promise on boats. | https://www.rta.ae/wps/portal/rta/ae/home/promotion/free-public-wifi | Al Ghubaiba Station | 2026-12-12 |
+| Al Ain and Ras Al Khaimah | TDRA links separate Etisalat and du network maps. Check each stop individually. A city result does not establish coverage on Jebel Jais or the desert road. | https://tdra.gov.ae/en/tdra-initiatives/service-coverage-interactive-maps | DU Network Coverage Map | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-無料枠の終了日、各店営業時間、海外回線別条件、砂漠での実測は未確認。 指紋・ビデオ認証、IMEI登録の期限と費用、決済の番号条件、通信規制は明記した範囲以外では根拠不足。
+duの店頭料金・速度制限と無料枠の終了日、DXB全窓口時間、e&の現行新規料金、指紋・ビデオ、旅行者IMEI期限・費用、ジェベルジャイスとアルアイン方面の連続受信は未確認。
