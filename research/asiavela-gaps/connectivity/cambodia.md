@@ -1,6 +1,6 @@
 # cambodia · connectivity
 
-アンコール遺跡とプノンペンの7日間なら、網内限定の通話と網外通話を分けて比較できる。
+テチョ国際空港のSmartは24時間、Cellcardは両主要空港で7時〜深夜0時。シェムリアップ空港バス待合所の無料接続と、アンコール・首都・カンポットの携帯網を分けた。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -9,7 +9,21 @@
 | Cellcard eSIM | Foreigners registering with Cellcard need valid passport and visa. Confirm specific Traveller bundle compatibility. | https://www.cellcard.com.kh/en/get-sim | valid passport with a valid visa for foreigners | 2026-12-12 |
 | Smart eSIM | SmartNas and carrier website among purchase channels. Valid passport accepted for identification. | https://www.smart.com.kh/smart-esim | a valid passport | 2026-12-12 |
 | Sihanoukville only | Free unlimited arrivals and departures access via VINCI Airports wifi and browser. Does not establish service at Techo or Siem Reap. | https://kos.cambodia-airports.aero/services/wifi | free and unlimited Wi-Fi | 2026-12-12 |
+| Smart at Techo | International arrivals exit, booth B10 in Kandal. Smart lists 24-hour operation Monday–Sunday and public holidays. Applies to this booth, not every carrier. | https://www.smart.com.kh/shop-finder | Monday-Sunday/Public Holiday 24h | 2026-12-12 |
+| Cellcard airports | Techo and Siem Reap Angkor counters both list Monday–Sunday 07:00 to midnight. Directory names Siem Reap International Airport with Angkor International Airport as address. Late-night hours differ from Smart at Techo. | https://www.cellcard.com.kh/en/cellcard-stores | Monday – Sunday 7:00AM – 12:00AM | 2026-12-12 |
+| Cellcard allowances | Three-day package includes 30 on-net minutes and texts each, 15-day package 150 each. USD 20 for 30 days adds 30 GB and 300 on-net minutes and texts each. No off-network quota inferred. | https://www.cellcard.com.kh/mobile/traveller-sim | Traveller SIM for 30 Days | 2026-12-12 |
+| Smart verification | Online registration flow identifies SIM by serial and phone numbers. Upload passport scan and complete biometric face scan. Additional checks possible. Not a statement that fingerprints or a live video call are required. | https://www.smart.com.kh/sim-registration | Face scan | 2026-12-12 |
+| Smart eSIM setup | Compatible handset, Wi-Fi and ID or passport. Smart Shop also listed. Special-number discount through 31 Dec 2026 is not a Traveller data tariff. | https://www.smart.com.kh/smart-esim | connected to a Wi-Fi network | 2026-12-12 |
+| Cellcard eSIM fees | Digital eSIM fee waiver lists specific AO MOBILE subscriptions, excluding number and plan charges from the waiver. Traveller pack not among listed qualifying offers. Do not assume free migration. | https://www.cellcard.com.kh/en/get-sim | Phone number and plan fees are not included | 2026-12-12 |
+| Metfone comparator only | General recurring package, USD 6 for 30 days, 60 GB plus 150 on-network minutes and 150 on-network SMS. This is not a quoted visitor starter price or proof of foreign eligibility. | https://metfone.com.kh/kh/detail-package/mobile/96 | ទិន្នន័យ: 60GB | 2026-12-12 |
+| Australian roaming | Cambodia listed by Telstra Australia in Zone 2. Eligible Day Pass AUD 10 per day for 2 GB and unlimited standard calls and SMS. Domestic tourist SIM registration is a separate process. | https://www.telstra.com.au/international-roaming | Cambodia | 2026-12-12 |
+| Bakong Tourists | National Bank onboarding starts with registration email and OTP delivered by email, then name and date of birth. No local phone number shown in those steps. Funding checks separate. | https://bakong.nbc.gov.kh/download/Bakong_tourists_documents.pdf#page=2 | Enter Email to Register | 2026-12-12 |
+| Merchant QR payments | Tourist application describes card linking, transferring money to wallet and scanning KHQR at merchants. Does not establish universal foreign card support. | https://bakong.nbc.gov.kh/download/Bakong_tourists_documents.pdf#page=1 | Link your card | 2026-12-12 |
+| Siem Reap airport bus | Airport says free Wi-Fi while waiting at airport bus station after exiting arrivals, counter on the left. Does not establish terminal-wide or onboard availability. | https://english.sai-airport.com/jcjtjb/38836.jhtml | Free Wi-Fi is available while you wait. | 2026-12-12 |
+| Techo evidence limit | Airport confirms Wi-Fi for Plaza Premium First in departures. Airside lounge evidence cannot be used for general arrivals connectivity. | https://www.techoairport.com.kh/facilities-and-services/lounges-and-vip | High-speed Wi-Fi | 2026-12-12 |
+| Seven-day route | Smart reported over 400 5G sites in Phnom Penh and nearly 40 in Siem Reap as of 27 Jan 2026. Counts are regional rollout evidence. No coverage inference for individual Angkor temples or bus corridor. | https://www.smart.com.kh/articles/326/smart-drives-rapid-5g-expansion-across-cambodia-deploying-over-600-sites-in-the-first-month-reaching-to-21-cities-and-provinces | Phnom Penh: over 400 sites | 2026-12-12 |
+| Kampot extension | Smart checker lists Kampot province locations under 4G/5G Wi-Fi. This is not proof of continuous handset data from Phnom Penh, at pepper farms or along the river. | https://www.smart.com.kh/coverage-checker | 5G Wi-Fi or 4G Wi-Fi | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-テチョ・シェムリアップのWi-Fiと営業時間、海外回線条件、遺跡内の携帯受信は固定無線向け検索から推定できない。 指紋・ビデオ認証、IMEI登録の期限と費用、決済の番号条件、通信規制は明記した範囲以外では根拠不足。
+テチョ一般エリアのWi-Fi、各社旅行パックのeSIM対応、Metfone旅行者初期額、指紋・ビデオ・IMEIと規制は未確認。Smartの顔スキャンとビデオ通話は別。遺跡内・長距離バス・農園別の携帯受信は特定できない。
