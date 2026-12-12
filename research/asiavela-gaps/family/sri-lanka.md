@@ -1,6 +1,6 @@
 # sri-lanka · family
 
-シーギリヤ・キャンディ・エッラを巡る旅。鉄道の3歳境界は公式文の重複があるため、座席確保の有無も明示する。
+シーギリヤのHalfは単純な半額ではない。文化基金の9月表、ペラデニヤ植物園、ウダワラウェの旧官報を区別。片親・親同伴なしの査証申請について在英公館の必要書類を確認。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -18,9 +18,26 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
+| Visa • London mission | Under 16 with one parent or neither. Visa application requires child's valid passport, confirmed return or onward ticket and original or certified birth certificate. Do not present as a universal border checklist. | https://www.hc-london.gov.lk/de/visa-for-children-under-sixteen-years | Original or certified copy | 2026-12-12 |
+| Consent • same applications | Mission requests notarised consent signed by both parents or legal guardians and guardianship evidence if relevant. Check exact procedure with issuing mission before travel. | https://www.hc-london.gov.lk/de/visa-for-children-under-sixteen-years | both parent(s) or legal guardians | 2026-12-12 |
+| Neither parent nor guardian | Additional sworn authorisation for the escort or solo travel. If applicable provide local responsible adult's affidavit, ID copy, contacts and address. Immigration may request further evidence. | https://www.hc-london.gov.lk/de/visa-for-children-under-sixteen-years | Consent for Accompaniment | 2026-12-12 |
+| Sigiriya • indexed tariff | CCF table last updated 2 Sep 2026. Full USD 35, Half USD 20. Apply foreign 6–12 category above, not a 50% calculation. Direct page inaccessible, recheck before quoting. | https://ccf.gov.lk/is/index.php | Half Ticket (USD) | 2026-12-12 |
+| Polonnaruwa • same snapshot | Full USD 30, Half USD 15. Anuradhapura also 30 / 15. Indexed September example only, do not reuse currency conversion. | https://ccf.gov.lk/is/index.php | Polonnaruwa | 2026-12-12 |
+| Galle and Dambulla • museums | Same indexed table, USD full / Half Galle museum 6 / 3, Dambulla museum 3 / 1.50. Not Galle Fort access or cave temple entry. No half amount visible for separate Sigiriya museum. | https://ccf.gov.lk/is/index.php | Galle (Museum) | 2026-12-12 |
+| Cultural Fund • collection | Online order valid 90 days. Present receipt number at the relevant heritage counter, listed 07:00–17:00. Ticket itself permits one entry on relevant day and payment is non-refundable. | https://eservices.ccf.gov.lk/eticketing/landing | single-entry during the relevant day | 2026-12-12 |
+| Cultural Fund • concession scope | Relief tickets require passport. SAARC, specific resident workers and eligible student categories are listed separately from the foreign child band. Do not stack automatically. | https://eservices.ccf.gov.lk/eticketing/landing | Valid passport must be produced | 2026-12-12 |
+| Kandy • Peradeniya gardens | Overseas age 5–12 LKR 1,770 per visit, over 12 LKR 3,540. No under-five amount inferred. Ticketing 07:30–17:00, garden 07:30–18:00. | https://en.botanicgardens.gov.lk/service/royal-botanic-gardens-peradeniya/ | Foreign Child (5 to 12 Years) | 2026-12-12 |
+| Udawalawe • reserve category | 8 Aug 2022 Gazette Schedule I includes Uda Walawe, Minneriya, Yala and Horton Plains in Category I. Distinct from zoo department safari parks. Indexed historical text only. | https://documents.gov.lk/view/extra-gazettes/2022/8/2292-11_E.pdf#page=3 | Horton Plains, Uda Walawe, Minneriya | 2026-12-12 |
+| Reserve age bands • historical | Same 2022 Gazette age table: below six free, 6–12 child, above 12 adult. Indexed extract, full gazette inaccessible here. Verify amendments. | https://documents.gov.lk/view/egz/2022/8/2292-11_E.pdf#page=12 | Below 6 years of age | 2026-12-12 |
+| Category I • daytime entry | 2022 Schedule II continuation, indexed only. Foreign non-SAARC child USD 15 tourist season / 10 regular, adult 25 / 20, or LKR equivalent. Not a current safari quote or vehicle total. | https://www.documents.gov.lk/view/extra-gazettes/2022/8/2292-11_E.pdf#page=4 | 15 U.S. Dollars | 2026-12-12 |
+| Expressway • general rule | Sept 2025 Gazette 2455/29 reg 8A addresses individual belts for driver and seated passengers while using expressway. Read exceptions alongside this text. | https://www.documents.gov.lk/view/extra-gazettes/2025/9/2455-29_E.pdf#page=1 | individual safety seat belt | 2026-12-12 |
+| Expressway • carve-out | Text disapplies 8A–8C to children under 12 and persons no taller than 135 cm. This specific exception is neither safety advice nor proof of a blanket taxi or rental child-seat exemption. | https://documents.gov.lk/view/egz/2025/9/2455-29_E.pdf#page=2 | children under the age of twelve years | 2026-12-12 |
+| Bus • scope exclusion | NTC's half normal fare describes subsidised Sisu Saeriya school services in the report. Do not apply to visitors on ordinary intercity buses. | https://www.ntc.gov.lk/corporate/pdf/2022/statistics_Report/stat_2022_EN.pdf#page=89 | Sisu Saeriya School Bus Service | 2026-12-12 |
+| Cinnamon Air • domestic option | Clause 4.2 states 20% adult fare for infants between 15 days and two years sharing the parent or guardian seat. Recheck exact second birthday. Not the international leg to Malé. | https://www.cinnamonair.com/terms-conditions/ | 20%of the adult fare | 2026-12-12 |
+| Domestic flight • equipment planning | Weight restrictions can send baggage separately by later flight or ground transfer. Confirm pushchair acceptance and delivery separately. | https://www.cinnamonair.com/pre-flight/baggage/ | on a later flight | 2026-12-12 |
+| Bandaranaike • transit area | BIA departure services confirm feeding rooms in transit. No changing table inferred for Colombo from another airport. | https://www.airport.lk/passenger_guide/departure_info/departure_services | facilities for feeding in the transit area | 2026-12-12 |
+| Dengue • national guidance | Sri Lanka Epidemiology Unit recommends long clothing during the day and nets even for daytime sleep. Check age-specific repellent guidance with a travel clinician. | https://www.epid.gov.lk/epid/public/storage/post/pdfs/en_6887cbc5daa14_Dengue_UPDATED.pdf#page=4 | even during daytime | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-国立公園別の年齢区分、長距離バス、学校学期、入国時の保護者書類は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+文化基金と国立公園の現行総額、鉄道満3歳と自由席、一般バス・観光船の年齢料金、国内線満2歳、ETAでの片親入国書類、タクシー・レンタカーの専用拘束具規定、鉄道のベビーカーとおむつ台、宿泊共通基準、2027年学校暦は未確認。
