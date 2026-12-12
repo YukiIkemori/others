@@ -1,6 +1,6 @@
 # philippines · family
 
-パラワン・ボホール・セブ周遊向け。親以外と入国する条件と、船会社が乗船時に求める書類を区別する。
+マニラの鉄道・城塞・博物館、国内線、セブとボホールの入場条件を照合。2GOの乳児条件はOceanJetに流用できない。外国籍のみの子の出国手続と入国時のWEGを区別した。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -18,9 +18,31 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | Malaria risk in children | WHO identifies infants and under-fives as particularly vulnerable. Check the exact overnight itinerary with a travel clinician before choosing prevention. | https://www.who.int/news-room/questions-and-answers/item/malaria | Infants and children under 5 years of age | 2026-12-12 |
+| WEG • Vancouver checklist | Under-15s without Philippine passports neither accompanied by nor coming to a parent. Consulate lists sworn request and consent by both parents or legal guardian naming the escort. Only this procedure. | https://vancouverpcg.dfa.gov.ph/images/Forms/WEG_Form.pdf#page=1 | both parents or legally appointed guardian | 2026-12-12 |
+| WEG • Sydney checklist | Consular paperwork for unaccompanied under-15s lists personal appearance of either parent, notarised support and consent affidavit and child's birth certificate. Check jurisdiction before combining requirements. | https://sydneypcg.dfa.gov.ph/images/forms/affidavit-for-philippine-bureau-of-immigration-waiver-of-exclusion-ground.pdf#page=2 | Personal appearance of either parent | 2026-12-12 |
+| Departure • DSWD | DSWD regional FAQ exempts foreign passport holders who are not Filipino citizens from its travel clearance. Do not generalise to dual citizens or immigration entry waivers. | https://fo8.dswd.gov.ph/faqs/travel-clearance-for-minors/ | not a Filipino citizen | 2026-12-12 |
+| Child seats • private use | RA 11229 §§3–4 covers private-use vehicles, requires approved restraint appropriate to age, height and weight within scope, subject to exceptions including increased danger. A vehicle for hire is separately defined. | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/7/95785 | vehicle for hire | 2026-12-12 |
+| Rear seat and supervision | §§4–5 through age 12, while running or being transported, front seat only with statutory height and correctly fastened belt. Never leave child alone even when restrained. | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/7/95785 | unaccompanied by an adult | 2026-12-12 |
+| Taxi and ride-hailing | §9 specifically assigns DOTr a study for public transport including taxis and affiliated vehicles. That clause alone cannot establish today's exemption or a guarantee of provision. | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/7/95785 | taxis, vans, coasters | 2026-12-12 |
+| Manila MRT-3 | Operator brochure says free up to automatic gate level. No conversion to centimetres or age. Reconfirm locally as brochure currency unclear. | https://www.dotrmrt3.gov.ph/dotr-mrt3-brochure.pdf#page=2 | up to the level of the automatic gates | 2026-12-12 |
+| LRT-2 • temporary only | Under-18 offer on 4 November 2026 during announced hours for Children's Month. Exclude from normal fare assumptions. | https://www.lrta.gov.ph/lrt-line-2-system-gives-free-rides-to-kids-on-04-november-2026-as-part-of-the-celebration-of-the-national-childrens-month/ | November 4, 2026 | 2026-12-12 |
+| Victory Liner • air-conditioned | Promotions page states below 1.3 m on parent's lap free. Verify selected service. This is neither a safety recommendation nor evidence for other northern bus companies. | https://www.victoryliner.com/promos.html | below 1.3 meters | 2026-12-12 |
+| Victory Liner • non-air-conditioned | Below 1 m free, 1 to 1.29 m half adult rate. Check bus entrance height guide. | https://www.victoryliner.com/promos.html | pay half the fare rate | 2026-12-12 |
+| 2GO • infant fare | From one month to under two, PHP 500 per journey including VAT, no free baggage. On 2GO sailings only, not a fare for the El Nido–Coron fast craft. | https://2go.com.ph/travel/travel-guide/before-you-sail/ | Php 500.00 fare per travel | 2026-12-12 |
+| 2GO • clearance | Under six months need vessel doctor or nurse clearance on departure day. Carry age or relationship proof. Two infants maximum per adult, share bunk or room. | https://2go.com.ph/travel/travel-guide/before-you-sail/ | cleared by the Vessel Doctor or Nurse | 2026-12-12 |
+| 2GO • older advisory | Ages 2–11 lower of 75% regular or full promo. Dated guidance, verify live fare and infant height terms before use. | https://2go.com.ph/travel/advisories/travel-requirements-for-minors/ | 75% of the regular fare | 2026-12-12 |
+| PAL • pushchair | Baggage document effective 27 April 2026 allows discretion for one collapsible stroller, carrying basket or car seat subject to space. No gate delivery guarantee. | https://www.philippineairlines.com/content/dam/palportal/migration/files/pdf/itenerary-receipt-baggage.pdf#page=1 | one fully collapsible stroller | 2026-12-12 |
+| Cebu Pacific • own seat | Infant must be at least one year old for adjacent seat at lowest available fare. Distinguish from lap infant fee. | https://help.cebupacificair.com/article/service-fees-121163 | at least 1 year old | 2026-12-12 |
+| Cebu Pacific • restraint | Seated infants require an in-flight child restraint meeting FMVSS or certified by CAA. Ages 7–11 travelling alone are domestic-only with documents and handling fee. | https://help.cebupacificair.com/article/traveling-with-infants-or-minors-124189 | Child Restraint System | 2026-12-12 |
+| Manila • Fort Santiago | PHP 75 regular, PHP 50 student. Page does not establish an automatic discount by age alone for foreign children. | https://intramuros.gov.ph/hours/ | PHP 50.00 Student | 2026-12-12 |
+| Centro de Turismo Intramuros | Visitor Center and Centro de Turismo Intramuros Museum listed free. Separate paid areas including Museo de Intramuros have PHP 150 regular and PHP 120 student tiers. | https://intramuros.gov.ph/hours/ | PHP 120.00 Student | 2026-12-12 |
+| National Museum • Manila | Central complex general admission free. Walk-ins welcome. Groups of 20 or more must book ahead. | https://reservation.nationalmuseum.gov.ph/reservation/book/complex-museum | Admission is FREE | 2026-12-12 |
+| National Museum • facilities | Infant bags and pushchairs allowed. Breastfeeding room by request subject to availability. Does not confirm a changing table. | https://reservation.nationalmuseum.gov.ph/reservation/book/complex-museum | Infant bags and strollers are permitted. | 2026-12-12 |
+| Cebu Ocean Park | Main ticket page says under 3 ft free and lists PHP 750 weekday online promo excluding holidays, PHP 900 weekends and holidays. Verify conflicting threshold below. | https://www.cebuoceanpark.com/tickets-and-hours/ | Children under 3ft are FREE. | 2026-12-12 |
+| Cebu Ocean Park • conflict | Alternate operator subdomain says below 2 ft. Do not promise free entry for 2 to under 3 ft without resolving version. | https://cop1.cebuoceanpark.com/tickets-and-hours/ | Children under 2ft are FREE. | 2026-12-12 |
+| Bohol • protected-area fee | March 2023 government report exempted under-sevens from Chocolate Hills Natural Monument entrance fee. Historical only. Separate from local facilities. | https://mirror.pia.gov.ph/news/2023/03/17/chocolate-hills-entrance-fees-not-deferred | children below 7 years old | 2026-12-12 |
+| DepEd • holiday pattern | Guidance places break in final two December weeks with resumption in first week of January. Check individual 2026–27 calendar for dates. | https://tangub.deped.gov.ph/wp-content/uploads/2026/03/divmemo056_2026.pdf#page=12 | last two weeks of December | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-チョコレートヒルズ等の入場料、コロン方面の船賃、2歳の境界、未成年者の入国免除例外は要確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+エルニド〜コロンの高速船、地下河川の最低年齢、チョコレートヒルズ現行額、バナウェ行き実運行社の小児額、片親での追加証明、タクシーと自走レンタカーの現行実施細則、宿泊共通基準、学校別の休暇確定日は未確認。
