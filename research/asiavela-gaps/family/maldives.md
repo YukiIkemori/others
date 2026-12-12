@@ -1,6 +1,6 @@
 # maldives · family
 
-マレ・マーフシとリゾートの乗り継ぎ。水上機の乳児には専用席も荷物枠も付かない。旅行中の2歳の誕生日にも注意。
+空港・水上機・国内線の乳児条件と、チェックイン時の年齢・島・客室数で変わる環境税を確認。黄熱証明は入管とCDCで乳児年齢が違う。2027年学校暦は暫定版の掲載あり。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -17,9 +17,23 @@
 | Heat and pacing | Infants and young children depend on adults for cooling and hydration. Build cooling breaks into outdoor days, use light clothing and check the car is empty when leaving. | https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html | cool and hydrated | 2026-12-12 |
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
+| Arrival • IMUGA | Free electronic Traveller Declaration in 96 hours before arrival. Separate from each child's passport. No evidence here that one parent's signature suffices for every trip. | https://www.immigration.gov.mv/visa/tourist-visa | 96 hours (4 days) before arrival | 2026-12-12 |
+| Yellow fever certificate • immigration | Certificate for arrivals from or recent travel through transmission-risk countries. Immigration explicitly exempts under one year. Compare CDC threshold below before relying on an exemption. | https://www.immigration.gov.mv/visa/tourist-visa | Children under one year of age are exempt | 2026-12-12 |
+| Yellow fever • unresolved discrepancy | CDC country requirements start at nine months for risk-country travel including airport transits over 12 hours. For 9–11 months verify with border and health authorities before departure. Not a routine vaccine recommendation for Maldives. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/maldives | travelers ≥9 months old | 2026-12-12 |
+| Maldivian • infant age | Airline FAQ for infants travelling with parents gives eight days to under two at journey start. Reprice sectors after the second birthday per ticket rules above. | https://maldivian.aero/flying-with-us/faq/ | 8 days to under 2 years | 2026-12-12 |
+| TMA • luggage | Standard 20 kg checked and 5 kg hand allowance per passenger, no extra infant allocation. Maximum 32 kg per bag. Confirm resort terms. | https://www.transmaldivian.com/faq/ | 20 kg of checked-in luggage | 2026-12-12 |
+| TMA • excess and delay | Operator lists USD 5 per excess kg plus taxes. Baggage can follow later, plan access to permitted essentials. Do not apply to speedboats. | https://www.transmaldivian.com/faq/ | luggage will arrive after | 2026-12-12 |
+| TMA • airport waits | Resort advises whether lounge access is included. Not guaranteed for every child on a seaplane booking. | https://www.transmaldivian.com/faq/ | lounge access included with your booking | 2026-12-12 |
+| Velana • sensory needs | Airport operator announced a Terminal 1 Calm Room for hidden disabilities and additional needs in June 2026. Child-friendly furniture and sensory play items. Distinct from changing rooms. | https://www.macl.aero/press/macl-opens-calm-room-at-velana-international-airport-under-boli-initiative | Calm Room at Terminal 1 | 2026-12-12 |
+| Velana • medical help | Operator lists medical assistance around the clock at airport. Not evidence of island paediatric services. | https://velana.macl.aero/guide/medical-care | medical assistance is available 24 hours | 2026-12-12 |
+| Green Tax • infant | From 1 Jan 2025 under two at check-in exempt. This is a tax rule only. Does not waive accommodation, meals or transfers. | https://www.mira.gov.mv/Pages/View/FAQ_GreenTax | at the time of check-in | 2026-12-12 |
+| Green Tax • resort and vessel | From 1 Jan 2025 taxable tourist including a child aged two or older, USD 12 per day at tourist resorts and on tourist vessels. Check exemptions. Not per room. | https://www.mira.gov.mv/Pages/View/FAQ_GreenTax | Amount (USD per day of stay) | 2026-12-12 |
+| Green Tax • local guesthouse | Taxable guest USD 6 daily on inhabited island with up to 50 registered rooms. USD 12 if more than 50 or uninhabited island. Confirm registration for each Maafushi or Thulusdhoo property. | https://www.mira.gov.mv/Pages/View/whatisgreentax | 50 or fewer registered rooms | 2026-12-12 |
+| School calendar • publication status | Education ministry index dated 1 Oct 2026 lists 2027 as tentative. Avoid using the earlier provisional 2026 file to predict 2027 classes. | https://www.education.gov.mv/en/prev-academic-calendar | Academic Calendar 2027 (Tentative) | 2026-12-12 |
+| Typhoid | CDC recommends vaccination for most travellers, together with safe food and water practices. Check age and timing. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/maldives | Typhoid vaccine is not 100% effective | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO recorded no national use law at survey date. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-mdv.pdf | National child restraints use law No | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as uncommon in the Maldives. Rabies vaccines may only be available in larger suburban/urban medical facilities. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/maldives | not commonly found in the Maldives. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-公共船・マーフシ高速船、子供の送迎・食事・追加ベッドの共通条件、水上機の2歳以上の料金が未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+黄熱リスク国経由の9〜11か月、片親入国書類、マーフシ・トゥルスドゥの船便別小児額、車種別拘束具、ターミナル別おむつ台、学校暦の最終日程は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
