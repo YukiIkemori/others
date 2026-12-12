@@ -1,6 +1,6 @@
 # laos · family
 
-クアンシー滝は2026年11月改定の外国人料金と、旧資料の子ども免除が混在。外国人児童の無料扱いは保留。
+ルアンパバーン市とビエンチャン市はCDCの現行マラリア欄で伝播なし。北部郊外と区別。パークウーと王宮博物館は11月改定額、民族文化センターは12歳未満無料を確認。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@
 | Lao Airlines | Under 2 requires infant ticket. Separate seat requires child ticket. Airline labels children 2 to 12, verify 12th birthday and route price. | https://www.laoairlines.com/en/children/ | a child ticket must be purchased | 2026-12-12 |
 | Pushchair | Infant fare includes one checked item up to 20 kg and 110 cm combined dimensions plus one fully collapsible stroller. | https://www.laoairlines.com/baggage-allowance/ | fully collapsible stroller | 2026-12-12 |
 | eVisa | Official FAQ requires visas for children and infants in applicant group. Check nationality exemptions first. | https://laoevisa.gov.la/faq | including children and infants | 2026-12-12 |
-| Malaria | CDC country table lists risk outside Vientiane city. Recheck current advice for Luang Prabang and border detours before departure. | https://www.cdc.gov/malaria/travelers/country_table/l.html | except none in the city of Vientiane | 2026-12-12 |
+| Malaria | Older CDC country table excluded only Vientiane city. Superseded for planning by the more specific destination guidance below. | https://www.cdc.gov/malaria/travelers/country_table/l.html | except none in the city of Vientiane | 2026-12-12 |
 | Dengue | UK advice identifies dengue and malaria as endemic. | https://www.gov.uk/foreign-travel-advice/laos/health | Dengue and malaria are endemic | 2026-12-12 |
 | Hepatitis A | CDC includes infants aged 6–11 months for early vaccination. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/Laos | Infants 6 to 11 months old | 2026-12-12 |
 | Measles before international travel | US CDC recommends an early MMR dose at 6–11 months, followed by the routine series. Check the child’s national schedule and individual eligibility with a clinician. This is not an entry rule. | https://www.cdc.gov/measles/travel/ | early dose at ages 6–11 months | 2026-12-12 |
@@ -17,9 +17,24 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | Malaria risk in children | WHO identifies infants and under-fives as particularly vulnerable. Check the exact overnight itinerary with a travel clinician before choosing prevention. | https://www.who.int/news-room/questions-and-answers/item/malaria | Infants and children under 5 years of age | 2026-12-12 |
+| eVisa • documents | An approved eVisa holder must present the passport used in the application. Applies to children using this channel. No inference about sole-parent consent. | https://laoevisa.gov.la/faq | same passport that was used | 2026-12-12 |
+| eVisa • paper copy | FAQ specifies one printed approval letter copy. Distinct from a birth certificate or proof of guardianship. | https://laoevisa.gov.la/faq | only need to print one copy | 2026-12-12 |
+| Vientiane • rail sales history | Operator's February 2022 opening notice excluded child tickets at the city sales point then. Does not establish current online rules or a national fare. | https://www.ndrc.gov.cn/xwdt/ztzl/zltl/202202/t20220228_1328368.html | 暂不售卖异地票和儿童票 | 2026-12-12 |
+| Luang Prabang • rail sales history | May 2022 city outlet announcement directed child ticket bookings to the station. Verify today's counter before promising city purchase on the Vang Vieng leg. | https://www.ndrc.gov.cn/xwdt/gdzt/zltl/202205/t20220526_1328423.html | 目前儿童票、团体票 | 2026-12-12 |
+| Lao Airlines • booking | Operator directs families to reservations for child and infant fares and states one child or infant per adult. Verify before booking one escort with siblings. No percentage inferred. | https://laoairlines.com/en/children/ | consult our reservation staff | 2026-12-12 |
+| Pak Ou • Tham Ting | Provincial tourism notice effective 15 Nov 2026: LAK 60,000 per foreign visitor, 15,000 Lao. Replaces older amount on same page. Cave admission only. Child rate unconfirmed. | https://tourismluangprabang.org/things-to-do/nature/pak-ou-cave-tham-ting/ | Foreigner 60,000 kip/person | 2026-12-12 |
+| Pak Ou • time on water | Tourism estimate about 1.5 hours upstream from Luang Prabang. Do not double as a guaranteed round trip or use as a sailing timetable. | https://tourismluangprabang.org/things-to-do/nature/pak-ou-cave-tham-ting/ | heading upstream from Luang Prabang | 2026-12-12 |
+| Royal Palace National Museum | From 15 Nov 2026 LAK 200,000 foreign visitor, 20,000 Lao. Earlier foreign figure on page not current. No verified child exemption or theatre admission included. | https://tourismluangprabang.org/things-to-do/culture-history/national-museum/ | Foreigner 200,000 kip/person | 2026-12-12 |
+| Traditional Arts and Ethnology Centre | Tourism authority lists LAK 35,000 general, Lao citizens and children under 12 free. Check adult amount at visit. | https://tourismluangprabang.org/things-to-do/culture-history/traditional-arts-and-ethnology-center/ | 35,000 Kip per person | 2026-12-12 |
+| TAEC • child access | Museum confirms free entry below 12 and offers colouring or a treasure hunt. Age 12 outside this free band. | https://www.taeclaos.org/visit/kids/ | under the age of 12 is always free | 2026-12-12 |
+| TAEC • pacing | Venue reports average 45–90 minutes in museum. Planning range, not a guided tour duration. | https://www.taeclaos.org/visitors-information/ | 45 minutes to 1.5 hours | 2026-12-12 |
+| Road safety • WHO 2023 profile | National child restraint use law recorded, age or height field blank and no standard specified. Historical screening only. Does not establish taxi or rental exceptions. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-lao.pdf | National child restraints use law Yes | 2026-12-12 |
+| School year • capital | Vientiane launch 31 Aug 2026, classes scheduled 1 Sep. Local 2026–27 report does not set 2027 holiday dates. | https://kpl.gov.la/Fr/detail.aspx?id=106118 | begin classes on September 1 | 2026-12-12 |
+| Malaria • use this geographic breakdown | CDC destination page lists no transmission in Luang Prabang or Vientiane cities, rare cases in northern Laos. Do not extend city findings to Nong Khiaw or rural trips. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos | None in the cities of Luang Prabang and Vientiane | 2026-12-12 |
+| Malaria • southern detours | CDC reports transmission in Attapeu, Champasak, Khammouane, Salavan, Savannakhet and Sekong. Seek route-specific preventive advice. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos | southern part of the country | 2026-12-12 |
+| Polio | CDC notes detection in Laos within the past year and possible accelerated schedule for incompletely vaccinated children. Recheck before departure. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos | accelerated vaccination schedule | 2026-12-12 |
+| Rabies | CDC reports infected dogs are common. Discuss pre-exposure vaccination according to activities and access to care. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos | commonly found in Laos | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-ラオス中国鉄道の小児料金、クアンシーの外国人小児区分、車両法の現行条文、2027年のラオス正月は要確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+鉄道国内区間の現行小児割引・市内窓口、路線バスと川船の小児額、片親同意書・出生証明、タクシー・自走レンタカーへの適用、駅のベビーカーとおむつ台、2027年休暇確定日は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
