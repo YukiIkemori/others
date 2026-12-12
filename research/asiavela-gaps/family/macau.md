@@ -1,6 +1,6 @@
 # macau · family
 
-歴史地区・タイパ・コロアンの1泊向け。バスとLRTは身長、香港との船は年齢で判定。
+マカオ博物館と大賽車博物館は旅行者の無料年齢が違う。路線バス、軽軌、港珠澳大橋のシャトルは身長・年齢・座席条件を分けた。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -18,9 +18,22 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | Conditional arrival authorisation | Only where eligible for and needing authorisation at a checkpoint, age under 12 MOP 100 single or 150 multiple. Does not apply to ordinary visa-exempt stays. | https://www.gov.mo/en/services/ps-1474/ps-1474b/ | Children under the age of 12 | 2026-12-12 |
+| Entry • general requirement | Tourism authority requires a passport or valid travel document for all visitors. Nationality and visa exemptions still matter. No specific parental letter rule established. | https://www.macaotourism.gov.mo/en/travelessential/before-you-travel/entry-requirements | All visitors must hold a passport | 2026-12-12 |
+| Immigration • scope exclusion | Police requirement for a parent or guardian at ages 7 to under 18 concerns automated clearance registration. Do not recast as a general two-parent visitor entry condition. | https://www.fsm.gov.mo/psp/ENG/psp_imm_co_cp.html | automated immigration clearance registration | 2026-12-12 |
+| Local buses • pushchair | Transport Bureau exempts prams from the stated item dimensions but requires folding after boarding. Separate from LRT conditions. | https://www.dsat.gov.mo/dsat/subpage.aspx?a_id=1612341788 | 嬰兒車上車後須妥善折疊 | 2026-12-12 |
+| LRT • student concession | Concession card requires a valid Macao student card or qualifying Macao resident studying abroad. Overseas school attendance alone does not qualify a short-stay child. | https://www.mlm.com.mo/en/notice_ticketing.html | valid Macao student card | 2026-12-12 |
+| Bridge • Hong Kong–Macao shuttle | Discount requires both under 12 and below 1.2 m. Day 06:00–23:59 MOP/HKD 33 vs 65 full. Overnight 00:00–05:59 35 vs 70 full. Not a ferry fare. | https://www.dsat.gov.mo/hzmb/bus_mac_hk.aspx/index.aspx | 不足12歲且身高不足1.2米 | 2026-12-12 |
+| Bridge • no seat | Free wording uses age three OR 95 cm and no seat. Confirm exact cut-offs before promising free carriage. Not the local bus threshold. | https://www.dsat.gov.mo/hzmb/bus_mac_hk.aspx/index.aspx | 3歲或95cm以下不佔座位小童免費 | 2026-12-12 |
+| Road safety • police guidance | Under-12 front-seat exception described for cars without rear seats fitted with an appropriate child seat in front. Does not resolve rear-seat law for taxis. | https://www.fsm.gov.mo/psp/cht/poster/poster_B_1103.pdf#page=2 | 前座安裝了適合兒童的座椅 | 2026-12-12 |
+| Macao Museum • Monte Fort | Visitors through age 12 free, adult MOP 15, student card MOP 8. All-free Tuesdays and the 15th of each month. Check opening day. | https://www.macaumuseum.gov.mo/en/visit/opening-hours-and-admission-fees | Children of 12 years old or under | 2026-12-12 |
+| Macao Museum • feeding | Cultural authority lists basic breastfeeding space. Ask security or ticket desk before use. Changing facilities not established. | https://m.icm.gov.mo/en/NurseryRoom | 使用前請聯絡保安或售票處 | 2026-12-12 |
+| St Paul's • Museum of Sacred Art and Crypt | Free admission to this museum and crypt. Do not transfer to other museums. | https://www.macaumuseum.gov.mo/en/visit/museum-sacred-art-crypt | Free admission | 2026-12-12 |
+| Grand Prix Museum • non-residents | Other visitors aged three or below free, above three through 12 MOP 40 concession, ordinary adult MOP 80. The broader resident exemption does not apply to visiting families. | https://mgpm.macaotourism.gov.mo/en/about/ticketing | Children aged 3 or under | 2026-12-12 |
+| Macau Tower • standalone admission | Observation deck ticket ages 3–11 MOP 138, adult MOP 208. Selected date only. Not lounge or bus package rates. | https://www.macautower.com.mo/en/entertainment/observation-deck/ | Child (age 3-11) | 2026-12-12 |
+| Coloane • Pavilion of Rare Animals | Tourism authority lists free admission at Seac Pai Van Park. Not a blanket tariff for all nearby facilities. | https://www.macaotourism.gov.mo/en/sightseeing/other-attractions/macao-giant-panda-pavilion | Free admission | 2026-12-12 |
+| Malaria | NaTHNaC reports no malaria risk in Macao. Continue mosquito precautions for dengue. | https://travelhealthpro.org.uk/country/50/macao-china | no risk of malaria in Macao | 2026-12-12 |
+| Rabies | CDC reports rabid dogs are uncommon in Macau. Risk assessment depends on animal contact and onward travel. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/macau-sar | not commonly found in Macau | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-マラリアの地域評価、フェリーの乳児手続、外国籍の子の入管例外、学校休暇は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+片親入境時の同意書・出生証明、タクシーとレンタカーの後席拘束具、学校ごとの2027年休暇、駅別のおむつ台、大橋無料の境界は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
