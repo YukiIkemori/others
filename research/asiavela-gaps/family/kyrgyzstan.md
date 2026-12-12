@@ -1,6 +1,6 @@
 # kyrgyzstan · family
 
-ビシュケクからイシククルへ。列車料金は2026年夏の車両別の例。長距離バスでは5歳の区分が重なる。
+ビシュケクからアラアルチャとイシククル方面へ。鉄道の5歳・10歳当日の扱い、Asmanの5歳未満区分、前席規制と2027年学校休暇を照合。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -16,9 +16,22 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | High excursions | Children are susceptible to altitude illness. In preverbal children watch for unexplained irritability, loss of appetite or sleep changes. No route-specific safe altitude inferred. | https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html | loss of appetite or irritability | 2026-12-12 |
 | eVisa applicants | Each child and infant needs a separate eVisa even when listed in a parent’s passport. Determine nationality eligibility first. | https://www.evisa.e-gov.kg/ | including infants and children | 2026-12-12 |
+| Rail • exact fifth birthday | Transport ministry rail rules use age on day journey starts. One child turning five that day travels free if sharing. Not an intercity bus interpretation. | https://mtd.gov.kg/pravila-perevozok-passazhirov-bagazha-i-gruzobagazha-pochtovyh-otpravlenij-na-zheleznodorozhnom-transporte-kyrgyzskoj-respubliki/ | которому исполняется 5 лет | 2026-12-12 |
+| Rail • tenth birthday | If travel starts on the tenth birthday, issue child fare documents. Do not project summer prices to winter or assume onward rail to Karakol. | https://mtd.gov.kg/pravila-perevozok-passazhirov-bagazha-i-gruzobagazha-pochtovyh-otpravlenij-na-zheleznodorozhnom-transporte-kyrgyzskoj-respubliki/ | которому исполняется 10 лет | 2026-12-12 |
+| Bishkek • municipal fare scope | City announcement includes under-sevens among city citizen bus and trolleybus exemptions. Confirm visitor eligibility separately. Not a Karakol minibus tariff. | https://www.bishkek.gov.kg/ru/post/28559 | дети в возрасте до 7 лет | 2026-12-12 |
+| Bishkek–Ala Archa | City express route notice from Old Square to park quotes KGS 50 cash / 40 cashless. Base only, no verified child amount or guarantee of present operation. | https://www.bishkek.gov.kg/ky/post/31338 | накталай эмес болсо 40 сомду | 2026-12-12 |
+| Asman • definitions | Infant means under five, child 5–12 on date carriage begins. Do not import another carrier's under-two rule. | https://asmanairlines.kg/content/passenger-rules | under 5 years of age | 2026-12-12 |
+| Asman • conditions | From seven days within infant band, accompanied without own seat. No free baggage unless fare allows, check paid options and safety conditions before booking. | https://asmanairlines.kg/content/transporting-rules | without a separate seat | 2026-12-12 |
+| Asman • capacity | Infants without own seats cannot exceed 10% of passenger seats or ten per flight. Category determined by documents. Verify actual price separately. | https://asmanairlines.kg/content/transporting-rules | no more than 10 infants per flight | 2026-12-12 |
+| Road police • front seat | Passenger cars: below 12 prohibited up front without special child restraint. Verify vehicle-specific rules. Do not treat WHO coding as a rear-seat exemption. | https://www.guobdd.kg/trafficregulationsitem/22?lang=ru | специального детского удерживающего устройства | 2026-12-12 |
+| Regulatory text • fit | Government amendment text for clause 22.9 specifies appropriate height and weight and installation according to instructions. Check current consolidation. | https://www.gov.kg/index.php/ru/npa/s/2153 | соответствующего росту и весу ребенка | 2026-12-12 |
+| School dates • 2026–27 | Education ministry winter break 1–10 Jan 2027, spring 3–8 Mar and May holiday break 1–9 May. Do not equate with statutory holidays. | https://edu.gov.kg/posts/5149/ | 2027-жылдын 3–8-мартында | 2026-12-12 |
+| School • regional flexibility | Additional two weeks for grade one, one week for grade two. Local education authorities set dates with regional conditions in mind. | https://edu.gov.kg/posts/5149/ | эки жумага | 2026-12-12 |
+| Karakol • outdoor plans | CDC recommends tick-borne encephalitis vaccination for extensive exposure in endemic areas. Determine exact trekking route and age suitability with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/kyrgyzstan | exposure to ticks | 2026-12-12 |
+| Typhoid | Consider for longer stays, visiting friends and relatives or poor sanitation and unsafe water, including rural trips. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/kyrgyzstan | poor sanitation and unsafe water | 2026-12-12 |
+| Child restraints • WHO 2023 profile | WHO recorded no national use law at survey date. Historical country coding cannot establish today's taxi, chauffeured transfer or self-drive rental rules. Check current local legislation. | https://cdn.who.int/media/docs/default-source/country-profiles/road-safety/road-safety-2023-kgz.pdf | National child restraints use law No | 2026-12-12 |
+| Rabies • destination advice | CDC describes infected dogs as common in Kyrgyzstan. Rabies vaccines may only be available in larger suburban/urban medical facilities. Assess access to care for the child's actual route with a clinician. | https://wwwnc.cdc.gov/travel/destinations/traveler/none/kyrgyzstan | commonly found in Kyrgyzstan. | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-アラアルチャの入園料、デング熱、外国籍児童への保護者同意規則と2027年学校暦は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+外国籍児童の片親入国書類、国立公園とジェティ・オグズの子ども料金、山岳移動の拘束具手配、タクシーとレンタカーの例外、駅の乳幼児設備と一般祝日振替は未確認。宿泊は観光当局・業界団体の地域共通の添い寝・追加ベッド規定を確認できず、無料年齢を一律に扱えない。
