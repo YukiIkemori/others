@@ -1,6 +1,6 @@
 # cambodia · family
 
-アンコールでは12歳の誕生日が料金の境目。寺院を短時間見学する旅と森林滞在ではマラリアの判断が異なる。
+シェムリアップ〜プノンペンのGiant Ibisは3歳以上が要乗車券。アンコールの入場免除と上層部の入場禁止を区別。首都の博物館とカンポットの農園は施設別・見学方法別に照合。
 
 | Fact | Value and scope | Source URL | Original-language excerpt | Check date |
 |---|---|---|---|---|
@@ -17,9 +17,24 @@
 | Water and diarrhoea | WHO prevention measures include safe drinking water, sanitation and handwashing with soap. These do not establish local tap-water safety. | https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease | hand washing with soap | 2026-12-12 |
 | Dengue precautions | WHO notes daytime biting. Where dengue risk exists, protect children during daytime outings too. This is general prevention, not a local outbreak report. | https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue | active during the day | 2026-12-12 |
 | Malaria risk in children | WHO identifies infants and under-fives as particularly vulnerable. Check the exact overnight itinerary with a travel clinician before choosing prevention. | https://www.who.int/news-room/questions-and-answers/item/malaria | Infants and children under 5 years of age | 2026-12-12 |
+| Giant Ibis • domestic legs | Clauses 13–14 allow infants held by parents on local routes without extra ticket. Ages three and up need a ticket. No separate child discount stated here. Confirm exact infant definition. | https://online.giantibis.com/term-and-conditions | Children aged 3+ must have a ticket | 2026-12-12 |
+| Giant Ibis • seat | An infant using a car seat requires a ticket. Carrier may supply the restraint free with advance notice. Confirm availability, no guarantee or inference about taxi laws. | https://online.giantibis.com/term-and-conditions | A car seat may be provided free | 2026-12-12 |
+| Giant Ibis • international distinction | International infant charge USD 15 per passenger in same clause. Do not apply it to Siem Reap–Phnom Penh. | https://online.giantibis.com/term-and-conditions | 15$/pax for international routes | 2026-12-12 |
+| Bus • boarding margin | Operator calls for terminal arrival 35 minutes before departure, ticket or valid ID for boarding. Separate from journey duration. | https://online.giantibis.com/term-and-conditions | 35 minutes before | 2026-12-12 |
+| Air Cambodia • youngest passengers | Carrier excludes infants younger than 14 days and does not accept unaccompanied infants. Its page also has medical provisions for premature or unwell infants. Obtain case-specific clearance before relying on acceptance. | https://www.aircambodia.com/en/page/infant-and-children | Infants under 14 days of age | 2026-12-12 |
+| Air Cambodia • second infant | One infant per adult as default. Second incurs child fare and cabin crew assistance. Request service at least three days ahead domestically, five internationally. | https://www.aircambodia.com/en/page/infant-and-children | at least 3 days prior | 2026-12-12 |
+| Air Cambodia • escort | For accompanied children under 14, escort must be at least 18 at departure, capable of assisting and in same cabin. Other service restrictions apply. | https://www.aircambodia.com/en/page/infant-and-children | same service compartment | 2026-12-12 |
+| Air Cambodia • luggage | Child checked allowance follows adult policy. Infant excluded from that policy but one folding stroller per infant free. Confirm handover point with airport. | https://www.aircambodia.com/en/baggage | collapsible stroller free of charge | 2026-12-12 |
+| Tourist visa • Washington mission | The embassy Type T paper application allows a parent or guardian to sign for a minor. Does not settle entry with only one parent or the separate online arrival procedure. | https://www.embassyofcambodiadc.org/uploads/9/8/1/8/98182996/cambodia_tourist_visa_application_form.pdf#page=1 | Parent or guardian can sign | 2026-12-12 |
+| Angkor Wat • upper level | APSARA prohibits access to the top of the pyramid for under-12s and pregnant visitors. An admission waiver for the complex does not permit this climb. | https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/ | not allowed to children under 12 | 2026-12-12 |
+| Bakan • visit limits | 2023 authority guidance describes 100 people per visit and at most 15 minutes at the top. Not a queue-time estimate. Check operational changes. | https://apsaraauthority.gov.kh/2023/11/10/sacred-powers-that-tourists-visit-and-worship/ | not more than 15 minutes | 2026-12-12 |
+| Bakan • closure | Authority lists closure on holy days. Verify official dates for intended day before splitting a family group. | https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/ | Bakan is closed on Holy days | 2026-12-12 |
+| Phnom Penh • National Museum | Visitor page quotes foreign ages 10–17 USD 5 and 18+ USD 10 but also says children and school groups free without defining children. Confirm age threshold, do not promise a blanket exemption. | https://cambodiamuseum.info/en_information_visitors.html | Children and school groups are free | 2026-12-12 |
+| Tuol Sleng • international tariff | Ordinary overseas visitors under ten free, 10–17 USD 3, adults USD 5. Passport or ID proof for both child tiers. Ticket eligibility does not establish age suitability. | https://tuolsleng.gov.kh/en/contact/ | Children aged 10 to 17 years: $3 | 2026-12-12 |
+| Tuol Sleng • payment and status | Cash only, Cambodian riel or USD. Foreign K-visa exemption is distinct from regular visitor admission. | https://tuolsleng.gov.kh/en/contact/ | museum only accepts cash | 2026-12-12 |
+| Kampot • La Plantation | Self-guided access to designated areas including garden USD 2.50 adult, USD 1.25 child. Age boundary not established. Do not use for the itinerary's guided Farm Tour with tasting. | https://laplantation.com/en/visit-us/our-farm-kampot/ | USD 1.25 per child | 2026-12-12 |
+| Kampot • ticket scope | Self-guided entrance value redeemable at on-site shop, Spice Bar or restaurant. Account for voucher separately from required admission payment. | https://laplantation.com/en/visit-us/our-farm-kampot/ | voucher for its full value | 2026-12-12 |
 
 ## 未確認事項（unconfirmed）
 
-長距離バス、トンレサップ湖の船、国籍別の親権書類、学校暦は未確認。
-
-上表にない小児運賃（鉄道・バス・船・国内線）と入場料は、該当路線・国籍・座席別の公式料金を確定できない。片親渡航の同意書・出生証明、タクシーとレンタカー別のチャイルドシート法、ベビーカー・おむつ台、地域共通の添い寝・追加ベッド条件、2027年の学校休暇・祝日は、記載した範囲を超える裏付けがない。未確認を免除・無料・未発表とは扱わない。
+プノンペン〜カンポットの鉄道、トンレサップ湖の小児船賃、国立博物館の無料年齢、農園の小児定義、片親入国書類と出生証明、車両区分別の例外、ベビーカーの現地動線・おむつ台、ホテル共通基準、2027年学校暦は未確認。
