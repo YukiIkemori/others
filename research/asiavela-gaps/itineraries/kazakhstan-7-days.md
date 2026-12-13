@@ -18,7 +18,15 @@
 | D6–7 • Astana | D6 indoor Khan Shatyr, D7 airport departure. | https://www.visitastana.kz/en/about-city/what-to-see/khan-shatyr-sec/ | Khan Shatyr | 2026-12-13 |
 | UK • both cities and airport connectors | Exclude unofficial or already occupied taxis. Use transit where running. | https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security | Do not use unofficial taxis | 2026-12-13 |
 | Canada • both cities and airport roads | Theft precautions at tourist sites and transit. Avoid winter road substitution if flight disrupted. | https://travel.gc.ca/destinations/kazakhstan | During winter, driving conditions are hazardous | 2026-12-13 |
+| Map • Almaty city | 43.2363924, 76.9457275 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/2465058 | Алматы | 2026-12-13 |
+| Map • Astana city | 51.1282804, 71.4304708 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/3087156 | Астана | 2026-12-13 |
+| Map • ALA airfield | 43.3556863, 77.0425838 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/3061061 | Алматы Халықаралық Әуежайы | 2026-12-13 |
+| Map • NQZ airfield | 51.0258535, 71.4641981 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/way/507841374 | Нұрсұлтан Назарбаев Халықаралық әуежайы | 2026-12-13 |
+| Astana bus • proposal only | Municipality proposed KZT 150 cashless from 1 Dec 2026. This is not an enactment or airport-route fare confirmation. | https://www.gov.kz/org/astana/press/news/details/1304606?lang=ru | предлагается установить | 2026-12-13 |
+| D5 • closure test | National Museum closed Mondays and final Tuesday of month. Swap with D6 if open then. Do not assume a free citizen day applies to visitors. | https://www.visitastana.kz/en/about-city/what-to-see/the-national-museum-of-the-republic-of-kazakhstan/ | Monday – Closed | 2026-12-13 |
+| Canada • both bases | Theft risk specifically includes buses, parks, markets and shopping areas, pertinent to ALA bus 92, Panfilov, Green Bazaar and Khan Shatyr. Use arranged rides if carrying luggage. | https://travel.gc.ca/destinations/kazakhstan | public transportation, especially buses | 2026-12-13 |
+| UK • city nights | Violent thefts reported in Astana and Almaty. Defer late outings and use a booked airport car when transit has ended. | https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security | in Astana and Almaty | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-航空所要と購入期限、バスの改定後料金は未確認。アスタナ空港のバス表示とCTSの市内運賃は対象・時期が揃わず採用しない。 市内・空港と宿の全区間の所要・総額・予約期限、各道路の当日規制、施設ごとの安全状況は未確認。英加の地域別注意は運行・安全の保証に使わない。宿のGPSは照合用の緯度・経度。地図用OSM要素と経度・緯度順への変換は未検証。
+アスタナ市の12月値上げは提案文で、法令・実施済み区間表を見つけられず。両空港の締切・実便所要、施設入口座標と最終区間は未確定。 地図参照はOpenStreetMapの公開検索Nominatimによる緯度・経度。都市代表点は宿や実際の乗降地点を示さない。道路別の通行状況は出発前に再照合。
