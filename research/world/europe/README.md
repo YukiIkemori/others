@@ -4,10 +4,12 @@
 
 ポーランドはワルシャワ4泊・クラクフ3泊・ヴロツワフ2泊。10日間の現地費は2人で約PLN 9,740（予備費10%込み、国際航空券別）。2027年クラクフの宿泊税は計上し、ヴロツワフ案は成立を確認するまで別枠。
 
+ハンガリーはブダペスト5泊・エゲル2泊・ペーチ2泊。10日間の現地費は2人で約HUF 1,037,000（予備費10%込み、国際航空券別）。宿泊税はブダペスト第5区4%、エゲル750、ペーチ870 HUFの適用条件を確認。
+
 | Country | Research pack | Planned guides | Itinerary and handoff |
 |---|---|---:|---|
 | Poland | [15 files](poland/) | 26 | Warsaw 4n → Kraków 3n → Wrocław 2n; longer Warsaw 4n/Gdańsk 2n/Kraków 3n/Wrocław 2n/Poznań 2n. Łódź and Zakopane are separate, Lublin and Toruń alternates. About PLN 9,740 for two with 10% buffer, international airfare separate; Wrocław levy sensitivity separate. |
-| Hungary | Pending | 26 | Budapest 5n → Eger 2n → Pécs 2n; longer Budapest 4n → Eger 2n → Debrecen 2n → Pécs 2n → Balatonfüred 3n. Route hypothesis only. |
+| Hungary | [15 files](hungary/) | 26 | Budapest 5n → Eger 2n → Pécs 2n; longer Budapest 4n/Eger 2n/Debrecen 2n/Pécs 2n/Balatonfüred 3n. Győr and Szeged separate; Veszprém and Sopron alternates. About HUF 1,037,000 for two with 10% buffer, international airfare separate. |
 | Romania | Pending | 26 | Bucharest 3n → Brașov 4n → Sibiu 2n; longer Bucharest 3n → Brașov 3n → Sibiu 2n → Sighișoara 2n → Cluj-Napoca 3n. Route hypothesis only. |
 | Bulgaria | Pending | 26 | Sofia 4n → Plovdiv 3n → Veliko Tarnovo 2n; longer Sofia 3n → Plovdiv 3n → Veliko Tarnovo 2n → Varna 3n → Burgas 2n. Route hypothesis only. |
 | Slovenia | Pending | 26 | Ljubljana 4n → Bled 3n → Piran 2n; longer Ljubljana 4n → Bled 2n → Bohinj 2n → Kobarid 2n → Piran 3n. Route hypothesis only. |
@@ -20,9 +22,12 @@
 | Country | Verified coverage | Advisory and route exclusions | Three priority questions |
 |---|---|---|---|
 | Poland | 25 ordinary passports, six Warsaw day-trip candidates, 27 named hotels across nine bases, 38 mapped objects, 326 distinct sources in 15 files. | PENDING full German advisory; UK, Canada, France and US reviewed. Exclude the designated Belarus border restricted zone («Czasowy zakaz przebywania na określonym obszarze w strefie nadgranicznej») and dated Tatra avalanche/closed trail scopes; no implication of a whole-country restriction. See [safety evidence](poland/safety.md) for quotes and alternates. | (1) Full German advice and trip-date external border controls, EES/ETIAS. (2) Date-matched rooms, intercity seats, 2027 Wrocław levy status and actual open-jaw airfare. (3) Final day-trip opening times and mountain route conditions; verify end-to-end transport for each date. |
+| Hungary | 25 ordinary passports, six Budapest day-trip candidates, 27 named hotels across nine bases, 34 mapped objects, 332 distinct sources in 15 files. | PENDING full German advisory; UK, Canada, France and US reviewed. UK all-but-essential restriction applies to the elective route on the Ukraine side, not Hungarian destinations; omit that extension. Local FAILED: Szentendre Skanzen published winter closure, regular operation from 25 March 2027 subject to date-specific events; use Szentendre town. Balaton Level II no swimming; winter ferry and excursion boat schedules are distinct. See [safety evidence](hungary/safety.md) for quotes and alternates. | (1) Full German advice and trip-date external border controls, EES/ETIAS. (2) Date-matched rooms, intercity seats and airfare; verify tax by the Budapest lodging's district. (3) Check published summer Balaton sailings, Danube excursions and late return transport, not merely land access. |
 
 ## Recommended editorial order
 
 For completed packs, verify immigration and time-sensitive transport first, then write the short itinerary and price it, before expanding destination and seasonal guides. Do not turn open evidence into traveller instructions.
 
 **ポーランドの執筆順:** 入国、ワルシャワ発の鉄道と空港、3都市の宿・予算、日帰り候補、バルト海沿岸とタトラ山地の季節別案内。
+
+**ハンガリーの執筆順:** 入国、ブダペスト発の鉄道と空港、3都市の宿・予算、日帰り候補、バラトン湖の季節別案内。
