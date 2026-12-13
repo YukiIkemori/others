@@ -13,7 +13,10 @@
 | Maritime museum • access | Adult CNY 30. Closed Monday except statutory holidays. 09:30–16:00 entry to 15:30, holidays to 18:00 entry to 17:00. | https://www.shanghai.gov.cn/pdwl/20260615/2095600e42224782ae7dcd51fb3591c9.html | 周一闭馆（法定节假日除外） | 2026-12-13 |
 | Grand View Garden • road link | Line 17 Oriental Land station then Qingshang or Hushang bus to Shanghai Daguanyuan. Reverse via same station. | https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html | 换乘青商线或沪商线公交车 | 2026-12-13 |
 | Grand View Garden • 2025 example | Qingpu district 2025 guide gives adult CNY 55 peak or 40 off peak. Separate from Oriental Land admission. | https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html | 成人票55元/人 | 2026-12-13 |
+| Metro 9, 16 and 17 • change | From 1 Dec 2026 CNY 3 covers 4 km, previously 6 km. Query actual station pairs in Metro Daduhui. Do not quote base fare for long suburban trips. | https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261124/4aca2228b08a463c8dd110794cb5fb0d.html | up to 4 kilometers | 2026-12-13 |
+| Metro day option | New day pass CNY 24, three-day CNY 60. Not a separate local bus ticket or a required purchase. | https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261130/e7fb3a10e8bd4931b77d23c2bb47bee8.html | three-day pass will cost 60 yuan | 2026-12-13 |
+| Exclusions | Do not extend the city fare to Maglev, Jinshan Railway or Airport Link. | https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261124/4aca2228b08a463c8dd110794cb5fb0d.html | excluding the Maglev Line | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。地下鉄運賃、滴水湖駅から館まで、佘山の園間と大観園接続バスを再確認。ツアー必須の根拠なし。
+淀山湖方面は青浦区交通の旧路線案が運行表ではなく、大観園からの最終接続未確認。朱家角と佘山は途中駅の発車表、滴水湖は直達以外の終発、全案の新運賃は駅間検索が必要。
