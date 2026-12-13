@@ -14,7 +14,10 @@
 | Kobe • return corridor | Harborland gives about 25 min from JR Osaka to JR Kobe. Return from Kobe on same line. | https://harborland.co.jp/access/ | JR大阪駅…約25分 | 2026-12-13 |
 | Kobe • waterfront | From JR Kobe about 5 min on foot to Harborland umie via south exit. Allow separate venue time. | https://umie.jp/static-pages/access | JR神戸駅から 徒歩約5分 | 2026-12-13 |
 | Kobe • alternative gateway | JR-West April 2026 comparison only to Sannomiya, JPY 420 and 21 min from Osaka. Do not use as through quote to Kobe Station. | https://www.westjr.co.jp/global/en/ir/library/fact-sheets/2026/pdf/fact2026.pdf#page=10 | Osaka – Sannomiya | 2026-12-13 |
+| Himeji • outward test | JR Osaka Sunday 13 Dec 2026, 06:25 rapid explicitly terminates at Himeji. Not a first-train claim. | https://timetable.jr-odekake.net/station-timetable/2796012001 | 6:25 A快速 | 2026-12-13 |
+| Himeji • last regular through candidate | 13 Dec, last listed Special Rapid east through Osaka is 22:56 for Kyoto. 22:58 and 23:17 terminate at Nishi-Akashi. Exclude 23:33 sleeper and verify Osaka arrival date separately. | https://timetable.jr-odekake.net/station-timetable/2863012001 | 22:56新快速京都行 | 2026-12-13 |
+| Kobe • Hankyu weekday alternative | From Kobe-Sannomiya last weekday direct Osaka-Umeda 23:30. Following locals only reach Nishinomiya-kitaguchi. Requires separate transfer from Harborland. | https://www.hankyu.co.jp/station/html/HK-16_ko_1_w.html | 30分 ［準特急］大阪梅田 | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-全区間の始発・最終と復路の列車別時間、姫路・奈良・神戸駅の現行額、京都駅と東本願寺の休止日・有料区画、ハーバーランドの各施設料金と季節営業時間は未確認。比較表は実際のダイヤではない。
+JR姫路は大阪着が同日かを列車別に要照合。阪急神戸三宮は平日のみで神戸駅発ではない。近鉄奈良は通し運賃検索、JR京都は京都駅西行表、各区間の当日乗継・改定運賃が未確認。ハーバーランド各店は個別営業。
