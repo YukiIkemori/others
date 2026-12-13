@@ -20,7 +20,14 @@
 | Dubai Marina • budget candidate | Rove Dubai Marina. | https://www.rovehotels.com/en/hotels/rove-dubai-marina/ | Rove Dubai Marina | 2026-12-13 |
 | Dubai Marina • mid candidate | Millennium Place Dubai Marina. | https://www.millenniumhotels.com/en/dubai/millennium-place-marina | Millennium Place Marina | 2026-12-13 |
 | Dubai Marina • upper candidate | Grosvenor House Dubai Marina. | https://www.marriott.com/en-us/hotels/dxbgl-grosvenor-house-a-luxury-collection-hotel-dubai/overview/ | Dubai Marina | 2026-12-13 |
+| Metro • station hours | RTA system hours Mon–Thu and Sat 05:00–midnight, Fri 05:00–01:00 next day, Sun 08:00–midnight. Not the last through train from DXB. | https://www.rta.ae/wps/portal/rta/ae/public-transport/timetable | Sunday 08:00 AM -12:00 AM | 2026-12-13 |
+| Marina • late arrival | Rove Dubai Marina offers airport transport for an additional charge. Obtain quote if missing rail. | https://www.rovehotels.com/en/hotels/rove-dubai-marina/faq/ | for an additional charge | 2026-12-13 |
+| Deira • property description | Hyatt Place Dubai Al Rigga — property wording only, not a verified price band or independent grading. | https://www.hyatt.com/hyatt-place/en-US/dxbzd-hyatt-place-dubai-al-rigga | modern 4-star city hotel | 2026-12-13 |
+| Deira • property description | Radisson Blu Dubai Deira Creek — property wording only, not a verified price band or independent grading. | https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-deira-creek | 5-star hotel in Dubai | 2026-12-13 |
+| Downtown • property description | Palace Downtown Dubai — property wording only, not a verified price band or independent grading. | https://www.addresshotels.com/en/hotels/palace-downtown/ | Palace Downtown, a 5-star hotel | 2026-12-13 |
+| Dubai Marina • property description | Millennium Place Dubai Marina — property wording only, not a verified price band or independent grading. | https://www.millenniumhotels.com/en/millennium-place-marina/faq/general-questions/ | Millennium Place Marina is a 4-star hotel | 2026-12-13 |
+| Dubai Marina • property description | Grosvenor House Dubai Marina — property wording only, not a verified price band or independent grading. | https://www.marriott.com/en-us/hotels/dxbgl-grosvenor-house-a-luxury-collection-hotel-dubai/overview/ | 5-star Dubai luxury hotel | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。宿別のゾーン数・徒歩経路と騒音は未確認。
+RTAの駅営業時間と空港発の終電を区別。3地区の降車駅別ゾーン数、金曜深夜の接続と個別送迎料金は未確定。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
