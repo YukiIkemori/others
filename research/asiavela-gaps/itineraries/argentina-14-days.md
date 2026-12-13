@@ -23,7 +23,15 @@
 | Canada • all cities and parks | No solo night walks in centres or parks. Defer viewpoints if daylight access uncertain. | https://travel.gc.ca/destinations/argentina | Avoid walking alone after dark | 2026-12-13 |
 | UK • all transfers | If hailing, use marked radio taxis. Avoid Retiro terminal connections and use booked flights. | https://www.gov.uk/foreign-travel-advice/argentina/safety-and-security | only use a ‘radio taxi’ | 2026-12-13 |
 | UK • season | Heavy rain can disrupt northern and Buenos Aires roads, postpone exposed drives. | https://www.gov.uk/foreign-travel-advice/argentina/safety-and-security | Flash floods can occur during heavy rains | 2026-12-13 |
+| Map • Buenos Aires city, not province | -34.6095579, -58.3887904 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/1224652 | Buenos Aires | 2026-12-13 |
+| Map • Córdoba city | -31.4166867, -64.1834193 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/5167559 | Córdoba | 2026-12-13 |
+| Map • Salta city, not province | -24.7892946, -65.4103194 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/2722832 | Salta | 2026-12-13 |
+| JetSMART • D4, D8 and D12 | Argentina FAQ advises arrival 2 hours before domestic departures. Counter closes 50 minutes and gate 20 minutes before departure. Distinguish reporting from purchase deadline. | https://jetsmart.com/ar/es/PreguntasFrecuentes | 50 minutos antes de la salida | 2026-12-13 |
+| Salta • SLA access | SAETA confirms line 8A passes the airport exit. Check actual stop and card purchase, not a direct hotel shuttle. | https://saetasalta.com.ar/contacto.asp | línea 8A que pasa por la salida del aeropuerto | 2026-12-13 |
+| SLA • time scope | Provincial tourism estimates 15 min from downtown. Not a timetable or Sheraton journey duration. | https://turismosalta.gov.ar/images/uploads/SALTA%20TAN%20LINDA%20QUE%20ENAMORA.pdf#page=66 | 15 minutos del centro | 2026-12-13 |
+| UK • capital airport corridors | Roadblocks can affect routes into and out of Buenos Aires. If disrupted, rebook rather than cross protests. Retain city buffer before departure. | https://www.gov.uk/foreign-travel-advice/argentina/safety-and-security | major routes into and out of Buenos Aires City | 2026-12-13 |
+| Canada • Córdoba and Salta access | Demonstrations can disrupt traffic and buses nationwide. Cancel park or viewpoint trips if access is blocked. No claim of a specific open road. | https://travel.gc.ca/destinations/argentina | Roadblocks are common during demonstrations | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-JetSMARTの掲載額は税・諸費用を除き合算不可。便の空港・所要・予約期限、サルタの座標は未確認。ロセダルの西語版は取得できず市の英語版を参照。 市内・空港と宿の全区間の所要・総額・予約期限、各道路の当日規制、施設ごとの安全状況は未確認。英加の地域別注意は運行・安全の保証に使わない。宿のGPSは照合用の緯度・経度。地図用OSM要素と経度・緯度順への変換は未検証。
+出発空港は予約日で照合。SLA地図検索は時間切れ、CORの空港名で一致なし。中央広場等の地点を空港に転用しない。SAETAの運賃と最終接続、各便所要・予約期限・諸税、個別施設の入口は未確定。 地図参照はOpenStreetMapの公開検索Nominatimによる緯度・経度。都市代表点は宿や実際の乗降地点を示さない。道路別の通行状況は出発前に再照合。
