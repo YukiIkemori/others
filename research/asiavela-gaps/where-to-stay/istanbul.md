@@ -18,7 +18,11 @@
 | Kadıköy • budget candidate | My Dora Hotel. | https://www.mydorahotel.com/ | heart of Kadıköy | 2026-12-13 |
 | Kadıköy • mid candidate | Holiday Inn Istanbul Kadikoy. | https://www.ihg.com/holidayinn/hotels/gb/en/istanbul/istka/hoteldetail/directions | Holiday Inn Istanbul - Kadikoy | 2026-12-13 |
 | Kadıköy • upper candidate | Doubletree Istanbul Moda. | https://www.hilton.com/en/hotels/istimdi-doubletree-istanbul-moda/hotel-location/ | DoubleTree by Hilton Istanbul - Moda | 2026-12-13 |
+| SAW • Taksim | HAVABÜS lists Taksim departures 03:00–22:00, airport departures 06:30–01:30 following day. No regular overnight guarantee after that. | https://havabus.com/yolcuservisi/taksim-sabihagokcenhavalimani.aspx | 01:30 | 2026-12-13 |
+| SAW • Kadıköy | Kadıköy 03:15–23:15, airport 05:45–01:30 following day. Delayed-flight exception is not a regular departure. | https://www.havabus.com/yolcuservisi/kadikoy-sabihagokcenhavalimani.aspx | 23:15 | 2026-12-13 |
+| SAW • M4 | Metro operator quotes 52 min end to end, peak frequency 5 min. Not Istanbul Airport IST. | https://metro.istanbul/en/Hatlarimiz/HatDetay?hat=M4 | Journey Duration: 52 min | 2026-12-13 |
+| Sultanahmet–Sirkeci • property description | Antique Hostel Sultanahmet — property wording only, not a verified price band or independent grading. | https://www.antiquehostel.com/economic-package | Dormitory | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。旧市街の空港実額とホテル前の車両通行可否は未確認。
+HAVABÜSはSAWのみで深夜延長は遅延時条件。ISTから旧市街の直通価格、タクシムからペラ、埠頭から宿への最終接続は保留。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
