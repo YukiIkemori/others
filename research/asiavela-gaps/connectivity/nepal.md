@@ -1,0 +1,37 @@
+# nepal · connectivity
+
+Ncellの旅行者eSIMは前払いと入国後の開通を区別。端末登録は海外回線ローミングと現地SIMで扱いが異なる。ナガルコット、ゴレパニ経由、ルンビニの根拠を分けた。
+
+| Fact | Value and scope | Source URL | Original-language excerpt | Check date |
+|---|---|---|---|---|
+| Ncell TouristPro | Sprinter NPR 595/7 days, Explorer NPR 995/14 days, Voyager NPR 1,995/28 days. Each lists unlimited data and all-network calls subject to fair use plus 100 SMS. Reduced speed needs clarification. | https://www.ncell.com.np/en/individual/tourist-sim | Fair Usage Policy applies | 2026-12-12 |
+| Sales | Original passport for activation at Kathmandu Tribhuvan airport. Ncell centres and authorised shops also listed, tourist eSIM online. | https://www.ncell.com.np/en/individual/tourist-sim | Bring your original passport | 2026-12-12 |
+| Photo | Tourism board advises an extra passport photo for buying a local SIM at arrivals. Advice, not a statutory requirement. | https://ntb.gov.np/es/plan-your-trip/before-you-come/transportation-in-kathmandu-valley-%26-nepal | Lleve una foto de pasaporte adicional | 2026-12-12 |
+| Inbound roaming | Automatic connection conditional on home carrier having a roaming agreement with Ncell. | https://www.ncell.com.np/en/individual/inbound-roaming | roaming agreement with Ncell | 2026-12-12 |
+| Cities | Ncell names Pokhara in its 4G city list. Does not imply coverage on the road to Chitwan. | https://www.ncell.com.np/en/individual/contact-us | Pokhara, Damauli | 2026-12-12 |
+| Mountain routes | Nepal Telecom lists serving sites on trekking routes including Annapurna Base Camp and Everest region. No end-to-end guarantee. | https://cms.ntc.net.np/storage/media/dhFtN6ixvsUBdst7WcBwbkuxylIXdNM0HDlPyW2W.pdf#page=18 | Serving Sites in Popular Trekking Routes | 2026-12-12 |
+| Device portal | NTA individual registration form requests IMEI. Form alone does not establish tourist applicability. | https://mdms.nta.gov.np/individual-registration/validateImei | IMEI Numbers | 2026-12-12 |
+| Tourist eligibility | Ncell limits these packs to non-Nepalese citizens. SMS and voice are all-network. No international allowance inferred. | https://www.ncell.com.np/en/individual/tourist-sim | Non-Nepalese citizens | 2026-12-12 |
+| Pack clock | Expiry tracks the activation time rather than midnight. | https://www.ncell.com.np/en/individual/tourist-sim | time of activation | 2026-12-12 |
+| Speed thresholds | Explorer throttles after 25 GB to 256 kbps. Sprinter lists 10 GB then 256 Mbps as printed. Unit unconfirmed, do not silently correct. Voyager threshold unconfirmed. | https://www.ncell.com.np/en/individual/tourist-sim | after 10 GB at 256 Mbps | 2026-12-12 |
+| After expiry | Voice can use top-up credit. Further data requires a pack. App and retail purchases listed. | https://www.ncell.com.np/en/individual/tourist-sim | must buy a pack | 2026-12-12 |
+| Tourist eSIM timing | Ncell allows advance purchase. Foreign nationals other than Indian citizens need a passport and a copy showing the Nepal entry visa stamp for verification before activation. | https://esimonline.ncell.com.np/faq | Nepal entry visa stamp | 2026-12-12 |
+| Payment and exception | International Visa for non-Indian foreign nationals. Indian citizens have a separate list of IDs including Aadhaar or passport and use Phone pay QR. | https://esimonline.ncell.com.np/faq | International Visa Card | 2026-12-12 |
+| Remote KYC | Online document submission. After approval the QR code is emailed. Outside office hours processing may take up to 12 hours. The overall 24-hour estimate is not guaranteed. | https://esimonline.ncell.com.np/faq | within 24 hours | 2026-12-12 |
+| Airport and city help | Ncell centre inside Kathmandu TIA arrival terminal at Gaushala. Pokhara centre at Sirjana Chowk. Desk hours unconfirmed. | https://www.ncell.com.np/en/individual/ncell-center | Arrival Terminal | 2026-12-12 |
+| Kathmandu arrival Wi-Fi | Tribhuvan airport advertises free access via !!Free_CAAN_WorldLink_WI-Fi!!. Session limit and SMS requirement unconfirmed. | https://www.tiairport.com.np/public/index.php/faq/en | Free_CAAN_WorldLink_WI-Fi | 2026-12-12 |
+| Nepal Telecom GSM prepaid | Standard SIM NPR 90 including ownership tax with NPR 10 talk value, 40 voice minutes, 20 SMS and 300 MB. No tourist airport offer or resource validity inferred. | https://www.ntc.net.np/tariff/gsm-prepaid-service-tariff | including Ownership Tax | 2026-12-12 |
+| NT usage rates | GSM prepaid listed voice NPR 1.50/min within NT and 2/min off-net. SMS NPR 1 and 1.25 respectively. Metered data NPR 1/MB. | https://www.ntc.net.np/tariff/gsm-prepaid-service-tariff | Re.1/MB | 2026-12-12 |
+| NT registration | Mobile registration form includes a foreigner passport-number field and nationality. Current visitor eligibility and other documentation unconfirmed. | https://cms.ntc.net.np/storage/media/7opMoxGVABKIbtw3wNQyAwclopVIDdxSfjLjK0D2.pdf#page=1 | Foreigners Only | 2026-12-12 |
+| Personal device and local SIM | NTA MDMS §12(4–5) describes online registration for personal imports and a service-denial notice for unregistered personal devices using a Nepali SIM/RUIM, subject to MDMS instructions. The 15 days run from first detection on a Nepali network. Enforcement for short visits unconfirmed. | https://www.nta.gov.np/uploads/contents/MDMS_Bylaw_2075.pdf#page=8 | 15 days from first detection | 2026-12-12 |
+| Device charge | §11 allows a one-time charge if prescribed. No amount or blanket fee waiver established for visiting tourists. | https://www.nta.gov.np/uploads/contents/MDMS_Bylaw_2075.pdf#page=8 | may be applicable | 2026-12-12 |
+| Roaming exception | §14 generally excludes devices of foreign-network subscribers roaming in Nepal, subject to exceptional security or criminal cases. Do not extend this to local SIMs. | https://www.nta.gov.np/uploads/contents/MDMS_Bylaw_2075.pdf | while roaming in Nepal | 2026-12-12 |
+| Earlier rules | §32 ties repeal of the interim NEIR directives to establishment and commencement of the MDMS provider. The provision alone does not date that event. | https://www.nta.gov.np/uploads/contents/MDMS_Bylaw_2075.pdf#page=14 | establishment and commencement | 2026-12-12 |
+| Khalti wallet | Sign-up requires a Nepal-registered mobile number and verification code. The FAQ excludes people residing outside Nepal. Buying a tourist line alone does not establish eligibility. | https://khalti.com/info/support/how-to/ | cell phone number registered in Nepal | 2026-12-12 |
+| Valley and onward stops | Ncell lists 4G for Kathmandu, Lalitpur (Patan), Bhaktapur, Nagarkot and Damauli. No continuous bus-route or Chitwan safari coverage established. | https://www.ncell.com.np/en/individual/contact-us | Lalitpur, Bhaktapur, Nagarkot | 2026-12-12 |
+| Poon Hill approach | NT lists the Tatopani–Ghorepani–Ghandruk–Ulleri–Nayapool corridor among routes served. No guarantee at the viewpoint or between sites. | https://cms.ntc.net.np/storage/media/dhFtN6ixvsUBdst7WcBwbkuxylIXdNM0HDlPyW2W.pdf#page=18 | Ghorepani - Ghandruk - Ulleri | 2026-12-12 |
+| Lumbini extension | Ncell announced 4G improvements at Butwal and in the Lumbini Development Area. Historical rollout evidence only. | https://www.ncell.com.np/en/about/media-room/press-release/ncell-enhances-4g-in-lumbini-and-bagmati-provinces-ensuring-faster-connectivity | Lumbini Development Area | 2026-12-12 |
+
+## 未確認事項（unconfirmed）
+
+MDMSの短期旅行者への運用と金額、NcellのSprinter速度単位・Voyager制限、顔撮影・指紋・ビデオ通話、空港窓口時間、チトワン園内、通信規制は未確認。NTの一般料金を旅行者用の確約価格に使わない。
