@@ -15,7 +15,12 @@
 | Lamma • other pier | Sok Kwu Wan service separate, HKD 30.90 Mon–Sat or 43.50 Sun/holiday. Sunday/holiday last back 22:40. Avoid optional departures as sole return plan. | https://hkkf.com.hk/en/timetables/central-to-sok-kwu-wan/ | Optional Service | 2026-12-13 |
 | Peng Chau • HKKF | Mon–Sat Central first listed clock time 03:00, next 07:10, final return marked 23:30. HKD 31.90 vs Sun/holiday 46.60. | https://hkkf.com.hk/%E8%88%AA%E7%8F%AD%E8%B3%87%E8%A8%8A/%E4%B8%AD%E7%92%B0-%E8%87%B3-%E5%9D%AA%E6%B4%B2/ | 星期一至六 | 2026-12-13 |
 | Peng Chau • visit | Peng Yu Path paved coastal walk. Return to same pier. | https://www.discoverhongkong.com/eng/place-to-go/travel.guide-peng-yu-path.html | easy, paved trail | 2026-12-13 |
+| Cheung Chau • Sun/holiday | 22:00 fast return is an earlier option. Final clock-time return 23:30 ordinary, not weekday 23:45 fast. Do not count last boat as arrival before midnight. | https://www.sunferry.com.hk/en/route-and-fare/timetable?route=central-to-cheung-chau | 23:30 11:30 PM, Ordinary Ferry | 2026-12-13 |
+| Mui Wo • Sun/holiday | Fast returns 22:00, 22:50 and 23:30. Target 22:00 for margin, subject to capacity. | https://www.sunferry.com.hk/en/route-and-fare/timetable?route=central-to-mui-wo | 22:50 10:50 PM | 2026-12-13 |
+| Yung Shue Wan | Final return 23:30 both day groups, 00:30 is opposite direction. Listed fares effective 1 April 2026. | https://hkkf.com.hk/en/timetables/central-to-yung-shue-wan-00/ | ^23:30p.m. | 2026-12-13 |
+| Sok Kwu Wan | Both day groups show final return 22:40. Sunday 21:05 is earlier and unmarked, 20:20 marked optional. | https://hkkf.com.hk/en/timetables/central-to-sok-kwu-wan/ | ^22:40p.m. | 2026-12-13 |
+| Peng Chau | Sunday/holiday 22:50 then 23:35 last to Central. HKD 46.60 adult from 1 April 2026, HKD 93.20 for two equivalent singles. | https://hkkf.com.hk/%E8%88%AA%E7%8F%AD%E8%B3%87%E8%A8%8A/%E4%B8%AD%E7%92%B0-%E8%87%B3-%E5%9D%AA%E6%B4%B2/ | 23:35p.m. | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。運賃は片道大人。祝日は平日扱いせず。荒天欠航、乗船締切、歩道・海水浴場の当日状況は別途確認。
+各社通常表の終発を照合。深夜の中環着日、悪天候時の運航・満席時の乗船は保証できない。長洲の祭事規制、梅窩の遊泳監視、南丫島の徒歩縦走を含めた最終接続は別確認。
