@@ -16,7 +16,10 @@
 | Local rides | Dart app FAQ lists cash and Dart Credits. Check service-specific exclusions. | https://www.dartbrunei.com/app-faqs | Dart Credits | 2026-12-13 |
 | Tipping | Tourism board describes tipping as optional. Check bill before adding any amount. | https://www.bruneitourism.com/wp-content/uploads/2025/03/Brunei-Tourism-Temburong-Brochure-3.pdf#page=1 | tipping is optional | 2026-12-13 |
 | Service • limited example | Royal Brunei visitor material describes a 10% room service charge at some hotels. Verify current quote, not a national rule. | https://www.flyroyalbrunei.com/wp-content/themes/royal-brunei/images/muhibah_julaugcompressed.pdf#page=85 | Some hotels add a 10 per cent service charge | 2026-12-13 |
+| Border declaration • either direction | Physical currency or bearer negotiable instruments of BND 15,000 or more, including foreign currency equivalent, trigger a declaration. Includes exactly BND 15,000. Reporting threshold, not a spending limit. | https://www.bdcb.gov.bn/index.php/aml-cft/carrying-cash-or-bearer-negotiable-instrument | BND 15,000 or more | 2026-12-13 |
+| Border form and desk | Travellers use S37, not the postal S39. Hand to Customs on arrival or Immigration before departure. | https://www.bdcb.gov.bn/index.php/aml-cft/carrying-cash-or-bearer-negotiable-instrument | S37 CBNI FORM | 2026-12-13 |
+| Large notes • issue vs validity | On 2 Nov 2020 issuance of BND 10,000 notes to banks ceased. The announcement preserved legal tender status and face value, without guaranteeing retail change. | https://cms.bdcb.gov.bn/storage/uploads/publications/17086913164023470.pdf#page=1 | will retain full face value | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-外国発行カードのATM手数料・上限、タッチ決済の個別対応、チップ率と一律サービス料はunconfirmed。額面交換の条件から海外カード手数料を推定しない。
+外国発行カードのATM利用料と上限はunconfirmed。銀行の自社カード海外手数料は訪問客の現地手数料ではない。店舗別のタッチ決済、チップ率と一律サービス料も未確認。額面交換の条件からカード手数料を推定しない。
