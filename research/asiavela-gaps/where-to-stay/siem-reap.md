@@ -18,7 +18,13 @@
 | Taphul to Oum Khun • budget candidate | Bokre Angkor Hostel. | https://bokreangkor.com/contact/ | Taphul Village | 2026-12-13 |
 | Taphul to Oum Khun • mid candidate | Central Boutique Angkor Hotel. | https://www.centralboutiqueangkorhotel.com/location.php | Tapoul Road | 2026-12-13 |
 | Taphul to Oum Khun • upper candidate | Shinta Mani Angkor. | https://shintamani.com/angkor/contact/ | Oum Khun | 2026-12-13 |
+| SAI • inward shuttle | Airport bus page lists USD 8 to town. First 09:30, last 22:00. No district arrival times promised. | https://siemreapairportbus.com/ | 20:00pm 22:00pm | 2026-12-13 |
+| SAI • outward shuttle | Town to airport USD 8, first 05:30, last 19:00. Reserve the correct direction, check date in booking calendar. | https://siemreapairportbus.com/ | 5:30am 7:00am | 2026-12-13 |
+| Wat Bo and east bank • property description | The Bliss Angkor — property wording only, not a verified price band or independent grading. | https://theblissangkor.com/ | 4 Star hotel | 2026-12-13 |
+| Old Market and Night Market • property description | Onederz Siem Reap — property wording only, not a verified price band or independent grading. | https://www.onederz.com/siem-reap/ | dormitories and private rooms | 2026-12-13 |
+| Old Market and Night Market • property description | Steung Siem Reap Hotel — property wording only, not a verified price band or independent grading. | https://www.steungsiemreaphotel.com/ | 4-star french colonial style | 2026-12-13 |
+| Taphul to Oum Khun • property description | Shinta Mani Angkor — property wording only, not a verified price band or independent grading. | https://shintamani.com/angkor/ | luxury boutique hotel | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。
+空港バスは市内停留所まで。TaphulやOum Khunへの最終区間料金、Park Hyattの送迎額は未確認。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
