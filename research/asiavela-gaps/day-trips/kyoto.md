@@ -18,7 +18,9 @@
 | Ohara • Sanzen-in | Adult JPY 700, daily. Mar–Oct 09:00–17:00, Nov 08:45–16:45, Dec–Feb 09:00–16:30. | https://www.sanzenin.or.jp/guide/info | 11月8:45〜16:45 | 2026-12-13 |
 | Ohara • direct return | Kyoto Bus winter table 7 Dec 2026–19 Mar 2027, last direct departure for Kyoto Station 17:27 on route 17 in weekday, Saturday and Sunday tables. Recheck exceptional calendars. The December–February temple close is 57 min earlier. | https://www.kyotobus.jp/route/timetable/schedule.html?stop_id=6039_1 | 17:27 | 2026-12-13 |
 | Uji • interior | Byodoin requests JPY 300 per person for Phoenix Hall in addition to ordinary admission. Limited same-day slots. | https://www.byodoin.or.jp/guide/ | おひとり様 300円 | 2026-12-13 |
+| Uji • outward example | JR Nara Line, Sunday 13 Dec 2026. First Kyoto departure 05:33 local towards Nara, well before garden hours. | https://timetable.jr-odekake.net/station-timetable/2784064001 | 5:33普通奈良行 | 2026-12-13 |
+| Uji • actual return limit | Same service day, last Uji departure to Kyoto 23:47, previous 23:18. Dynamic page follows selected day. Arrival before midnight not verified. | https://timetable.jr-odekake.net/station-timetable/3017064001 | 23:47普通京都行 | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-大原の往路は京都駅前の停留所ページで始発欄を取得できず。630円は改定時点のみ。宇治はJR西日本の旧終電資料、大津は京津線の工事臨時表で現行の復路を確定できない。奈良は近鉄の個別検索URLを除外。3方面は往復運賃と実乗日の終電・接続が未確認。
+大原の往路は京都駅前の停留所ページで始発欄を取得できず。630円は改定時点のみ。宇治は12月13日以外と京都着日付が未確認。大津は京津線の工事臨時表で現行の復路を確定できない。奈良は近鉄の個別検索URLを除外。3方面は往復運賃と実乗日の終電・接続が未確認。
