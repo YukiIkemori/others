@@ -13,7 +13,9 @@
 | Tegenungan • entry | Daily 06:30–18:30 local, ages 10+ IDR 30,000 and ages 5–9 IDR 15,000. Verify wet-weather restrictions. | https://www.indonesia.travel/id/id/destination/bali-nusa-tenggara/bali/tegenungan-waterfall | 06.30 hingga 18.30 WITA | 2026-12-13 |
 | Taman Ayun • Mengwi | Royal temple by car or taxi about 1 h from Ubud. Arrange pickup for reverse journey. | https://www.indonesia.travel/id/id/travel-ideas/heritage/6-must-visit-temples-in-bali-to-experience-bliss | sekitar 1 jam dari Denpasar atau Ubud | 2026-12-13 |
 | Taman Ayun • gate | Tourism listing for foreign visitors adult IDR 30,000 and child IDR 15,000, morning to afternoon. No precise cutoff confirmed. | https://www.indonesia.travel/id/id/travel-ideas/heritage/6-must-visit-temples-in-bali-to-experience-bliss | WNA Dewasa Rp30.000 | 2026-12-13 |
+| Taman Ayun • rate change | Badung tourism office names Taman Ayun among four attractions affected by the change from Perda 7/2023 to 8/2025. Hold older foreign price pending replacement schedule. | https://dispar.badungkab.go.id/berita/68380---260105112727 | DTW Taman Ayun | 2026-12-13 |
+| Tirta Empul • transport | Tourism ministry says tour cost varies by provider and inclusions. Do not convert admission into a transport-inclusive ticket. | https://www.indonesia.travel/id/en/destination/bali-nusa-tenggara/bali/bali---the-holy-springs-of-tirta-empula | cost varies depending on each operation | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。車の貸切・タクシーは固定の始終便を適用せず帰路の配車を別途確認。全域共通の棚田料金、雨季の滝の立入制限と儀式日の入場可否は未確認。
+タマン・アユンの改定案内は実額表が本文にない。ティルタはギャニャール県旧附表と2024年第43号の料金見直し後の現行表の照合が必要。棚田と滝を含め観光局の車移動目安に定期便の終発は適用できず。帰路の車両確保・待機料は個別見積もり。
