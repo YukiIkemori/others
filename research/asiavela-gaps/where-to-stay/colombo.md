@@ -19,7 +19,11 @@
 | Cinnamon Gardens and Colombo 7 • budget candidate | Zylan Colombo. | https://www.zylancolombo.com/ | Rosmead Place | 2026-12-13 |
 | Cinnamon Gardens and Colombo 7 • mid candidate | Jetwing Colombo Seven. | https://www.jetwinghotels.com/jetwingratnamresidence/contact-us/ | Ward Place | 2026-12-13 |
 | Cinnamon Gardens and Colombo 7 • upper candidate | Paradise Road Tintagel. | https://paradiseroadhotels.com/tintagel/contact-us/ | 65 Rosmead Place | 2026-12-13 |
+| Bambalapitiya • CMB | The Ocean travel desk estimates 45–60 min airport–Colombo, traffic dependent. Not a Fort bus duration. | https://theoceancolombo.com/travel-desk/ | 45 to 60 minutes | 2026-12-13 |
+| Fort • private alternative | Kingsbury quotes 33 km and arranges airport transport on request. Confirm rate in writing. | https://www.thekingsburyhotel.com/location | provided upon request | 2026-12-13 |
+| Fort • property description | CityRest Fort Colombo — property wording only, not a verified price band or independent grading. | https://cityrest.lk/ | City Rest Fort is a 3-star hotel | 2026-12-13 |
+| Fort • property description | The Kingsbury Colombo — property wording only, not a verified price band or independent grading. | https://www.thekingsburyhotel.com/news/the-kingsbury-colombo-crowned-south-asias-leading-city-hotel-at-sata-2026 | five-star luxury city hotels | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。南部と7区の空港タクシー料金は未確認。7区は3施設とも掲載あり、低額帯の裏付けなし。
+Jetwingの送迎料金ページはURLの施設名と本文が異なり採用不可。187番はFort以遠の運賃を含まず、地区別の送迎総額は見積もり待ち。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
