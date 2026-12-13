@@ -6,11 +6,13 @@
 
 ハンガリーはブダペスト5泊・エゲル2泊・ペーチ2泊。10日間の現地費は2人で約HUF 1,037,000（予備費10%込み、国際航空券別）。宿泊税はブダペスト第5区4%、エゲル750、ペーチ870 HUFの適用条件を確認。
 
+ルーマニアはブカレスト3泊・ブラショフ4泊・シビウ2泊。10日間の現地費は2人で約RON 10,626（予備費10%込み、国際航空券別）。2027年の宿泊税・実売運賃は要再確認、山岳道路は開通を前提にしません。
+
 | Country | Research pack | Planned guides | Itinerary and handoff |
 |---|---|---:|---|
 | Poland | [15 files](poland/) | 26 | Warsaw 4n → Kraków 3n → Wrocław 2n; longer Warsaw 4n/Gdańsk 2n/Kraków 3n/Wrocław 2n/Poznań 2n. Łódź and Zakopane are separate, Lublin and Toruń alternates. About PLN 9,740 for two with 10% buffer, international airfare separate; Wrocław levy sensitivity separate. |
 | Hungary | [15 files](hungary/) | 26 | Budapest 5n → Eger 2n → Pécs 2n; longer Budapest 4n/Eger 2n/Debrecen 2n/Pécs 2n/Balatonfüred 3n. Győr and Szeged separate; Veszprém and Sopron alternates. About HUF 1,037,000 for two with 10% buffer, international airfare separate. |
-| Romania | Pending | 26 | Bucharest 3n → Brașov 4n → Sibiu 2n; longer Bucharest 3n → Brașov 3n → Sibiu 2n → Sighișoara 2n → Cluj-Napoca 3n. Route hypothesis only. |
+| Romania | [15 files](romania/) | 26 | Bucharest 3n → Brașov 4n → Sibiu 2n; longer Bucharest 3n/Brașov 3n/Sibiu 2n/Sighișoara 2n/Cluj-Napoca 3n. Iași and Oradea separate; Timișoara and Alba Iulia alternates. About RON 10,626 for two with 10% buffer, international airfare separate. |
 | Bulgaria | Pending | 26 | Sofia 4n → Plovdiv 3n → Veliko Tarnovo 2n; longer Sofia 3n → Plovdiv 3n → Veliko Tarnovo 2n → Varna 3n → Burgas 2n. Route hypothesis only. |
 | Slovenia | Pending | 26 | Ljubljana 4n → Bled 3n → Piran 2n; longer Ljubljana 4n → Bled 2n → Bohinj 2n → Kobarid 2n → Piran 3n. Route hypothesis only. |
 | Iceland | Pending | 27 | Reykjavík 4n → Vík 2n → Höfn 2n → Keflavík 1n; longer Reykjavík 3n → Stykkishólmur 2n → Akureyri 3n → Egilsstaðir 2n → Höfn 1n → Vík 1n → Keflavík 1n. Route hypothesis only. |
@@ -23,6 +25,7 @@
 |---|---|---|---|
 | Poland | 25 ordinary passports, six Warsaw day-trip candidates, 27 named hotels across nine bases, 38 mapped objects, 326 distinct sources in 15 files. | PENDING full German advisory; UK, Canada, France and US reviewed. Exclude the designated Belarus border restricted zone («Czasowy zakaz przebywania na określonym obszarze w strefie nadgranicznej») and dated Tatra avalanche/closed trail scopes; no implication of a whole-country restriction. See [safety evidence](poland/safety.md) for quotes and alternates. | (1) Full German advice and trip-date external border controls, EES/ETIAS. (2) Date-matched rooms, intercity seats, 2027 Wrocław levy status and actual open-jaw airfare. (3) Final day-trip opening times and mountain route conditions; verify end-to-end transport for each date. |
 | Hungary | 25 ordinary passports, six Budapest day-trip candidates, 27 named hotels across nine bases, 34 mapped objects, 332 distinct sources in 15 files. | PENDING full German advisory; UK, Canada, France and US reviewed. UK all-but-essential restriction applies to the elective route on the Ukraine side, not Hungarian destinations; omit that extension. Local FAILED: Szentendre Skanzen published winter closure, regular operation from 25 March 2027 subject to date-specific events; use Szentendre town. Balaton Level II no swimming; winter ferry and excursion boat schedules are distinct. See [safety evidence](hungary/safety.md) for quotes and alternates. | (1) Full German advice and trip-date external border controls, EES/ETIAS. (2) Date-matched rooms, intercity seats and airfare; verify tax by the Budapest lodging's district. (3) Check published summer Balaton sailings, Danube excursions and late return transport, not merely land access. |
+| Romania | 25 ordinary passports, six Bucharest day-trip candidates, 27 named hotels across nine bases, 33 mapped objects, 313 distinct sources in 15 files. | PENDING full German advisory; UK, Canada, France and US reviewed. French guidance advises avoiding near the Ukrainian frontier; Canada urges added care. FAILED: Transfăgărășan DN7C km108–130.8 and Transalpina DN67C Rânca–Obârșia Lotrului km34.8–59.8 all-vehicle closure. Keep core valley rail/roads, no mountain shortcut or promise that the stated end date reopens a road. See [safety evidence](romania/safety.md) for quotes and alternates. | (1) Full German advice and trip-date external border controls, EES/ETIAS. (2) Date-matched rooms, operator fares and seat reservation, actual flight and 2027 lodging levies. (3) Confirm live mountain road reopening and seasonal access, plus late rail returns and timed castle entries. |
 
 ## Recommended editorial order
 
@@ -31,3 +34,5 @@ For completed packs, verify immigration and time-sensitive transport first, then
 **ポーランドの執筆順:** 入国、ワルシャワ発の鉄道と空港、3都市の宿・予算、日帰り候補、バルト海沿岸とタトラ山地の季節別案内。
 
 **ハンガリーの執筆順:** 入国、ブダペスト発の鉄道と空港、3都市の宿・予算、日帰り候補、バラトン湖の季節別案内。
+
+**ルーマニアの執筆順:** 入国、ブカレスト発の鉄道と空港、3都市の宿・予算、日帰り候補、トランシルヴァニアの季節別案内。
