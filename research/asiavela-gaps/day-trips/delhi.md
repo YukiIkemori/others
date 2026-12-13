@@ -13,7 +13,10 @@
 | Sultanpur • out and back | Via Gurugram–Farrukhnagar road, return by booked car. Check park gate first. | https://gurugram.gov.in/tourist-place/sultanpur-national-bird-sanctuary/ | Gurugram-Farrukhnagar Road | 2026-12-13 |
 | Surajkund • short road option | Historic tank about 8 km from South Delhi, not central Delhi. Plan return car. Crafts fair dates and admission separate from site. | https://faridabad.nic.in/places-of-interest/ | 8 kms. away from South Delhi | 2026-12-13 |
 | Surajkund • district alternative | Regular buses to Faridabad, local onward leg unconfirmed. Do not quote as a direct fair shuttle. | https://faridabad.nic.in/how-to-reach/ | Bus Stations are Faridabad and Ballabgarh | 2026-12-13 |
+| Agra • historic stop pair | Railway Ministry schedule dated 2 Apr 2018 shows 09:50 arrival and 17:50 northbound departure at Agra Cantt. It is not a 2026 return guarantee or a last train. | https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=178275 | 17.45-1750 | 2026-12-13 |
+| Agra • table check | TAG 2026 table 2 includes 12050. Search extraction loses cell alignment at Agra, so do not infer the departure from a neighbouring column. | https://rb.indianrailways.gov.in/uploads/directorate/coaching/TAG_2026/2.pdf#page=1 | 12050 | 2026-12-13 |
+| Train reservations | IRCTC ordinary advance period 60 days excluding travel day. Check train exceptions, quotas and class before quoting any price. | https://contents.irctc.co.in/en/ARP_Change_to_60_days.pdf#page=1 | 60 days (excluding the day of journey) | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。アグラ停車時刻、他の鉄道の往復、各駅からの接続は未確認。車の手配は往復前提でツアー必須とは判断せず。
+鉄道時刻表第2表のPDF直接取得は503。復路12049とマトゥラー停車便は予約画面で実乗日の時刻・指定席額を照合。スルタンプルは森林当局の案内に訪問日の入場枠、スラジクンドは会期外の復路と最終区間の運行表が足りない。
