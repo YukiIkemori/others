@@ -19,7 +19,10 @@
 | Mactan island • budget candidate | The Bellavista Hotel. | https://www.thebellavistahotel.com/ | The Bellavista Hotel | 2026-12-13 |
 | Mactan island • mid candidate | Waterfront Airport Hotel Mactan. | https://www.waterfronthotels.com.ph/waterfront-airport-hotel-casino/ | Waterfront Airport Hotel & Casino | 2026-12-13 |
 | Mactan island • upper candidate | Shangri-La Mactan. | https://www.shangri-la.com/cebu/mactanresort/about/map-directions/ | Shangri-La Mactan | 2026-12-13 |
+| Mactan • resort car | Shangri-La advance airport transfer listing, Altis sedan for four PHP 1,600 or commuter van PHP 2,300 for seven with luggage. Distinct from metered taxi estimate. | https://www.shangri-la.com/cebu/mactanresort/about/map-directions/ | Altis Sedan (4 pax) - PHP 1,600 | 2026-12-13 |
+| Ayala • price evidence | Quest lists a staycation package from PHP 4,950 net per night. Undated package, not a comparable standard room or foreign visitor quote. | https://www.questhotelsandresorts.com/cebu/rooms-suites | PHP 4,950 net per night | 2026-12-13 |
+| Mactan island • property description | Shangri-La Mactan — property wording only, not a verified price band or independent grading. | https://www.shangri-la.com/offer-detail/hotel/cebu/mactanresort/rooms-suites/book-early-and-save-with-flexibility/ | five-star accommodation | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。マニラとの選択は既存旅程に基づく編集判断。アヤラ行き実額は未確認。
+MyBus空港PDFは改定日・現行の最終便を確定できず。送迎車は宿限定、Questは宿泊日・対象客未指定。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
