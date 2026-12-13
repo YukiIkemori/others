@@ -14,7 +14,10 @@
 | Negombo • visit | Lagoon mouth as day target. Airport distance is not distance from Colombo. | https://www.srilanka.travel/attractions/negombo | mouth of Negombo lagoon | 2026-12-13 |
 | Kandy • legacy example | Rail reservation document lists 1009 Fort 07:00 to Kandy 09:38. Confirm current service and train back before considering day return. No onward assumption to Ella. | https://www.railway.gov.lk/web/images/pdf/seat_reservation_info.pdf#page=6 | Kandy - 09.38 AM | 2026-12-13 |
 | Kandy • Temple of the Tooth | Temple gives daily devotee hours 05:30–20:00. Other countries band LKR 3,000 includes museums, which may keep different hours. | https://sridaladamaligawa.lk/faq/ | Other All Countries | 2026-12-13 |
+| Kandy • Sunday lead only | Railways reservation sheet lists 1032 Sunday Kandy 16:50 to Fort 19:40. Different train from 1009. No evidence of operation on a given 2026 date. | https://www.railway.gov.lk/web/images/pdf/seat_reservation_info.pdf#page=7 | 04.50 PM | 2026-12-13 |
+| Reserved rail • release | Railways permits reservation 30 days before travel. Check availability for both directions before accepting this pairing. | https://seatreservation.railway.gov.lk/mtktwebslr/faq | 30 days prior from the date of travel | 2026-12-13 |
+| EX 1 • historic comparison | NTC July 2025 Galle–Makumbura listed LKR 770. Do not apply as a December 2026 quote or include central Colombo access. | https://www.ntc.gov.lk/bus_fare/2025/july/Expressway%20Fare%20Ad%20-%202025-07-04.pdf#page=1 | 770.00 | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。2026年高速バス運賃PDFと鉄道の座席表・コロンボ発運賃表本文は取得不可。運休、指定席料金と復路を再確認。ツアー限定の裏付けなし。
+国鉄の予約資料は運転告知ではない。キャンディ発1032は日曜のみの旧例。ニゴンボの臨時表、ヒッカドゥワの運賃表には通常の最終接続がない。高速EX1はNTCの2026年別系統料金を転用せず、当該便の現行価格と最終便を保留。
