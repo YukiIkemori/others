@@ -7,14 +7,14 @@
 | Country | Research pack | Planned guides | English handoff |
 |---|---|---:|---|
 | Australia | [15 files](australia/) | 27 | Start with the 10-day Sydney 4n → Cairns 4n → Sydney 1n model. For the longer route add Melbourne before flying north. Use the quotes, fare scopes and locality constraints in each sheet. Do not price an indicative route as an available dated booking. |
-| New Zealand | Not yet researched | 26 | Follow Australia. Confirm the two-island route, shuttles, ferry, DOC bookings, and rental-car handover before budgeting. |
+| New Zealand | [15 files](new-zealand/) | 26 | Use Auckland 4 nights, Rotorua 4, Auckland 1 as the short route. Add Queenstown in the 14-day model; never imply unconfirmed through-tickets or an easy same-day Milford transfer. |
 | Fiji | Not yet researched | 23 | Follow New Zealand. Build a verifiable domestic flight/ferry and launch-transfer route and wet-season fallback. |
 | French Polynesia | Not yet researched | 23 | Follow Fiji. Keep overseas-France entry, transfer dates, and island-specific room/ferry/flight rates separate. |
 
 | Country | Coverage | Advisory gate | Three hardest open questions |
 |---|---|---|---|
 | Australia | 25 ordinary passports; 10-day budget for two sharing; 11 destinations/reserves with climate evidence; 9 primary hotel areas and 27 properties; 4 day trips; 2027 calendars; all 15 research files. | No route or destination failed the all-travel/all-but-essential threshold in the material reviewed. Current local access alerts still apply. Narrow land/sea variants not specified in the lineup are not pre-cleared. | (1) Co-dated hotel room taxes/breakfast, bundled reef inclusions and the same dates for domestic bags and international return fare; (2) precise carried document/return-ticket evidence, digital arrival eligibility by flight and airport; (3) Kakadu Jim Jim/Twin Falls 2027 reopening, current local road/marine conditions and terminal/day-trip timetables. |
-| New Zealand | Pending | Not assessed | Research pending. |
+| New Zealand | 25 ordinary passports; 10-day two-adult model; eight primary hotel areas and 24 properties; four Auckland excursions; 2027 holidays; all 15 research files. | No FAIL on the screened route. Exclude Whakaari; SH94 restrictions depend on day-of conditions and signed zones. | (1) Co-dated room/GST/breakfast, selected coach seat and time credits, and matched dates for London return fare/baggage; (2) comparable NIWA monthlies for Te Anau and Wānaka; (3) 2027 road/boat and DOC availability past the stated season, exact terminal and harbour at booking. |
 | Fiji | Pending | Not assessed | Research pending. |
 | French Polynesia | Pending | Not assessed | Research pending. |
 
