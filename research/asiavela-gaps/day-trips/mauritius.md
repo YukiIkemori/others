@@ -12,7 +12,10 @@
 | Casela • limits | 09:00–17:00 except Dec 25 and Jan 1. Arrive at least 45 min before first activity. | https://caselaparks.com/frequently-asked-questions/ | except on December 25th and January 1st | 2026-12-13 |
 | Flic en Flac → Chamarel | Return car candidate. Inside geopark drive 1.5 km to waterfall and 3 km to dunes from entry, not distances from hotel. | https://chamarel7colouredearth.com/experiences/chamarel-waterfall/ | 1.5 km drive to the waterfall | 2026-12-13 |
 | Chamarel • entry | Non-resident adult MUR 800, ages 5–11 MUR 400. Oct–May 08:30–17:30 sales to 17:00, Jun–Sep 08:30–17:00. | https://chamarel7colouredearth.com/experiences/chamarel-waterfall/ | Adult: Rs 800 | 2026-12-13 |
+| Gabriel • no-go condition | Meteorological Services advises avoiding the sea and beach under high-wave warnings. Drop the boat day in these conditions, consider Port Louis only if land travel is unaffected. | https://metservice.intnet.mu/high-waves/precautions.php | Avoid going to the beach and into the sea | 2026-12-13 |
+| Gabriel • booking | Tourism authority recommends officially licensed operators. Île aux Cerfs shuttle is not evidence of Gabriel departures. | https://mauritiusnow.com/getting-around-mauritius/ | companies with an official licence | 2026-12-13 |
+| Casela • tariff exclusion | Seasonal rate calendar limited to Mauritian citizens and residents. Do not quote it to non-resident visitors. | https://caselaparks.com/pricing-periods/seasonal-pricing-calendar/ | Mauritian citizens and residents | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。215番の日祝欄は空欄。ステージ番号を運賃・分数と扱わない。船の復路と海況、送迎対象ホテル、シャマレルの道路所要は未確認。
+NLTAの215冷房便は平日等の表で日祝の往復と現行区間額を確定できず。カゼラ送迎の復路予約と外国料金、シャマレルの車両待機、ガブリエル島の往復は予約先の当日回答が必要。
