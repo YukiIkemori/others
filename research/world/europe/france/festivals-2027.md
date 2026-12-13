@@ -1,0 +1,16 @@
+# Mainland France | public holidays and festivals in 2027
+
+Do not equate event dates with guaranteed ticket inventory, transport service, or museum hours.
+
+| Fact | Value and scope | Source URL | Original-language excerpt or shared reference | Check date |
+|---|---|---|---|---|
+| Mainland legal holidays | Jan 1 New Year; Mar 29 Easter Monday; May 1 Labour Day; May 6 Ascension; May 8 Victory Day; May 17 Whit Monday; Jul 14 National Day; Aug 15 Assumption; Nov 1 All Saints; Nov 11 Armistice; Dec 25 Christmas. Check each operator for service. | https://www.service-public.gouv.fr/particuliers/actualites/A19019 | « Les jours fériés en 2027 » | 2026-12-14 |
+| Alsace–Moselle scope | Government lists Good Friday Mar 26 and second Christmas day Dec 26 as specific to certain Alsace–Moselle communes. Check the workplace and attraction separately, e.g. Strasbourg itinerary; do not apply elsewhere. | https://www.service-public.gouv.fr/particuliers/actualites/A19019 | « spécifiques à certaines communes d’Alsace-Moselle » | 2026-12-14 |
+| Nice Carnival | Feb 9–28. Village Feb 12–28 inclusive, individual activities may be free, reserved, or paid. Read the programme for scheduled parades and ticketing by section. | https://www.nicecarnaval.com/edition-2027/programme-officiel/ | « du 9 au 28 février 2027 » | 2026-12-14 |
+| Lyon Quais du Polar | Apr 2–4, at central Lyon venues and partner locations. Programme of meetings and signings expected March; do not assume one opening hour across venues. | https://quaisdupolar.com/prochaine-edition/ | « du vendredi 2 au dimanche 4 avril 2027 » | 2026-12-14 |
+| Cannes Film Festival | May 11–22; dates can affect Nice/Cannes transport and beds. This is not a public-admission promise; accreditation and screenings have distinct access. | https://www.festival-cannes.com/2026/l-inscription-des-films-a-la-selection-officielle-2027-est-ouverte/ | « du 11 au 22 mai 2027 » | 2026-12-14 |
+| Roland-Garros, Paris | May 17–Jun 6 incl opening week. Initial public draw signup Dec 3–17, 2026 gives a chance at a purchasing window, not a ticket. The organiser warns of a temporary bank authorisation, not a charge. Recheck current public release before directing readers. | https://www.rolandgarros.com/en-us/article/2027-ticketing-roland-garros-draw-registration-ticket-sales | “taking place from 17 May to 6 June 2027” | 2026-12-14 |
+| Festival d'Avignon | Jul 3–24; official festival programme expected Apr 9. This is not evidence of Festival Off dates or remaining seats. Make refundable bookings if event dates are not central to the trip. | https://festival-avignon.com/fr/actualites | « du 3 au 24 juillet 2027 » | 2026-12-14 |
+| Tour de France | Jul 2 start in Edinburgh (not France); organiser lists Jul 13 Annecy→Sallanches and dates by stage. Check municipal closures separately for each day. | https://www.letour.fr/fr/parcours-general | « Annecy > Sallanches » | 2026-12-14 |
+| Lyon Fête des Lumières |  | https://www.grandlyon.com/mes-services-au-quotidien/decouvrir-sortir-saerer/la-fete-des-lumieres | « rendez-vous en 2027 »; exact dates not verified | 2026-12-14 |
+| Lyon Nuits de Fourvière |  | https://www.grandlyon.com/mes-services-au-quotidien/decouvrir-sortir-saerer/les-nuits-de-fourviere | « rendez-vous en 2027 »; exact dates not verified | 2026-12-14 |
