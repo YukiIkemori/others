@@ -14,7 +14,12 @@
 | Wulai • fare and season | Ages 13–64 NT$50 one way. July–Aug 09:00–18:00, otherwise to 17:00, demand dispatch. English Tuesday maintenance wording ambiguous. | https://recreation.forest.gov.tw/en/Forestry/FR?typ_id=0200041 | Full fare One-Way Ticket 50 | 2026-12-13 |
 | Tamsui • rail | Taipei Main Station to Tamsui on Red Line. Exclude short workings to Beitou. Reverse from Tamsui. | https://web.metro.taipei/img/ALL/timetables/051a.pdf#page=1 | 往北投站區間車 | 2026-12-13 |
 | Tamsui • Fort San Domingo | Full NT$80, weekdays 09:30–17:00, weekends to 18:00. Ticket cutoff 30 min earlier. Closed first Monday of month. | https://newtaipei.travel/zh-tw/tour/196 | 每月第一個星期一休館 | 2026-12-13 |
+| 795 • first through bus | Published table, trip 2 leaves Zoo MRT 05:00, Muzha 05:08, Shifen Visitor Centre 06:10. Trip 1 stops at Pingxi. No guarantee MRT feeds this early bus. | https://www.taiwantrip.com.tw/Frontend/Bustime/TimeTable/R0020 | 05:08 | 2026-12-13 |
+| 795 • last return | Trip 18 leaves Shifen Visitor Centre 20:40 and Old Street 20:43, Muzha 21:32, Zoo 21:40. Later listed trips start at Pingxi. Allow separate time from waterfall. | https://www.taiwantrip.com.tw/Frontend/Bustime/TimeTable/R0020 | 20:43 | 2026-12-13 |
+| 795 • fare | Full route NT$45 one way, three sections at NT$15. Two ordinary full runs NT$90 before concessions. | https://www.taiwantrip.com.tw/Frontend/Route/Select_P?RouteID=R0020 | 全程單趟45元 | 2026-12-13 |
+| 965 • fare band | Taipei City or Banqiao to Ruifang is six sections. Do not apply single-section local rate. | https://www.taiwantrip.com.tw/Frontend/Route/Select_P?RouteID=R0111 | 瑞芳區：六段票 | 2026-12-13 |
+| R28 • Tamsui | Published weekday and holiday Red Line first 06:00, last 00:00 towards Guangci. Last train means next calendar day in Taipei, not same-day arrival. | https://web.metro.taipei/img/ALL/TTPDF/071.pdf?d=20260930#page=1 | 00:00 | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。途中停留所の最終時刻、紅毛城への接続、台車の保守日を再確認。野柳の施設公式2ページは取得不可で候補外。
+795は通常表で改正日・臨時運休は別確認。965の九份通過最終・現行総額、849烏来発の終発・現行額、淡水から台北駅までの運賃と当日中の最終接続は未確認。台北捷運PDFは版指定で本文を確認。
