@@ -2,9 +2,11 @@
 
 対象は欧州第二弾の8か国。第一弾の調査パックと引き継ぎは [ドラフトPR #9](https://github.com/YukiIkemori/others/pull/9)。このブランチには第一弾の国別データをコピーせず、共通LINEUP.mdに第二弾を追加します。サイト・英語記事・翻訳は変更しません。
 
+ポーランドはワルシャワ4泊・クラクフ3泊・ヴロツワフ2泊。10日間の現地費は2人で約PLN 9,740（予備費10%込み、国際航空券別）。2027年クラクフの宿泊税は計上し、ヴロツワフ案は成立を確認するまで別枠。
+
 | Country | Research pack | Planned guides | Itinerary and handoff |
 |---|---|---:|---|
-| Poland | Pending | 26 | Warsaw 4n → Kraków 3n → Wrocław 2n; longer Warsaw 4n → Gdańsk 2n → Kraków 3n → Wrocław 2n → Poznań 2n. Route hypothesis only. |
+| Poland | [15 files](poland/) | 26 | Warsaw 4n → Kraków 3n → Wrocław 2n; longer Warsaw 4n/Gdańsk 2n/Kraków 3n/Wrocław 2n/Poznań 2n. Łódź and Zakopane are separate, Lublin and Toruń alternates. About PLN 9,740 for two with 10% buffer, international airfare separate; Wrocław levy sensitivity separate. |
 | Hungary | Pending | 26 | Budapest 5n → Eger 2n → Pécs 2n; longer Budapest 4n → Eger 2n → Debrecen 2n → Pécs 2n → Balatonfüred 3n. Route hypothesis only. |
 | Romania | Pending | 26 | Bucharest 3n → Brașov 4n → Sibiu 2n; longer Bucharest 3n → Brașov 3n → Sibiu 2n → Sighișoara 2n → Cluj-Napoca 3n. Route hypothesis only. |
 | Bulgaria | Pending | 26 | Sofia 4n → Plovdiv 3n → Veliko Tarnovo 2n; longer Sofia 3n → Plovdiv 3n → Veliko Tarnovo 2n → Varna 3n → Burgas 2n. Route hypothesis only. |
@@ -17,7 +19,10 @@
 
 | Country | Verified coverage | Advisory and route exclusions | Three priority questions |
 |---|---|---|---|
+| Poland | 25 ordinary passports, six Warsaw day-trip candidates, 27 named hotels across nine bases, 38 mapped objects, 326 distinct sources in 15 files. | PENDING full German advisory; UK, Canada, France and US reviewed. Exclude the designated Belarus border restricted zone («Czasowy zakaz przebywania na określonym obszarze w strefie nadgranicznej») and dated Tatra avalanche/closed trail scopes; no implication of a whole-country restriction. See [safety evidence](poland/safety.md) for quotes and alternates. | (1) Full German advice and trip-date external border controls, EES/ETIAS. (2) Date-matched rooms, intercity seats, 2027 Wrocław levy status and actual open-jaw airfare. (3) Final day-trip opening times and mountain route conditions; verify end-to-end transport for each date. |
 
 ## Recommended editorial order
 
 For completed packs, verify immigration and time-sensitive transport first, then write the short itinerary and price it, before expanding destination and seasonal guides. Do not turn open evidence into traveller instructions.
+
+**ポーランドの執筆順:** 入国、ワルシャワ発の鉄道と空港、3都市の宿・予算、日帰り候補、バルト海沿岸とタトラ山地の季節別案内。
