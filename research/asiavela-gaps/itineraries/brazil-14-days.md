@@ -20,7 +20,17 @@
 | Canada • São Paulo | Paulista is listed for crime. Use arranged door pickup, avoid street sightseeing there when conditions deteriorate. | https://travel.gc.ca/destinations/brazil | Avenida Paulista | 2026-12-13 |
 | Canada • three bases | Avoid unofficial taxis on airport and sightseeing transfers. Arrange cars through accommodation. | https://travel.gc.ca/destinations/brazil | unofficial taxis | 2026-12-13 |
 | UK • south | Heavy rain can disrupt southern roads. Drop island drives during alerts and remain in town if advised. | https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security | flooding and landslides in southern Brazil | 2026-12-13 |
+| Map • São Paulo city | -23.5506507, -46.6333824 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/298285 | São Paulo | 2026-12-13 |
+| Map • Curitiba city | -25.4295963, -49.2712724 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/297514 | Curitiba | 2026-12-13 |
+| Map • Florianópolis city | -27.5973002, -48.5496098 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/relation/296561 | Florianópolis | 2026-12-13 |
+| Map • CWB airfield | -25.5328128, -49.1673619 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/way/173087233 | Aeroporto Internacional Afonso Pena | 2026-12-13 |
+| Map • FLN airfield | -27.6700642, -48.5449877 (latitude, longitude). Nominatim representative point, not surveyed entrance. | https://www.openstreetmap.org/way/154253208 | Aeroporto Internacional de Florianópolis Hercílio Luz | 2026-12-13 |
+| D5 • LATAM reporting | Domestic departure at São Paulo GRU or CGH, allow 3 hours at airport per LATAM. Not a booking cutoff and not transferable to Azul. | https://www.latamairlines.com/br/pt/central-ajuda/perguntas/check-in/embarque/antecedencia-chegada-aeroporto | 3 horas | 2026-12-13 |
+| D9 and D14 • FLN | Airport lists designated app pickup and drop-off points. Check meeting point before leaving terminal. | https://floripa-airport.com/como-chegar | pontos sinalizados de embarque e desembarque | 2026-12-13 |
+| UK • D1, D5, D9, D14 | Use designated collection areas and verify the vehicle. Reject navigation shortcuts through favelas on airport, URBS access and island drives. | https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security | designated pick-up areas at airports | 2026-12-13 |
+| Canada • city and island roads | Never follow a suggested route through a favela. Defer if safe main-road access is unclear. Registered airport taxis are an alternative. | https://travel.gc.ca/destinations/brazil | does not direct you through a favela | 2026-12-13 |
+| Canada • Joaquina and coastal visits | Keep itinerary land-based, no unsupervised swimming. Substitute the central market when sea conditions are poor. | https://travel.gc.ca/destinations/brazil | riptides are common | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-両便の所要・直行可否・購入期限、サンパウロ発着空港、ホテルからの実走経路は未確認。 市内・空港と宿の全区間の所要・総額・予約期限、各道路の当日規制、施設ごとの安全状況は未確認。英加の地域別注意は運行・安全の保証に使わない。宿のGPSは照合用の緯度・経度。地図用OSM要素と経度・緯度順への変換は未検証。
+D5発空港は便未選択なので代表点を置かず。各便の接続・所要・予約期限、施設個別の入口と道路番号は未確定。島内車両は当日災害情報で再判断。 地図参照はOpenStreetMapの公開検索Nominatimによる緯度・経度。都市代表点は宿や実際の乗降地点を示さない。道路別の通行状況は出発前に再照合。
