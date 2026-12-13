@@ -12,7 +12,10 @@
 | Kbal Spean • ticket | One-day standalone USD 5. Do not use ticket product validity as trail closing time. | https://www.angkorenterprise.gov.kh/en/available-tickets | Buy Now$5.00 | 2026-12-13 |
 | Kampong Phluk • organised option | Royal Angkor Tours private programme hotel pickup between 08:00 and 10:00, food and drinks excluded. Confirm return transfer and boat inclusions. | https://www.royalangkor-tours.com/tours/tonle-sap-floating-village-one-day-boat-tour/ | between 08:00 and 10:00am | 2026-12-13 |
 | Kampong Phluk • sights | Same operator lists fishing village and market before floating village. Does not establish exclusive guided access. | https://www.royalangkor-tours.com/tours/tonle-sap-floating-village-one-day-boat-tour/ | local fishing village | 2026-12-13 |
+| Beng Mealea • site clock | APSARA lists 07:00–17:30. Use this narrower visit window even if ticket listing extends later. | https://apsaraauthority.gov.kh/2021/08/05/beng-mealea/ | 7:00 am to 5:30 pm | 2026-12-13 |
+| Pass • comparison | Angkor Enterprise displays USD 37 one-day pass. No automatic assumption that every standalone attraction is included or must be added. | https://www.angkorenterprise.gov.kh/en/available-tickets | $37.00 | 2026-12-13 |
+| Kampong Phluk • return condition | Operator includes return transfer but explicitly makes itinerary dependent on season and water levels. Confirm navigability before booking. | https://www.royalangkor-tours.com/tours/tonle-sap-floating-village-one-day-boat-tour/ | Itinerary depending on the season | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。遺跡は車の往復手配候補で定期便の裏付けなし。アンコールパスとの包含関係、現地ガイド要否と湖の水位別運行は未確認。
+APSARAのクバール・スピアン本文は再取得不可。入山最終、バンテアイ・スレイの現地発券締切、各寺院の送迎料金は未確定。水上村は水位次第の貸切商品で定期最終船の裏付けがない。
