@@ -19,7 +19,11 @@
 | Giza • budget candidate | Pyramids View Inn. | https://www.pyramidsviewinn.com/contactus/ | pyramids View Inn | 2026-12-13 |
 | Giza • mid candidate | Steigenberger Pyramids. | https://hrewards.com/en/steigenberger-pyramids-cairo/location-direction | Steigenberger Pyramids Hotel | 2026-12-13 |
 | Giza • upper candidate | Marriott Mena House. | https://www.marriott.com/hotels/travel/caimn-marriott-mena-house-cairo/ | Marriott Mena House | 2026-12-13 |
+| CAI • public bus boarding | Airport lists buses for Cairo and other governorates from the parking area outside Terminal 1 only. Do not assume curbside boarding at T2 or T3. | https://www.cairo-airport.com/en-us/Services/Passenger-Guide/Move-From-To-Airport | in front Terminal 1 only | 2026-12-13 |
+| Downtown • category caveat | The Ritz-Carlton five-star wording here promotes signature suites, not a standard-room rate. | https://www.ritzcarlton.com/en/hotels/cairz-the-nile-ritz-carlton-cairo/rooms/signature-suites/ | 5-Star escape | 2026-12-13 |
+| Giza • property description | Steigenberger Pyramids — property wording only, not a verified price band or independent grading. | https://hrewards.com/en/destinations/egypt/cairo-hotels | 5-star hotel Steigenberger Pyramids Cairo | 2026-12-13 |
+| Giza • property description | Marriott Mena House — property wording only, not a verified price band or independent grading. | https://www.marriott.com/hotels/travel/caimn-marriott-mena-house-cairo/ | 5 star hotel near the Pyramids | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。地区別の公共交通運賃と中心部送迎料金は未確認。ギザのSteigenbergerは空港距離に52/53 kmの表記差あり。
+空港案内に3地区別の直通路線番号・運賃と最終時刻がない。市地下鉄の駅数運賃は空港からの全額にならない。Steigenbergerの空港距離は52/53kmの表記差あり。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
