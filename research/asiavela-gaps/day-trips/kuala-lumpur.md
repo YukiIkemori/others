@@ -14,7 +14,10 @@
 | Genting • ascent | Awana SkyWay from Sky Sentral about 10 min to highlands, listed 07:00–23:00. Verify maintenance separately. | https://www.rwgenting.com/content/rw-genting/web/en/getting-here/cable-car.html | 10 minutes from the Sky Sentral Station | 2026-12-13 |
 | Sunway Lagoon • access | Venue directions give KTM Komuter to Subang Jaya then feeder to Sunway Pyramid. Verify feeder before relying on reverse route. | https://sunwaylagoon.com/how-to-get-here/ | catch a feeder bus | 2026-12-13 |
 | Sunway • attraction | Water Park includes surf pool. Confirm dated admission before committing to rail connections. | https://sunwaylagoon.com/ | surf pool | 2026-12-13 |
+| Genting • express table | English operator table from KL Sentral lower ground 07:30–21:30. Last listed from Premium Outlets Terminal 22:30, previous 21:30. No confirmed midnight arrival margin. | https://www.rwgenting.com/en/getting-here/express-bus.html | 10.30 PM | 2026-12-13 |
+| Genting • other operator | Separate AeroBus row GHPO to KL Sentral 09:15–21:15. Do not combine with express ticket or assume the 23:00 gondola permits connection. | https://www.rwgenting.com/en/getting-here/express-bus.html | 9:15 PM | 2026-12-13 |
+| Genting • discrepancy | Vietnamese Awana table also ends 22:30 but starts outward at 09:00. Identify service and verify departure at purchase. | https://www.rwgenting.com/vi_vn/getting-here/express-bus.html | 10.30pm | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各案で未記載の始発・帰路最終、区間時間・運賃、拝観料・定休・季節制限は公式の該当日表を確認できず。片道の目安やツアーの集合時刻を定期便の時刻に転用しない。休日鉄道表、プトラジャヤ市内接続、サンウェイ現行乗継は要確認。4案とも団体ツアーの必要性なしと考えられるが、接続保証なし。
+ゲンティンは言語別表に始発差があり、適用日・復路価格と降車接続を購入前に照合。KTMの休日ダイヤ、プトラジャヤ市内便、Rapid KLのサンウェイBRTの最終乗継と日付指定券の総額は未確定。
