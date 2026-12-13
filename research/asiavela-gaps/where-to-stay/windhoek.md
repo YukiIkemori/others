@@ -18,7 +18,11 @@
 | South / Eros Airport • budget candidate | Arebbusch Travel Lodge. | https://www.arebbusch.com/contact-us/ | Arebbusch Travel Lodge | 2026-12-13 |
 | South / Eros Airport • mid candidate | Town Lodge Windhoek. | https://citylodgehotels.com/our-hotels/town-lodge-windhoek%2C-namibia | Town Lodge Windhoek | 2026-12-13 |
 | South / Eros Airport • upper candidate | Mercure Hotel Windhoek. | https://all.accor.com/a/en/destination/city/hotels-windhoek-v4911.html | Mercure Hotel Windhoek | 2026-12-13 |
+| WDH • shared pickup | Tok Tokkie describes departures 2–3 hours before outbound flights and about one hour after arrivals. These are pickup offsets, not drive times or airport reporting deadlines. | https://shuttlesnamibia.com/services/ | 2–3 hours before outbound flights | 2026-12-13 |
+| South • brand only | City Lodge's Dec 2024 investor presentation positions Town Lodge as upper midscale. Historical brand segment only, not an official star grade or local price. | https://admin.citylodgehotels.com/downloads/documents/investors/results/Investor%20Presentation%20December%202024%20presenation.pdf#page=11 | upper midscale hotel offering | 2026-12-13 |
+| Eros / north • property description | The Olive Exclusive — property wording only, not a verified price band or independent grading. | https://www.theolive-namibia.com/ | Each suite is individually decorated | 2026-12-13 |
+| Eros / north • property description | Hotel Uhland — property wording only, not a verified price band or independent grading. | https://www.hoteluhland.com/ | 3 different room categories | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。各宿の個別送迎額は未確認。
+空港乗合の出発目安は搭乗締切に間に合う保証ではない。ホテル別の深夜割増・対象住所と南部の宿の実売額は別途必要。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
