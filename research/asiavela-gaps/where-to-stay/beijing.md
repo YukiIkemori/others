@@ -19,7 +19,12 @@
 | Qianmen–Chongwenmen • budget candidate | ibis Beijing Tiananmen Square. | https://all.accor.com/hotel/C1S9/index.en.shtml | Dashilan Street | 2026-12-13 |
 | Qianmen–Chongwenmen • mid candidate | New World Beijing Hotel Chongwenmen. | https://newworldhotels.com/en/beijing/ | Qinian Street | 2026-12-13 |
 | Qianmen–Chongwenmen • upper candidate | Mandarin Oriental Qianmen, Beijing. | https://www.mandarinoriental.com/zh-cn/beijing/qianmen | 北京前门文华东方酒店 | 2026-12-13 |
+| PKX • ordinary fare | Daxing Express to Caoqiao normally CNY 35 per person. Do not assume a flight-linked promotion. | https://english.beijing.gov.cn/livinginbeijing/transportation/airport/202610/t20261027_4919736.html | 35 yuan per person | 2026-12-13 |
+| PKX • segment only | City airport profile gives 19 minutes Caoqiao–Daxing. This excludes changes to the three bases. | https://english.beijing.gov.cn/livinginbeijing/transportation/airport/202005/t20200516_1899220.html | 19 minutes | 2026-12-13 |
+| Local subway supplement | 2025 city table excludes both airport expresses. Local CNY 3 within 6 km or 4 for 6–12 km, calculate actual distance by station. | https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html | within six kilometers | 2026-12-13 |
+| Dongzhimen–Sanlitun • property description | ibis Beijing Dongdaqiao — property wording only, not a verified price band or independent grading. | https://all.accor.com/hotel/8009/index.en.shtml | ibis Beijing Dongdaqiao 3 stars | 2026-12-13 |
+| Qianmen–Chongwenmen • property description | ibis Beijing Tiananmen Square — property wording only, not a verified price band or independent grading. | https://all.accor.com/hotel/C1S9/index.en.shtml | Vibrant economy hotel | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。大興空港便と地下鉄加算額は未確認。
+首都空港T2・T3の利用日最終、両空港から各地区の乗継総額は未確認。北京の近距離運賃を上海に転用しない。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
