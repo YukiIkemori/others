@@ -19,7 +19,13 @@
 | Aerocity • budget candidate | ibis New Delhi Aerocity. | https://all.accor.com/hotel/7484/index.en.shtml | 12 minutes away from IGI | 2026-12-13 |
 | Aerocity • mid candidate | Novotel New Delhi Aerocity. | https://all.accor.com/hotel/7560/index.en.shtml | Novotel New Delhi Aerocity | 2026-12-13 |
 | Aerocity • upper candidate | Andaz Delhi Aerocity. | https://www.hyatt.com/andaz/en-US/delaz-andaz-delhi | Andaz Delhi | 2026-12-13 |
+| DEL • terminal connector | Airport lists DMRC feeder between T1 and T2 at INR 40. This is distinct from the inter-terminal airport shuttle and airport rail QR fare. | https://www.newdelhiairport.in/commute-from-t1 | INR 40 | 2026-12-13 |
+| DEL • from T3 | Airport lists shuttles to T1 and T2 every 20 min. Check eligibility and allow baggage time separately. | https://www.newdelhiairport.in/commute-from-t3 | Every 20 minutes | 2026-12-13 |
+| Aerocity • scope | Andaz gives about 3.2 km from airport. Do not infer a terminal walk or free pickup. | https://www.hyatt.com/andaz/en-US/delaz-andaz-delhi/faqs | approximately 3.2 km | 2026-12-13 |
+| Connaught Place • property description | The Imperial New Delhi — property wording only, not a verified price band or independent grading. | https://www.theimperialindia.com/ | heritage luxury hotel | 2026-12-13 |
+| Aerocity • property description | ibis New Delhi Aerocity — property wording only, not a verified price band or independent grading. | https://all.accor.com/hotel/7484/index.en.shtml | ibis New Delhi Aerocity 3 stars | 2026-12-13 |
+| Aerocity • property description | Andaz Delhi Aerocity — property wording only, not a verified price band or independent grading. | https://www.hyatt.com/andaz/en-US/delaz-andaz-delhi | 5 Star Luxury Hotel | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。南東側は広域でホテル間の徒歩移動を想定しない。空港別ページ取得不可、駅から宿の移動費は未確認。
+ターミナル別の乗継と市内急行を区別。DMRCの運賃表に最終接続、ホテル案内に個別送迎総額はない。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
