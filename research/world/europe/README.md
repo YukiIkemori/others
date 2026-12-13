@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | France | [15 files](france/) | 27 | Rail-first 10d/9n Paris 4n → Lyon 2n → Avignon 3n. Long trip adds Tours and Nice. Bordeaux and Strasbourg are separate bases. Quote distinct 2027 Lyon/Paris/Avignon tourist tax evidence, and EUR 22/32 Louvre eligibility by EEA citizenship OR residency. |
 | Italy | [15 files](italy/) | 27 | Rail-first 10d/9n Rome 4n → Florence 3n → Venice 2n. Long trip adds Bologna and Milan. Naples and Sorrento are optional; Verona and Lucca are alternates. Newly confirmed 2027 Uffizi and Vatican prices; Venice lodging tax is separate from the access fee. |
-| Spain | Pending | 28 | Madrid 3n → Seville 3n → Granada 3n. Planning only, no route cleared yet. |
+| Spain | [15 files](spain/) | 28 | Rail-first 10d/9n Madrid 3n → Seville 3n → Granada 3n; long itinerary adds Córdoba and Barcelona. Published Renfe GTFS keeps stops separate from promotional pages; 2027 fares and timed admissions need checkout refresh. |
 | Portugal | Pending | 27 | Lisbon 4n → Coimbra 2n → Porto 3n. Planning only, no route cleared yet. |
 | Greece | Pending | 27 | Athens 4n → Nafplio 2n → Naxos 3n. Planning only, no route cleared yet. |
 | United Kingdom | Pending | 28 | London 4n → York 2n → Edinburgh 3n. Planning only, no route cleared yet. |
@@ -25,7 +25,10 @@ Country-by-country evidence and advisory outcomes will be recorded here once res
 |---|---|---|---|
 | France | 25 ordinary passports, six Paris day trips, 35 map objects, 15 Météo-France station/proxy rows, 2027 holiday and event scope, 9 lodging areas; 324 unique source URLs in 15 files. | PENDING full German foreign advice. Host-authority FAILED: Paris-outbound A13 Saint-Cloud closure through Aug 31, 2027, and specified Calanques motor-road closures. Rail stays the main itinerary; do not send travellers onto closed roads. | (1) Official ETIAS date and full Germany travel advice before finalising border and safety instructions. (2) Same-date railway, room and Frankfurt open-jaw quotes including the disputed Avignon levy. (3) 2027 booking windows and published openings for peak festival, park, family rail and accessibility dates. |
 | Italy | 25 ordinary passports, five Rome day trips, nine lodging areas, 42 mapped objects, 13 climate rows and 351 unique URLs in 15 files. | PENDING full German advisory. Host-authority FAILED: upper north/east Vesuvius crater route (“resta interdetto alla fruizione per motivi di sicurezza e tutela ambientale”); authorised section only, or use a separate planned alternative. | (1) Live ETIAS start, full German travel advice and final date-specific EES instructions. (2) Exact April room and rail quotes, Venice revised hotel tax category, and Frankfurt open-jaw return inclusive of baggage. (3) Final 2027 school/event/venue and ferry schedules, current mobile and children’s fares where sources differ. |
+| Spain | 25 ordinary passports, six Madrid day-trip candidates, 41 mapped objects, 15 climate rows, ten lodging areas and 320 unique URLs in 15 files. | PENDING full German travel advice. Host-authority FAILED: GR-240 Sulayr stages 2 and 17 only (“cerrado al público por derrumbe” and “el tramo 17 del sendero Sulayr permanecerá cerrado”); use urban Granada or a verified open alternative. | (1) Exact ETIAS activation, border procedure including check-free declaration, and 2027 entry means. (2) Date-locked rooms, high-speed seats, open-jaw fare and Alhambra checkout total. (3) Full German advisory, fall school and operator calendars, and live trail reopening. |
 
 **フランスの執筆順:** 入国、2本の鉄道旅程、空港・交通、宿と10日間予算、パリの日帰り、各都市・家族・通信・祝祭日。公園や車の代替は規制と予約枠を旅行日ごとに確認し、出典台帳の保留点を先に潰す。
 
 **イタリアの執筆順:** 入国、2本の鉄道旅程、空港・交通、宿と10日間予算、ローマの日帰り、各都市・家族・通信・祝祭日。入場料と宿泊税は旅行日の施行版を使い、ヴェスヴィオの通行不可区間は案内しない。
+
+**スペインの執筆順:** 入国、2本の鉄道旅程、空港・交通、10日間予算、宿とマドリード日帰り、アルハンブラ等の予約と各都市。シエラネバダの閉鎖2区間は候補から外し、代替ルートの最新公告を確認する。
