@@ -14,6 +14,8 @@
 
 スイスはチューリヒ2泊・ルツェルン3泊・インターラーケン4泊が基本。10日間の現地費は2人で約CHF 4,361.28（予備費10%込み、国際航空券別）。鉄道パスと登山鉄道の別料金、山岳の通行規制を分けています。
 
+オーストリアはウィーン4泊・ザルツブルク3泊・インスブルック2泊が基本。10日間の現地費は2人で約EUR 4,340（予備費10%込み、国際航空券別）。2027年春の鉄道工事、首都空港の代替バスと市内宿泊税の改定を分けて記録。
+
 | Country | Research pack | Planned guides | English handoff |
 |---|---|---:|---|
 | France | [15 files](france/) | 27 | Rail-first 10d/9n Paris 4n → Lyon 2n → Avignon 3n. Long trip adds Tours and Nice. Bordeaux and Strasbourg are separate bases. Quote distinct 2027 Lyon/Paris/Avignon tourist tax evidence, and EUR 22/32 Louvre eligibility by EEA citizenship OR residency. |
@@ -25,7 +27,7 @@
 | Germany | [15 files](germany/) | 28 | Berlin 4n → Dresden 2n → Munich 3n. Long route adds Nuremberg and Freiburg; Hamburg, Cologne and Frankfurt separate; Leipzig and Heidelberg alternate bases. The pair land budget is about EUR 3,255.32 with 10% buffer, excluding open-jaw airfare and conditional entry fees. |
 | Netherlands | [15 files](netherlands/) | 27 | Amsterdam 4n → Utrecht 2n → Rotterdam 3n, through Schiphol; long trip adds Haarlem and The Hague. Delft and Maastricht separate, Leiden and Amersfoort alternates. Ground-cost model EUR 3,321.93 for two including 10% buffer; airfare separate and exact fare/room quotes open. |
 | Switzerland | [15 files](switzerland/) | 28 | Zurich 2n → Lucerne 3n → Interlaken 4n, then Zurich Airport; long trip Zurich 2n/Lucerne 3n/Interlaken 3n/Zermatt 3n/Lausanne 2n. Bern, Geneva and Lugano are separate; Thun and Chur are alternates. Ground model about CHF 4,361.28 for two with 10% buffer; airfare extra. Separate guest cards, mountain fare and mandatory seat fees. |
-| Austria | Pending | 27 | Vienna 4n → Salzburg 3n → Innsbruck 2n. Planning only, no route cleared yet. |
+| Austria | [15 files](austria/) | 27 | Vienna 4n → Salzburg 3n → Innsbruck 2n; longer Vienna 4n/Graz 2n/Salzburg 3n/Innsbruck 2n/Bregenz 2n. Linz and Hallstatt separate; Bad Ischl and Klagenfurt alternates. About EUR 4,340 for two over ten days, 10% buffer included, international flights extra. |
 | Czechia | Pending | 26 | Prague 4n → Český Krumlov 2n → Brno 3n. Planning only, no route cleared yet. |
 | Croatia | Pending | 27 | Zagreb 3n → Split 3n → Dubrovnik 3n. Planning only, no route cleared yet. |
 
@@ -44,6 +46,7 @@ Country-by-country evidence and advisory outcomes will be recorded here once res
 | Germany | 25 ordinary passports, 6 Berlin day trips, 30 hotels across 10 bases, 10 DWD climate stations and 58 mapped objects; 449 unique URLs in 15 files. | No all/non-essential travel prohibition found in the UK, Canadian, French or US foreign advice. Local exclusions: scoped Spreewald railway works and Basteiweg–Felsenbühnen ticket-office closure; use operator replacement routes or alternative excursions, and the official Rathen detour respectively. | (1) Exact 2027 ETIAS start and March land-border notice renewal. (2) Bookable same-date hotels, intercity seats and actual BER/MUC open-jaw fare. (3) Day-trip transfer timings during Spreewald works and unresolved 2027 attraction dates including Pergamon and Nuremberg. |
 | Netherlands | 25 ordinary passports, six rail day trips plus seasonal garden, 27 verified hotels, 36 mapped objects and 413 distinct source URLs in 15 files. | PENDING German advice. UK, Canada, France and US checked, no scoped essential-travel restriction found. Route-specific closures: Gouda–Woerden rail 19 Dec 01:00 to 24 Dec 05:00, use operator bus or detour via Schiphol; Binnenhof currently inaccessible, use public exterior areas. Haarlem lift works are access limitations, not railway closure. | (1) Full German advisory, EU launch status of ETIAS, trip-date land border procedure. (2) Final Amsterdam 2027 overnight levy instrument and exact-date room, rail and airfare totals. (3) Keukenhof bus fares and city-specific date, tax and accessibility checks. |
 | Switzerland | 25 ordinary passports, six Zurich rail excursions, 30 hotels in 10 bases, 50 mapped route objects and 392 distinct source URLs in 15 files. | PENDING German advisory. UK, Canada, France and US readable, no scoped all or non-essential travel ban. Local Blatten FAILED south of Lonza between Chiematt and Innerer Talbach confluence: «Südlich der Lonza zwischen Chiematt und der Mündung des Inneren Talbachs wird eine Sperrzone eingerichtet»; use Thun town instead. Scope is not core Spiez–Visp. Spiez–Interlaken rail work 30 Mar–14 May and BLS bus transition 15 May recheck. | (1) Full German advice, ETIAS activation and trip-day land border procedures. (2) Exact-date Swiss hotel and point-to-point rail booking, airfare and date-specific mountain reservation totals. (3) Rail transition date, glacier/lift weather availability and local guest-card participation for alternate bases. |
+| Austria | 25 ordinary passports, six Vienna day trips, 27 hotels in nine bases, 67 mapped objects and 384 distinct source URLs in 15 files. | PENDING German advisory access; UK, Canada, France and US checked. Local FAILED: Hallstatt Salzberg–Bad Goisern Steeg Soleweg, «Walking on the path is life-threatening due to recurring rockfalls!»; use the station ferry or Bad Ischl. The Silvretta is not a 2027 through-route. | (1) German advice, exact travel-day border measures and Austria-only bilateral extensions. (2) Late spring replacement-bus reservation and same-day Innsbruck to Vienna Airport onward timing. (3) Comparable date-specific hotel/flight rates and exact 2027 mountain and section-toll prices. |
 
 **フランスの執筆順:** 入国、2本の鉄道旅程、空港・交通、宿と10日間予算、パリの日帰り、各都市・家族・通信・祝祭日。公園や車の代替は規制と予約枠を旅行日ごとに確認し、出典台帳の保留点を先に潰す。
 
@@ -56,3 +59,5 @@ Country-by-country evidence and advisory outcomes will be recorded here once res
 **オランダの執筆順:** 入国、鉄道旅程2本と空港、OVpayと交通パス、宿と予算、アムステルダムの日時指定入場と日帰り。2027年料金の施行日と予約条件を旅行日に照合する。
 
 **スイスの執筆順:** 入国、鉄道旅程2本と空港、Swiss Travel Passと登山鉄道の予約、宿と予算、チューリヒ日帰り、各都市と家族・通信・祝祭日。山岳移動は当日の運行・天候と有効な車両条件を再確認する。
+
+**オーストリアの執筆順:** 入国と二国間滞在条件、鉄道2旅程と空港、宿・予算、ウィーン日帰り、各都市と家族・通信・祝祭日。工事時期に合わせて乗車駅と予約要否を再確認する。
