@@ -18,7 +18,11 @@
 | Boudha • budget candidate | Hotel Padma. | https://hotelpadma.com.np/ | Boudha Nath Stupa | 2026-12-13 |
 | Boudha • mid candidate | Hotel Harmika Boudha. | https://www.hotelharmika.com/ | Boudhnath Stupa | 2026-12-13 |
 | Boudha • upper candidate | Hotel Tibet International. | https://hoteltibetintl.com/ | Hotel Tibet International | 2026-12-13 |
+| Thamel • KTM | Fairfield lists reserved transfer USD 30 one way. Not the neighbouring Aloft fare or public taxi rate. | https://www.marriott.com/en-us/hotels/ktmfi-fairfield-kathmandu-thamel/overview/ | 30.00 USD (one way) | 2026-12-13 |
+| Lazimpat • room comparison | Radisson city listing from USD 79 per night. No stay dates, occupancy or tax equivalence established. | https://www.radissonhotels.com/en-us/destination/nepal/kathmandu | From USD 79 | 2026-12-13 |
+| Lazimpat • property description | Hotel Shanker Lazimpat — property wording only, not a verified price band or independent grading. | https://www.shankerhotel.com.np/factsheet-hotel-shanker | first 4 Star Hotel | 2026-12-13 |
+| Boudha • property description | Hotel Tibet International — property wording only, not a verified price band or independent grading. | https://hoteltibetintl.com/rooms/ | unbridled luxury | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。空港料金表の地区別実額は未確認。
+空港の料金掲示板の地区別現行価格とボダナートの車両乗入地点はオンライン案内で未確定。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
