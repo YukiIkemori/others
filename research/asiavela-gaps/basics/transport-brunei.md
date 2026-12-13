@@ -25,7 +25,11 @@
 | Serasa to Labuan | Port table lists 08:30, 09:30, 12:30, 13:00 and 16:40 departures. Verify sailing day and passenger eligibility. | https://mpabd.gov.bn/schedule-serasa/ | 0830hrs | 2026-12-13 |
 | Labuan to Serasa | Port table shows arrivals at Serasa from 10:20 to 18:00. Not departure times. | https://mpabd.gov.bn/schedule-serasa/ | 1800hrs | 2026-12-13 |
 | Sabah • connection | Jesselton Point flags Kota Kinabalu–Labuan service suspended. Do not plan a through ferry. Consider land approach. | https://jesseltonpoint.com.my/labuan-ferry/ | Service Temporarily Suspended | 2026-12-13 |
+| Sarawak or Sabah via Sarawak • vehicle entry | From 1 Apr 2026 foreign-registered vehicles entering Brunei require at least three quarters of a tank. Applies by registration, not passenger nationality. | https://www.energy.gov.bn/updated-fuel-petroleum-products-control-measures-to-safeguard-nationalenergy-supply-effective-1-april-2026/ | three-quarter (¾) tank upon entry | 2026-12-13 |
+| Customs • consequence and repeat entry | Non-compliant foreign vehicles can be refused. Brunei-registered vehicles are covered on second and later entries within 24 h. Official government vehicles exempt. | https://www.customs.gov.bn/perlaksanaan-kawalan-tangki-bahan-api-kenderaan-masuk-ke-negara-brunei-darussalam/ | kali kedua dan seterusnya dalam tempoh 24 jam | 2026-12-13 |
+| Fuel • foreign plates | Energy department restricts purchases to Shell V-Power gasoline or diesel at relevant stations. Confirm compatible supply before crossing. | https://www.energy.gov.bn/updated-fuel-petroleum-products-control-measures-to-safeguard-nationalenergy-supply-effective-1-april-2026/ | Shell V-Power Gasoline or Shell V-Power Diesel | 2026-12-13 |
+| IDP • exception unresolved | Transport ministry mentions temporary exceptions for foreign class 1 or 3 equivalents. No country-specific entitlement or duration established in this passage. | https://www.mtic.gov.bn/Documents/Safe%20and%20Smart%20Driving%20in%20Brunei%20Darussalam.pdf#page=25 | drive without an IDP | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-全路線の最新発着・金曜の休止、地区ごとの配車、レンタカー料金・越境許可・保険、国境開閉時間、旅客船の運航日・運賃・接続保証はunconfirmed。観光局の交通ページは検索抜粋のみで直接取得不可。港湾庁の表は旅客・車両区分を要再確認。
+入国時残量は照合済み。陸路開閉は首相府の2022年通知だけでは2026年12月の延長・休日例外を確定できない。IDP例外の国別一覧、越境レンタカー承諾・保険、路線別最終、Serasa旅客船の運航日・運賃は未確認。港湾庁の表は旅客・車両区分の再確認が必要。
