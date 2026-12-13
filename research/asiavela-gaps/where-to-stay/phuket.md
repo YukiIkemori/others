@@ -18,7 +18,13 @@
 | Phuket Town • budget candidate | The Memory at On On Hotel. | https://www.thememoryhotel.com/ | The Memory at On On Hotel | 2026-12-13 |
 | Phuket Town • mid candidate | Courtyard Phuket Town. | https://www.marriott.com/en-us/hotels/hktct-courtyard-phuket-town/overview/ | Courtyard by Marriott Phuket Town | 2026-12-13 |
 | Phuket Town • upper candidate | Novotel Phuket City Phokeethra. | https://all.accor.com/hotel/9932/index.en.shtml | heart of the business district | 2026-12-13 |
+| HKT • west coast | Operator's 24 Nov 2026 airport departure list for Patong–Rawai starts 08:15, ends 23:30. No promise of arrival at Kata before midnight. | https://www.phuketsmartbus.com/th/blog/phuket-airport-patong-rawai-bus-timetable | 22:40, 23:30 | 2026-12-13 |
+| Town to HKT | Airport Bus Phuket lists a 05:00 departure from Bus Terminal 1. This is not a beach pickup. | https://www.airportbusphuket.com/time-table/ | Bus Terminal 1 | 2026-12-13 |
+| Patong • property description | Amari Phuket — property wording only, not a verified price band or independent grading. | https://www.amari.com/phuket/hotel-offer | 5-star Resort in Patong | 2026-12-13 |
+| Kata • property description | ibis Phuket Kata — property wording only, not a verified price band or independent grading. | https://all.accor.com/hotel/7273/index.en.shtml | ibis Phuket Kata 3 stars | 2026-12-13 |
+| Kata • property description | Kata Rocks — property wording only, not a verified price band or independent grading. | https://www.katarocks.com/faq/ | five-star luxury | 2026-12-13 |
+| Phuket Town • property description | Novotel Phuket City Phokeethra — property wording only, not a verified price band or independent grading. | https://all.accor.com/hotel/9932/index.en.shtml | Phuket City Phokeethra 5 stars | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。
+Smart Busは空港発の時刻で、カタなど中間停留所からの帰路最終は別表が必要。Amariの有料送迎は料金表示を確認できず。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
