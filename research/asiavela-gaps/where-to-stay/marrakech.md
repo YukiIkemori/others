@@ -19,7 +19,13 @@
 | Hivernage • budget candidate | Novotel Marrakech Hivernage. | https://all.accor.com/a/en/destination/city/hotels-marrakech-v4825.html | Novotel Marrakech Hivernage | 2026-12-13 |
 | Hivernage • mid candidate | Sofitel Marrakech Imperial Palais and Spa. | https://all.accor.com/hotel/3569/index.en.shtml | Sofitel Marrakech Imperial Palais and Spa | 2026-12-13 |
 | Hivernage • upper candidate | Nobu Hotel Marrakech. | https://www.nobuhotels.com/marrakech/contact-us/ | Nobu Hotel Marrakech | 2026-12-13 |
+| RAK • headway | Airport confirms a city–airport shuttle every 20 min. Do not infer a 24-hour bus from the taxi notice. | https://www.onda.ma/en/Our-Airports/Marrakech-M%C3%A9nara-Airport/Services/Taxi-Bus | every 20min | 2026-12-13 |
+| Medina • direct-booking check | Riad Kniza mentions a free arrival transfer as a perk. Verify booking channel and eligibility before removing a taxi allowance. No free return assumed. | https://riadkniza.com/deals | free arrival transfer | 2026-12-13 |
+| Medina • property description | Equity Point Marrakech — property wording only, not a verified price band or independent grading. | https://www.equity-point.com/marrakech/rooms | 4-Bed Dormitory Room | 2026-12-13 |
+| Guéliz / station • property description | ibis Marrakech Centre Gare — property wording only, not a verified price band or independent grading. | https://all.accor.com/hotel/2034/index.en.shtml | Marrakech Centre Gare 3 stars | 2026-12-13 |
+| Guéliz / station • property description | Radisson Blu Marrakech Carre Eden — property wording only, not a verified price band or independent grading. | https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden | 5-star urban resort | 2026-12-13 |
+| Guéliz / station • property description | 2Ciels Marrakech — property wording only, not a verified price band or independent grading. | https://2ciels.com/en/hotel/ | Luxury Boutique Hotel | 2026-12-13 |
 
 ## 未確認事項（unconfirmed）
 
-各地区の価格帯は比較用の仮分類。各施設の公式ページを出典とし、同日同室タイプの税込総額は未確認。夜間騒音・歩道の連続性・個別の治安は地点別の裏付けがなく、静か・安全とは断定しない。空港から各宿の玄関までの運賃は未確認。
+ONDA案内は運行間隔のみ。ALSAの観光周遊便は19番に転用不可。リアドの特典対象プランと最終降車場所は宿に確認。 宿の自己表記は価格帯の確証にならず、同日同条件の税込総額・個別の夜間騒音と歩道状況は未確認。
