@@ -1,0 +1,11 @@
+# Azerbaijan — Stay22 inventory gate (withheld)
+
+アゼルバイジャン向け宿泊送客は **保留**。フランス外務省の不要不急の渡航自粛勧告が有効な間は、Booking.com／Expedia の検索結果、宿の空き、地図の候補を記事に出さない。Stay22 の設定やサイトは触っていない。別国旅行を検討する場合は、ジョージア側の別調査を参照する。
+
+| Fact | Value and scope | Source URL | Original-language excerpt or shared reference | Check date |
+|---|---|---|---|---|
+| Azerbaijan lodging affiliate suitability — held, not measured | The national France advisory gate applies to the French-language audience and dual French nationals as well; the site’s strictest advice is used for the combined visitor proposition. No links, embeds, property pins or catalogue counts proposed for Baku, GYD, Absheron, Sumqayit, Qabala, Shaki, Ganja or Lankaran. This is a safety veto, not a finding of no inventory. | https://www.diplomatie.gouv.fr/fr/information-par-pays/Azerba%C3%AFdjan/dernieres-minutes-et-alertes · https://www.diplomatie.gouv.fr/fr/information-par-pays/azerbaidjan/conseils-aux-voyageurs-securite | “déconseillé sauf raison impérative”. | 2026-12-14 |
+| Geographic cross-check | Current France security page links map colouring the Azerbaijan areas under the advisory orange/red, no Baku/periphery alternative indicated. Other governments' differently drawn limits and sales-site map do not override this. No other affiliate partner investigated. | https://www.diplomatie.gouv.fr/files/files/cav/azerbaidjan/20240902_azerbaidjan-fcv_az_v4-003.jpg | Orange/red official zone legend; refer to safety.md. | 2026-12-14 |
+| Independent Georgia alternative only | Georgian file has previously verified Booking.com/Expedia listing presence for appropriate Georgian city areas, not actual travel-date inventory or Stay22 availability. Use that file only after revalidating independent arrival and Georgia route advice; no suggestion of cross-border transfer. | [Georgia accommodation catalogue](../georgia/affiliate-fit.md) · https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security | Separate destination-generation evidence and capital protest advice. | 2026-12-14 |
+
+**Release condition:** Resolve countrywide nationality-specific restrictions and re-run the four-issuer geographic safety gate for each intended area/approach. Only then investigate public Booking.com/Expedia area listings and document availability vs existence, without a tracking/publishing change.

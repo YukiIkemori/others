@@ -8,7 +8,7 @@
 | --- | ---: | ---: | --- |
 | Georgia | 26 | 15 | Start with entry and bases; treat conditional corridor segments separately. |
 | Armenia | 25 | 15 | Start with Yerevan and Gyumri; retain northern extension only after date-specific validation. |
-| Azerbaijan | 25 | Pending | Check entry by nationality and mode before designing a route. |
+| Azerbaijan | 25 | 15 | All are held: use data for rechecking only, no leisure routes cleared. |
 
 ## Coverage
 
@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | Georgia | Research saved; editorial clearance pending | 25 ordinary passports; 10-day example for two sharing; 7- and 14-day routes, sources and explicit open questions. |
 | Armenia | Research saved; editorial clearance pending | 25 ordinary passports; 10-day model for two; six Yerevan day trips and exact advisory exclusions. |
-| Azerbaijan | Pending | No routes cleared by this pack. |
+| Azerbaijan | Safety gate failed nationwide | Data-only; full trip budget, lodging, affiliate recommendations and both itineraries withheld. |
 
 ### Georgia: three hard open questions
 
@@ -33,6 +33,14 @@
 3. Confirm the July 2027 permit-holder visa exemption extension and the Brazil ordinary-passport renewal procedure; neither is inferred from general policy.
 
 **Failed / excluded:** The French guidance says «la province du Syunik est une zone déconseillée sauf raison impérative»: Goris/Tatev is not a tourist base in this pack. The UK five-kilometre zone on the eastern Azerbaijan border and the UK/Canada M16/H26 Ijevan–Noyemberyan restriction are applied. Germany also specifically warns against «Straße M2 zwischen Jeraskh und Karki» and other listed eastern and southern segments. Khor Virap remains held pending route verification, not declared prohibited without the match. See [Armenia safety](armenia/safety.md).
+
+### Azerbaijan: safety gate failed nationwide
+
+1. Reopen the French live alert and map, and obtain the directly readable current German advisory before any future editorial consideration.
+2. Confirm what replaced the January 2 quarantine term, and confirm passport-by-passport rail acceptance with the migration authority and the operator (including Japan's temporary waiver). A rail listing does not authorize crossing.
+3. Only after the advisory clears, confirm date-specific 2027 trains and paired returns, permits and current venue fees; do not revive the held budget, lodging or festival travel proposals on a timetable alone.
+
+**Failed:** France: «déconseillé sauf raison impérative aux ressortissants français, y compris binationaux». The linked government map has no lower-category carve-out for Baku, Absheron or GYD; red areas are more restrictive. All bases and both itinerary concepts were held, including the Baku-only fallback. See [Azerbaijan safety](azerbaijan/safety.md). The alternative is a separate Georgia trip with independent travel arrangements, not a route through Azerbaijan or a third-country border workaround.
 
 ## Recommended editorial order
 
