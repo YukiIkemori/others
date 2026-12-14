@@ -1,0 +1,16 @@
+# Dominican Republic | festivals-2027
+
+Dated reference only. Confirm exact trip and service state before publishing an operational claim.
+
+| Fact | Value and scope | Source URL | Original-language excerpt or shared reference | Check date |
+|---|---|---|---|---|
+| Official 2027 calendar | 12 dates from a government-domain release relaying the Ministry of Labour calendar and Ley 139-97; this full official release was available in search-index text, while normal open and the signed PDF could not be read. Treat dates as announced and recheck the ministry PDF before editorial use. | https://centralnoticias.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/ ; https://mt.gob.do/wp-content/uploads/2026/11/dias-feriados-2027.pdf | Ley 139-97 | 2026-12-14 |
+| New Year and Reyes | Friday Jan 1 unchanged; Reyes observed Monday Jan 4, original Wednesday Jan 6 is working. | https://centralnoticias.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/ | día de los Santos Reyes | 2026-12-14 |
+| Altagracia and Duarte | Thursday Jan 21 unchanged; Duarte observed Monday Jan 25, original Tuesday Jan 26 is working. | https://centralnoticias.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/ | día de Duarte | 2026-12-14 |
+| Independence and Good Friday | Saturday Feb 27 and Friday Mar 26, unchanged. | https://centralnoticias.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/ | viernes Santo | 2026-12-14 |
+| Labour Day and Corpus Christi | Saturday May 1 and Thursday May 27, unchanged. | https://centralnoticias.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/ | Corpus Christi | 2026-12-14 |
+| Restoration and Mercedes | Monday Aug 16 and Friday Sep 24, unchanged. | https://centralnoticias.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/ | día de la Restauración | 2026-12-14 |
+| Constitution Day and Christmas | Saturday Nov 6 and Saturday Dec 25 unchanged. No weekday substitute assumed. | https://centralnoticias.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/ | día de la Constitución | 2026-12-14 |
+| La Romana organiser dates | Casa de Campo has 20–23 May 2027 Cigars in Paradise and 8–10 October 2027 Food & Wine on its own event list. Programme and actual travel still depend on attendance conditions; no extrapolation to other places or year. | https://www.casadecampo.com.do/events/ | October 8–10, 2027 | 2026-12-14 |
+| Corales Puntacana Championship | Organiser's Grupo Puntacana press release says 12–18 July 2027 for event week, not necessarily each competitive round. Recheck organiser and PGA actual round dates before using. | https://grupopuntacana.com.do/en/notas-de-prensa/item/stefano-mazzoli-campeon-del-corales-puntacana-championship-pga-tour-event-2026 | 12 al 18 de julio de 2027 | 2026-12-14 |
+| Dominican carnival and regional programmes | Individual 2027 Santo Domingo, La Vega, Puerto Plata and Samaná organiser dates —. Do not infer weekly parades, last return, venue hours or street closures from historical tourism calendar or fixed Independence Day. | https://www.godominicanrepublic.com/things-to-do/entertainment-and-events | Event calendar; 2027 programmes not confirmed | 2026-12-14 |
