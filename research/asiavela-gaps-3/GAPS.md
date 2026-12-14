@@ -1,7 +1,7 @@
 # AsiaVela 未整備ガイド調査 第3弾
 
 2026-12-14。対象は既存49か国と4地域ハブ。調査専用。記事作成・翻訳・公開は対象外。
- 優先度内訳：A28, B157, C67。
+ 優先度内訳：A28, B156, C67。
 ## 照合対象と優先度
 
 - mononippon の main `82f48ccfc6962c633425c226d7c39545bbb441fc`：49の国別 registry と3地域 registry、公開・drafted を同じく既存扱い。
@@ -155,6 +155,8 @@
 拠点選定の一次資料: [出典1](https://www.tourismlaos.org/2024/05/03/unlocking-laos-adventures-await-in-vang-vieng-luang-prabang/) / [出典2](https://www.tourismlaos.org/2023/08/28/4000-islands-in-southern-lao-pdr/) / [出典3](https://www.tourismlaos.org/2024/01/04/don-det-emerges-as-a-tranquil-haven-for-stressed-travelers/)
 
 ### malaysia
+
+- Existing family guide: [malaysia-family-travel](https://asiavela.com/en/malaysia/malaysia-family-travel/) is published and covers family bases, child fares and sights. Excluded as a duplicate.
 
 | Missing guide | Slug | Kind | Why it matters | Priority |
 |---|---|---|---|---|
