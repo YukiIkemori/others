@@ -1,7 +1,7 @@
 # AsiaVela 未整備ガイド調査 第3弾
 
 2026-12-14。対象は既存49か国と4地域ハブ。調査専用。記事作成・翻訳・公開は対象外。
- 優先度内訳：A28, B156, C67。
+ 優先度内訳：A28, B155, C67。
 ## 照合対象と優先度
 
 - mononippon の main `82f48ccfc6962c633425c226d7c39545bbb441fc`：49の国別 registry と3地域 registry、公開・drafted を同じく既存扱い。
@@ -172,9 +172,10 @@
 
 ### singapore
 
+- Existing family guide: [singapore-family-travel](https://asiavela.com/en/singapore/singapore-family-travel/) is published and covers family stays, child fares, Mandai and Sentosa, weather and costs. Excluded as a duplicate.
+
 | Missing guide | Slug | Kind | Why it matters | Priority |
 |---|---|---|---|---|
-| family singapore | family-singapore | planning | 子どもの運賃・年齢制限と家族で泊まる拠点 | B |
 
 - 別名 `singapore-hawker-food` は food に既存扱い。
 - 別名 `singapore-payments` は money に既存扱い。
