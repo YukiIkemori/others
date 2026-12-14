@@ -1,6 +1,6 @@
 # AsiaVela worldwide research: Africa additions
 
-下調べのみ。ジンバブエの一次資料を保存。予約できる旅程としては、現地の区間別確認が残るため未承認。フランスの渡航情報が示すマランジェ／チアズワ採掘地帯とモザンビーク北部国境は除外。ザンビアは滝の両岸の条件を分けて保存。ボツワナの資料も保存済み。セーシェルの資料も保存済み。次はマダガスカル、チュニジアの順。
+下調べのみ。ジンバブエの一次資料を保存。予約できる旅程としては、現地の区間別確認が残るため未承認。フランスの渡航情報が示すマランジェ／チアズワ採掘地帯とモザンビーク北部国境は除外。ザンビアは滝の両岸の条件を分けて保存。ボツワナの資料も保存済み。セーシェルの資料も保存済み。マダガスカルも保存済み。次はチュニジア。
 
 [Lineup](LINEUP.md) and editorial safety gates. No site or guide files are changed.
 
@@ -12,7 +12,7 @@
 | Zambia | 24 | 15 | Livingstone conditional; Mfuwe park-entrance bridge held, and the two Falls banks are separate. |
 | Botswana | 25 | 15 | Verified route, camp access and matching departure dates required; no through-park shortcut. |
 | Seychelles | 24 | 15 | Exact sea crossings and landing rights require dated confirmation; northern high seas excluded. |
-| Madagascar | 26 | Pending | Verify dated air links and road exclusion zones. |
+| Madagascar | 26 | 15 | Verify exact RN2 daylight condition, air schedules and park/visa charges; exclude named south and rainy canyon areas. |
 | Tunisia | 26 | Pending | Require a regional and named road safety decision. |
 
 ## Zimbabwe: three hard open questions
@@ -46,6 +46,14 @@
 3. **Access and events:** confirm trail/beach openings and landing access, current sea cautions, dated emergency evacuation cost/coverage; reconcile local operating notices and island-specific weather normals. The Nature Trail discrepancy is flagged against its own organisers' 22 May confirmation; later festival and nationwide status for 1 February still open.
 
 **FAILED / excluded:** France’s high-seas north of the archipelago zone is discouraged due to piracy; this is not a prohibition on licensed daytime inner-island ferry operations. No landings on protected nesting beaches where SPGA prohibits them, including named Sainte Anne beaches and northern Curieuse, and no substitute anchorage assumed. See [safety](seychelles/safety.md), [transport](seychelles/transport.md) and [sources](seychelles/sources.md).
+
+## Madagascar: three hard open questions
+
+1. **Daylight route and weather:** confirm current RN2 condition and the exact bridge/road segments on both legs to Andasibe, plus current park access, road authority/driver and exact dates. Treat each approach independently. The southern road circuit is not an unconditional backup.
+2. **Airport, islands and entry:** verify the actual TNR–NOS / Sainte-Marie air schedule and baggage terms, airport/hotel pairing and no single-ticket assumptions; boat crossings need independent daytime and weather checks. Reconcile the exact airport fee and accepted currency before departure, including yellow-fever certificate and country/transit health history.
+3. **Operating prices:** reconcile the postponed park fee increases with MNP and verify exact gate, entry rate and guide fee separately. Reprice rooms, licensed driver and taxes to specific dates before quoting a ten-day trip. National 2027 holiday decree remains unconfirmed.
+
+**FAILED / excluded:** France says « Les déplacements dans la région sont à éviter » for Anosy/Betroka; do not substitute RN13. Preserve Isalo canyon rainy-season avoidance and Canadian warnings on the RN7 Fianarantsoa–Toliara section, lone visits in named areas and Tsiribihina River. Distinguish U.S. Level 3 named zones from a nationwide restriction. See [safety](madagascar/safety.md) and [transport](madagascar/transport.md).
 
 ## Editorial order
 
