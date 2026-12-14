@@ -12,6 +12,7 @@
 マルタは15ファイル。バレッタ4泊・スリーマ2泊・ゴゾのヴィクトリア3泊で2人EUR 2,645.50の試算（予備費込み、国際線別）。2027年の値上げ案を現行の制度と分け、海況で欠航した時は陸路の候補に切り替える。
 キプロスは15ファイル。共和国政府の実効支配地域だけを泊地にし、ラルナカ3泊・ニコシア2泊・パフォス4泊で2人EUR 2,272.16の試算（予備費込み、国際線別）。グリーンラインは通過条件のみを別に記載。
 モンテネグロは15ファイル。ポドゴリツァ2泊・コトル4泊・ブドヴァ3泊で2人EUR 2,145.88の試算（予備費込み、国際線別）。ビオグラツカ・ゴラの閉鎖区間はコラシン市街に差し替え。
+セルビアは15ファイル。ベオグラード4泊・ノヴィ・サド3泊・ニシュ2泊で2人約RSD 184,479（予備費込み、国際線別）の試算。バリチと該当道路、スパ方面の期間限定ランプ閉鎖、北部コソボ延長は対象を分けて除外・迂回。
 
 - [Europe wave 1 research](https://github.com/YukiIkemori/others/pull/9)
 - [Europe wave 2 research](https://github.com/YukiIkemori/others/pull/10)
@@ -31,7 +32,7 @@
 | Malta | [15 files](malta/) | 26 | Valletta 4n / Sliema 2n / Victoria (Gozo) 3n; 14d Valletta 4n, Sliema 3n, Victoria 3n, Mellieħa 3n. EUR 2,645.50 for two, 10% buffer included; international fare and unimplemented proposal sensitivities separate. |
 | Cyprus | [15 files](cyprus/) | 26 | Larnaca 3n / Nicosia 2n / Paphos 4n; 14d Larnaca 3n, Nicosia 3n, Limassol 3n, Paphos 4n. EUR 2,272.16 for two including 10% buffer; international fare separate. Republic-controlled stays only. |
 | Montenegro | [15 files](montenegro/) | 26 | Podgorica 2n / Kotor 4n / Budva 3n; 14d Podgorica 2n, Kolašin 3n, Kotor 4n, Budva 4n. EUR 2,145.88 for two including 10% buffer; international fare separate. |
-| Serbia | Pending | 26 | Belgrade 4n → Novi Sad 3n → Nis 2n; longer Belgrade 4n → Novi Sad 3n → Subotica 2n → Nis 2n → Vrnjacka Banja 2n. |
+| Serbia | [15 files](serbia/) | 26 | Belgrade 4n / Novi Sad 3n / Niš 2n; 14d Belgrade 4n, Novi Sad 3n, Subotica 2n, Niš 2n, Vrnjačka Banja 2n. RSD 184,479 for two incl. 10% buffer; international fare separate. |
 | Albania | Pending | 28 | Tirana 4n → Berat 2n → Vlore 3n; longer Tirana 4n → Berat 2n → Gjirokaster 2n → Sarande 3n → Vlore 2n. |
 
 ## Coverage, safety and open questions
@@ -48,5 +49,6 @@
 | Malta | 25 ordinary passports; seven Valletta day trips; 43 mapped OSM objects; 298 distinct sources. | FAILED unauthorised vessel access in the Blue Lagoon swimming zone and charted local swimmer/vessel restrictions in Comino, the Għadira area and Blue Grotto; obey coastal closures. Use licensed crossings and land-only alternate on adverse days. [Exact scopes and quotes](malta/safety.md). | 1. Enacted 2027 fees and operator rates. 2. Real ferry-airport pairings, exact closures and 2027 schedules. 3. Live room rates, festival ending-date discrepancy and seasonal hours. |
 | Cyprus | 25 ordinary passports; 28 direct lodging references; 42 mapped OSM objects; 280 distinct sources. | Excluded unofficial Buffer Zone approaches, northern arrival and stays and closed hazard areas such as Avakas Gorge. Use legal points, Republic-controlled coastal/city roads and open managed reserves only. [Exact scope and quotes](cyprus/safety.md). | 1. EES/ETIAS go-live and exact direct German text. 2. Current dated intercity, mountain and airport timing. 3. Gross 2027 prices, local levy details and seasonal closures. |
 | Montenegro | 25 ordinary passports; 49 mapped OSM objects; 312 distinct sources. | No nationwide avoid-all or essential-only warning confirmed for named bases. Exclude the closed Biogradska Gora access and published timed road-closure legs at their scoped times; use Kolašin town or regular rail/direct routes. [Exact scope and quotes](montenegro/safety.md). | 1. Current entry and exact German advisory text. 2. Dated road, parks and buses. 3. Gross 2027 rates, levies and Cetinje lodging. |
+| Serbia | 25 ordinary passports; 45 mapped OSM objects; 325 distinct sources. | Exclude the Barič incident and affected IB-26, the dated Vrnjačka Banja A5 exit closure, and any northern Kosovo extension; reroute via central Belgrade/Zemun or II A-260 when confirmed. [Exact scope and quotes](serbia/safety.md). | 1. Current rail station and dated operating/fare details. 2. 2027 direct room prices and Novi Sad levy proposal. 3. Official German direct body, local reopening and route checks. |
 
 **推奨する執筆順:** ベルギー、デンマーク、スウェーデン、フィンランド、エストニア、ラトビア、リトアニア、マルタ、キプロス、モンテネグロ、セルビア、アルバニア。各国は入国と交通、宿泊と費用、最後に季節・周遊の順で参照。
