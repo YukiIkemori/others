@@ -1,0 +1,9 @@
+# Denmark — festivals-2027
+
+| Fact | Value and scope | Source URL | Original-language excerpt or shared reference | Check date |
+|---|---|---|---|---|
+| 2027 national public holidays | 01 Jan; 25, 26, 28 and 29 Mar; 06, 16 and 17 May; 25 and 26 Dec. 05 Jun Constitution Day, 01 May, 23 Jun and 24/31 Dec are not official holidays; banks also close on 07 May, 24 and 31 Dec. Museum, railway and retail hours vary. | https://www.oresunddirekt.dk/dk/arbejde-i-sverige/ferie-og-helligdage/helligdage-2027-i-danmark-og-sverige/ ; https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays | “ikke officielle helligdage” | 2026-12-14 |
+| Roskilde Festival | 26 Jun–03 Jul. Organizer lists DKK 2,650 full festival, DKK 1,530 one day Wed–Sat, or DKK 2,230 two days. Full arrival guide due spring 2027; do not infer exact evening shuttle departures or special camping availability. | https://www.roskilde-festival.dk/en/plan-your-visit | “26/6 – 3/7 2027” | 2026-12-14 |
+| Copenhagen Jazz Festival | 02–11 Jul. Individual venues and ticketed shows are separately scheduled. | https://jazz.dk/en/copenhagen-jazz-festival-2027/frontpage/ | “Copenhagen Jazz Festival 2027: July 2-11” | 2026-12-14 |
+| H.C. Andersen Festivals and Flower Festival | Odense city-wide festival 19–28 Aug; Flower Festival part 19–22 Aug, free access as described by organizer. Some workshops or individual performances may have their own terms. | https://www.hcafestivals.com/ ; https://www.hcafestivals.com/odense-flower-festival/ | “August 19-28, 2027” | 2026-12-14 |
+| Aarhus Festuge | 27 Aug–05 Sep. Organizer open call contains dated planning timeline; individual public programmes and tickets should be checked on release. | https://www.aarhusfestuge.dk/open-call-aarhus-festuge-2027-byrummet | “27. august – 5. september 2027 – Aarhus Festuge” | 2026-12-14 |

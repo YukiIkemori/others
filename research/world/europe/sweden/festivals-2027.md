@@ -1,0 +1,9 @@
+# Sweden — festivals-2027
+
+| Fact | Value and scope | Source URL | Original-language excerpt or shared reference | Check date |
+|---|---|---|---|---|
+| Public holidays 2027 | Jan 1, 6; Mar 26, 28, 29; May 1, 6 and Pentecost Sunday 16 May (seventh Sunday after Easter according to the Act); 6 and 26 Jun; 6 Nov; 25 and 26 Dec. All Sundays are public holidays in the law. Midsummer Eve 25 Jun and Christmas Eve 24 Dec are not those statutory holidays but many providers reduce service; recheck separately. | https://visitsweden.com/about-sweden/public-holidays/ ; https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/ | “pingstdagen sjunde söndagen efter påskdagen” | 2026-12-14 |
+| Göteborg Film Festival | 29 Jan–07 Feb. Organizer also dates the separate industry components; retail screenings, festival capacity and online availability by ticket, not implied admission. | https://goteborgfilmfestival.se/en/news/save-the-date-for-the-50th-gteborg-film-festival | “January 29 – February 7, 2027” | 2026-12-14 |
+| Stockholm Pride | 02–08 Aug; check separate parade dates, venues and ticket details rather than guessing based on the 2026 programme. | https://www.stockholmpride.org/ | “Stockholm Pride 2027 äger rum vecka 31, 2-8 augusti” | 2026-12-14 |
+| Way Out West | 12–14 Aug, Slottsskogen, Gothenburg. One-day and multi-day categories separate; recheck dated tier, youth ID, capacity and conditions directly rather than treating an advertised tier as a guaranteed price. | https://www.wayoutwest.se/tickets/ | “between August 12–14 2027” | 2026-12-14 |
+| Malmöfestivalen | 13–20 Aug; Malmö City's organizer homepage gives exact dates although the page title still says 2026. Verify individual events after release. | https://www.malmofestivalen.se/ | “13-20 augusti 2027” | 2026-12-14 |
