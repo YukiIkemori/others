@@ -1,6 +1,6 @@
 # AsiaVela worldwide research: Africa additions
 
-下調べのみ。ジンバブエの一次資料を保存。予約できる旅程としては、現地の区間別確認が残るため未承認。フランスの渡航情報が示すマランジェ／チアズワ採掘地帯とモザンビーク北部国境は除外。ザンビアは滝の両岸の条件を分けて保存。ボツワナの資料も保存済み。セーシェルの資料も保存済み。マダガスカルも保存済み。次はチュニジア。
+下調べのみ。ジンバブエの一次資料を保存。予約できる旅程としては、現地の区間別確認が残るため未承認。フランスの渡航情報が示すマランジェ／チアズワ採掘地帯とモザンビーク北部国境は除外。ザンビアは滝の両岸の条件を分けて保存。ボツワナの資料も保存済み。セーシェルの資料も保存済み。マダガスカルとチュニジアの資料も保存済み。追加6カ国の調査を完了。
 
 [Lineup](LINEUP.md) and editorial safety gates. No site or guide files are changed.
 
@@ -13,7 +13,7 @@
 | Botswana | 25 | 15 | Verified route, camp access and matching departure dates required; no through-park shortcut. |
 | Seychelles | 24 | 15 | Exact sea crossings and landing rights require dated confirmation; northern high seas excluded. |
 | Madagascar | 26 | 15 | Verify exact RN2 daylight condition, air schedules and park/visa charges; exclude named south and rainy canyon areas. |
-| Tunisia | 26 | Pending | Require a regional and named road safety decision. |
+| Tunisia | 26 | 15 | Start on the coastal core; keep border and Kasserine exclusions, and independently clear exact optional routes. |
 
 ## Zimbabwe: three hard open questions
 
@@ -54,6 +54,14 @@
 3. **Operating prices:** reconcile the postponed park fee increases with MNP and verify exact gate, entry rate and guide fee separately. Reprice rooms, licensed driver and taxes to specific dates before quoting a ten-day trip. National 2027 holiday decree remains unconfirmed.
 
 **FAILED / excluded:** France says « Les déplacements dans la région sont à éviter » for Anosy/Betroka; do not substitute RN13. Preserve Isalo canyon rainy-season avoidance and Canadian warnings on the RN7 Fianarantsoa–Toliara section, lone visits in named areas and Tsiribihina River. Distinguish U.S. Level 3 named zones from a nationwide restriction. See [safety](madagascar/safety.md) and [transport](madagascar/transport.md).
+
+## Tunisia: three hard open questions
+
+1. **Djerba and Tozeur:** pair dated flights, baggage and baggage-claim timing with the named airport, licensed daylight transfers at both ends and realistic buffers. Ferry, mainland and desert-road alternates are not substitutes without independent safety, operating and last-return checks.
+2. **Inland roads and restricted zones:** obtain the current full German body and verify each exact road to Dougga, Kairouan and Tozeur/Nefta before an itinerary is treated as available. One country's map or border exception is not clearance under all other advisories.
+3. **Documentary prices and operating rules:** recheck the legal date for 2027 heritage tariffs, their eligible youth scope, exact 2027 venue openings, room rates and applied tax category/night/person at the particular hotel. Verify passport validity and land/sea supporting documents with the relevant authority.
+
+**FAILED / excluded:** Canada marks all of Kasserine (including Sbeitla) “Avoid all travel”; do not use a French road exception to override it. Keep the France red zones in the west and Ben Guerdane, the applicable Algeria/Libya bands and southern military zones out of leisure routes. Djerba, Tozeur and Douz named dots are not an automatic exclusion, but also do not clear their roads. See [safety](tunisia/safety.md), [transport](tunisia/transport.md), and [sources](tunisia/sources.md).
 
 ## Editorial order
 
