@@ -4,6 +4,7 @@
 
 ベルギーは15ファイルを作成。初訪問向けはブリュッセル4泊・ブルージュ3泊・ゲント2泊。6月の試算は2人でEUR 3,668.06（現地費・予備費込み、国際線別）。2027年の道路ビネットと航空出国税は施行・確定額を再確認。
 デンマークは15ファイル。コペンハーゲン4泊・オーデンセ2泊・オーフス3泊の6月試算は2人でDKK 32,584.20（現地費・予備費込み、国際線別）。グレーネンは遊泳禁止。マンド島は往復の通行条件を確認できない場合は本土側へ。
+スウェーデンは15ファイル。ストックホルム4泊・ヨーテボリ3泊・マルメ2泊の6月試算は2人SEK 33,984.50（予備費込み、国際線別）。冬季の山岳行動、工事区間、フェリーは選んだ日の運行条件を再確認する。
 
 - [Europe wave 1 research](https://github.com/YukiIkemori/others/pull/9)
 - [Europe wave 2 research](https://github.com/YukiIkemori/others/pull/10)
@@ -15,7 +16,7 @@
 |---|---|---:|---|
 | Belgium | [15 files](belgium/) | 27 | Brussels 4n → Bruges 3n → Ghent 2n; 14-day version Brussels 4n / Bruges 3n / Ghent 3n / Antwerp 3n. EUR 3,668.06 modeled for two in June 2027, including 10% buffer; return international airfare separate. |
 | Denmark | [15 files](denmark/) | 27 | Copenhagen 4n → Odense 2n → Aarhus 3n; 14-day version Copenhagen 4n / Odense 2n / Aarhus 3n / Aalborg 2n / Ribe 2n. DKK 32,584.20 modeled for two including 10% buffer; international return airfare separate. |
-| Sweden | Pending | 28 | Stockholm 4n → Gothenburg 3n → Malmo 2n; longer Stockholm 4n → Uppsala 2n → Gothenburg 3n → Malmo 2n → Lund 2n. |
+| Sweden | [15 files](sweden/) | 28 | Stockholm 4n → Gothenburg 3n → Malmö 2n; 14-day alternative Stockholm 4n / Uppsala 2n / Gothenburg 3n / Malmö 2n / Lund 2n. SEK 33,984.50 modeled for two incl. 10% buffer; international airfare separate. |
 | Finland | Pending | 28 | Helsinki 4n → Tampere 2n → Turku 3n; longer Helsinki 4n → Tampere 2n → Turku 2n → Rovaniemi 3n → Porvoo 2n. |
 | Estonia | Pending | 26 | Tallinn 4n → Tartu 3n → Parnu 2n; longer Tallinn 4n → Tartu 3n → Parnu 2n → Kuressaare 3n → Haapsalu 1n. |
 | Latvia | Pending | 26 | Riga 4n → Sigulda 2n → Liepaja 3n; longer Riga 4n → Sigulda 2n → Cesis 2n → Kuldiga 2n → Liepaja 3n. |
@@ -32,5 +33,6 @@
 |---|---|---|---|
 | Belgium | 25 passports; six Brussels day-trip options; 30 hotel choices in ten bases; 31 map objects; 312 distinct sources. | No destination-wide all/essential-travel warning found in the four checked advisories. Local FAILED on 14–15 and 15–16 Dec 2026 nights: E40 eastbound Merelbeke to R4, « verbindingslus van de E40 naar de Gentse ring R4 dicht ». Use posted diversion or rail; not a whole E40 closure. The past Bruges rail works are not a future prohibition. [Exact scope](belgium/safety.md). | 1. Enactment and scope of the 2027 road vignette and departure levy. 2. Travel-date fares, hotel taxes and rooms. 3. Reconcile national security alert with OCAM/CUTA, and recheck works, monitored coastal swimming and last returns on selected dates. |
 | Denmark | 25 passports; six day trips from Copenhagen; 30 direct hotel options; 40 map objects; 355 distinct sources. | No geographic all/essential-only veto found. FAILED: Grenen swimming, « swimming is strictly prohibited due to dangerous currents »; Mandø tidal crossing outside confirmed access, and Ebbevej « must not be used by private cars ». For uncertain crossings substitute Ribe or mainland Wadden Sea Centre. [Exact sources](denmark/safety.md). | 1. Date-specific rail prices and replacement transport. 2. Bookable rooms and the real return-air quote for matching dates. 3. Transport-approved tide/return window for Mandø, plus verify ETIAS start at trip planning. |
+| Sweden | 25 passports; six Stockholm days out; 30 directly sourced hotels; 46 mapped OSM objects; 333 distinct sources. | No geographic all/essential-only veto identified on core routes. Scope fails: unguided mountain/glacier excursion (« Ne pas randonner seul »), after-dark disadvantaged-area avoidance as scoped by France, fenced old Kiruna, and specific dated rail work segments. Use staffed/verified alternatives. [Exact access](sweden/safety.md). | 1. Travel-date west coast rail construction/last departures. 2. Arctic weather, route opening and qualified guides. 3. Direct room/trains and real Malmö–CPH fare for exact dates. |
 
 **推奨する執筆順:** ベルギー、デンマーク、スウェーデン、フィンランド、エストニア、ラトビア、リトアニア、マルタ、キプロス、モンテネグロ、セルビア、アルバニア。各国は入国と交通、宿泊と費用、最後に季節・周遊の順で参照。
