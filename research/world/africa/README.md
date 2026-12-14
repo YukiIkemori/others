@@ -1,6 +1,6 @@
 # AsiaVela worldwide research: Africa additions
 
-下調べのみ。ジンバブエの一次資料を保存。予約できる旅程としては、現地の区間別確認が残るため未承認。フランスの渡航情報が示すマランジェ／チアズワ採掘地帯とモザンビーク北部国境は除外。ザンビアは滝の両岸の条件を分けて保存。ボツワナの資料も保存済み。次はセーシェル、マダガスカル、チュニジアの順。
+下調べのみ。ジンバブエの一次資料を保存。予約できる旅程としては、現地の区間別確認が残るため未承認。フランスの渡航情報が示すマランジェ／チアズワ採掘地帯とモザンビーク北部国境は除外。ザンビアは滝の両岸の条件を分けて保存。ボツワナの資料も保存済み。セーシェルの資料も保存済み。次はマダガスカル、チュニジアの順。
 
 [Lineup](LINEUP.md) and editorial safety gates. No site or guide files are changed.
 
@@ -11,7 +11,7 @@
 | Zimbabwe | 25 | 15 | Start with Zimbabwe-bank Victoria Falls; test a daylight exact-gate Hwange connection independently. Full western circuit is not cleared as bookable. |
 | Zambia | 24 | 15 | Livingstone conditional; Mfuwe park-entrance bridge held, and the two Falls banks are separate. |
 | Botswana | 25 | 15 | Verified route, camp access and matching departure dates required; no through-park shortcut. |
-| Seychelles | 24 | Pending | Establish safe and timely island transfers. |
+| Seychelles | 24 | 15 | Exact sea crossings and landing rights require dated confirmation; northern high seas excluded. |
 | Madagascar | 26 | Pending | Verify dated air links and road exclusion zones. |
 | Tunisia | 26 | Pending | Require a regional and named road safety decision. |
 
@@ -38,6 +38,14 @@
 3. **Fees and cross-border scope:** recheck current Botswana park charges including child/residency/vehicle classes, operator retail inclusions, confirmed immigration passenger hours at Kazungula and country-specific re-entry. Keep the 2027 labour-day substitution, later festival dates and confirmed camp communications open.
 
 **Held; no blanket veto inferred:** The Botswana government reported the Shorobe–Sankoyo–Mababe–Khwai road “flooded and unsafe for travel” on 11 March 2026. That dated finding is not a current blanket closure or clearance; verify each open segment. Exclude unverified flood-affected Khwai/Moremi through routes, substitute only an independently confirmed airport/camp or standalone town. Intercountry links, lake and river travel are conditional and not default. See [safety](botswana/safety.md), [transport](botswana/transport.md) and [sources](botswana/sources.md).
+
+## Seychelles: three hard open questions
+
+1. **Ferries and weather:** obtain dated first/last departures, live adult/child tariff, transfer buffer and bag/step-free conditions for each independently cleared Mahé–Praslin–La Digue leg. Verify rescue and the licensed, property-specific Silhouette launch. If the crossing or onward flight cannot be verified, stay on Mahé and avoid the unconfirmed sea leg.
+2. **Entry and visitor charges:** verify current Travel Authorisation processing and payable fee for the exact traveller; unresolved yellow-fever age scopes and Ebola itinerary proof, dated hotel levies, park tickets, and direct two-person rates stay scoped. The documentation does not approve anyone's actual entry.
+3. **Access and events:** confirm trail/beach openings and landing access, current sea cautions, dated emergency evacuation cost/coverage; reconcile local operating notices and island-specific weather normals. The Nature Trail discrepancy is flagged against its own organisers' 22 May confirmation; later festival and nationwide status for 1 February still open.
+
+**FAILED / excluded:** France’s high-seas north of the archipelago zone is discouraged due to piracy; this is not a prohibition on licensed daytime inner-island ferry operations. No landings on protected nesting beaches where SPGA prohibits them, including named Sainte Anne beaches and northern Curieuse, and no substitute anchorage assumed. See [safety](seychelles/safety.md), [transport](seychelles/transport.md) and [sources](seychelles/sources.md).
 
 ## Editorial order
 
