@@ -27,7 +27,7 @@
 | Latvia | [15 files](latvia/) | 26 | Riga 4n / Sigulda 2n / Liepāja 3n; long route adds Cēsis 2n and Kuldīga 2n. EUR 1,918.64 for two with 10% buffer; international fare separate. |
 | Lithuania | [15 files](lithuania/) | 27 | Vilnius 4n / Kaunas 2n / Klaipėda 3n; long adds Nida 2n and Druskininkai 2n. EUR 2,121.00 for two including 10% buffer, international fare separate. |
 | Malta | [15 files](malta/) | 26 | Valletta 4n / Sliema 2n / Victoria (Gozo) 3n; 14d Valletta 4n, Sliema 3n, Victoria 3n, Mellieħa 3n. EUR 2,645.50 for two, 10% buffer included; international fare and unimplemented proposal sensitivities separate. |
-| Cyprus | Pending | 27 | Larnaca 3n → Nicosia 2n → Paphos 4n; longer Larnaca 3n → Nicosia 3n → Limassol 3n → Paphos 4n. |
+| Cyprus | Pending | 26 | Larnaca 3n → Nicosia 2n → Paphos 4n; longer Larnaca 3n → Nicosia 3n → Limassol 3n → Paphos 4n. |
 | Montenegro | Pending | 26 | Podgorica 2n → Kotor 4n → Budva 3n; longer Podgorica 2n → Kolasin 3n → Kotor 4n → Budva 4n. |
 | Serbia | Pending | 26 | Belgrade 4n → Novi Sad 3n → Nis 2n; longer Belgrade 4n → Novi Sad 3n → Subotica 2n → Nis 2n → Vrnjacka Banja 2n. |
 | Albania | Pending | 28 | Tirana 4n → Berat 2n → Vlore 3n; longer Tirana 4n → Berat 2n → Gjirokaster 2n → Sarande 3n → Vlore 2n. |

@@ -973,9 +973,9 @@ Use Valletta as the gateway; verify every leg and choose bookable overnight base
 | marsaxlokk | alternate | europe | Substitute only if gate and transfers both pass |
 | mgarr-gozo | alternate | europe | Substitute only if gate and transfers both pass |
 
-### Cyprus (`cyprus`), 27 planned guides
+### Cyprus (`cyprus`), 26 planned guides
 
-Use Larnaca as the gateway; verify every leg and choose bookable overnight bases before adding optional stops.
+Use Larnaca as the gateway; verify every leg and choose bookable overnight bases before adding optional stops. Recommend stays only in territory under the effective control of the Republic of Cyprus; describe official Green Line crossings factually, not as overnight bases or transfer shortcuts.
 
 | Guide | Kind | Region | Booking decision it answers |
 |---|---|---|---|
@@ -994,7 +994,6 @@ Use Larnaca as the gateway; verify every leg and choose bookable overnight bases
 | family-cyprus | family | europe | Check documents, vehicle rules, child fares and access |
 | day-trips-from-larnaca | day trips | europe | Choose viable returns from the main gateway with a fallback |
 | cyprus-self-drive-and-republic-crossing-rules | planning | europe | Research official points and rules separately |
-|  no lodging recommendations north of the Green Line | planning | europe | undefined |
 | larnaca | destination | europe | airport and Finikoudes/lodging |
 | nicosia-republic-of-cyprus | destination | europe | Republic-side stays only, official crossing scope |
 | paphos | destination | europe | harbour, archaeological sites, PFO |
