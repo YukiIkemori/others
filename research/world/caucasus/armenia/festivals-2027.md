@@ -1,0 +1,23 @@
+# Armenia | 2027 public holidays and festival evidence
+
+Only dated organiser announcements are given as events. Armenian statutory observances, prior-year evidence and event programmes are separate.
+
+| Fact | Value and scope | Source URL | Original-language excerpt or shared reference | Check date |
+|---|---|---|---|---|
+| Source priority | Current Armenian law HO-345-N took effect 24 July 2026; read its repeating statutory dates against the 2027 government service calendar. Calendar site omits Jan 27 and does not mark March 8 non-working; do not use these omissions to negate the law. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | 24.07.2026 | 2026-12-14 |
+| New Year | Friday 1 and Saturday 2 January, and Friday 31 December 2027: statutory non-working days. Confirm each operator’s altered hours; no automatic substitute day assumed. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | Ամանոր | 2026-12-14 |
+| Christmas and Theophany | Wednesday 6 January 2027, non-working. The next-day commemoration is not listed in the law as a universal 7 January closure. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | Սուրբ Ծնունդ և Աստվածհայտնություն | 2026-12-14 |
+| Defenders remembrance | Wednesday 27 January 2027 non-working under Article 2, despite omission in the 2027 gateway listing. | https://www.arlis.am/hy/acts/228516/latest | հունվարի 27-ին | 2026-12-14 |
+| Army Day | Thursday 28 January 2027 non-working. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | Բանակի օր | 2026-12-14 |
+| International Women's Day | Monday 8 March 2027 non-working by Article 8. | https://www.arlis.am/hy/acts/228516/latest | մարտի 8-ին, ոչ աշխատանքային օր | 2026-12-14 |
+| Armenian Genocide Remembrance Day | Saturday 24 April 2027, non-working. Do not assume Monday closure without a decision. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | Հայոց ցեղասպանության զոհերի հիշատակի օր | 2026-12-14 |
+| Labour Day and Victory and Peace Day | Saturday 1 May and Sunday 9 May 2027 non-working statutory holidays; no substitute asserted. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | Աշխատանքի օր | 2026-12-14 |
+| Republic Day | Friday 28 May 2027 non-working. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | Հանրապետության տոն | 2026-12-14 |
+| Constitution Day | Monday 5 July 2027 non-working. Current statute separates State Symbols Day on 23 August; no separate general closure indicated for that day. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | Սահմանադրության օր | 2026-12-14 |
+| Independence Day | Tuesday 21 September 2027 non-working. | https://www.arlis.am/hy/acts/228516/latest ; https://english.hartak.am/holidays/ | Անկախության տոն | 2026-12-14 |
+| Additional and replacement days | The government may determine other non-working days. No 2027 decision on substitute closures was confirmed in this research; check again before booking. | https://www.arlis.am/hy/acts/228516/latest | Հոդված 39 | 2026-12-14 |
+| Yerevan and regions statutory days | Article 29: Saturdays after September 5 in order. Calendar calculation for relevant destinations: Gegharkunik Sept 11, Shirak Sept 18, Yerevan Oct 9, Lori Oct 23 and Tavush Oct 30. These are statutory observance dates, not confirmed local schedules, ticketed events or general closures. | https://www.arlis.am/hy/acts/228516/latest | Երևանի և մարզերի օրեր | 2026-12-14 |
+| Yerevan Wine Days | 4–6 June 2027 confirmed by organiser; programme, admission tiers and any road closures not inferred from an older edition. | https://www.yerewinedays.am/ | Հունիս 04, 05, 06 ｜ 2027 | 2026-12-14 |
+| Golden Apricot Yerevan International Film Festival | 11–18 July 2027 scheduled by the organiser, 24th edition. Individual screening tickets and programme remain to be checked. | https://www.gaiff.am/about | July 11 to 18, 2027 | 2026-12-14 |
+| Vardavar | 2027 local programme —. Board's event page documents 12 July 2026 only. Do not rely on the government gateway calendar’s isolated July 27, 2027 entry without a current church or event announcement. | https://armenia.travel/events/vardavar/ ; https://english.hartak.am/holidays/ | July 12, 2026 | 2026-12-14 |
+| Areni Wine Festival | 2027 date —, including organiser and booking details. Tourism board documented 3 October 2026 only. Areni is not offered as a default route in the short itinerary; recheck road and regional safety before inclusion. | https://armenia.travel/events/areni-wine-festival/?_hsmi=388117073 | The Areni Wine Festival in 2026 | 2026-12-14 |
