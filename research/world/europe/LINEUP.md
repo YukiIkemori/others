@@ -1072,9 +1072,9 @@ Use Belgrade as the gateway; verify every leg and choose bookable overnight base
 | sremski-karlovci | alternate | europe | Substitute only if gate and transfers both pass |
 | kragujevac | alternate | europe | Substitute only if gate and transfers both pass |
 
-### Albania (`albania`), 28 planned guides
+### Albania (`albania`), 27 planned guides
 
-Use Tirana as the gateway; verify every leg and choose bookable overnight bases before adding optional stops.
+Use Tirana as the gateway; verify every leg and choose bookable overnight bases before adding optional stops. Do not assume night transfers.
 
 | Guide | Kind | Region | Booking decision it answers |
 |---|---|---|---|
@@ -1093,7 +1093,6 @@ Use Tirana as the gateway; verify every leg and choose bookable overnight bases 
 | family-albania | family | europe | Check documents, vehicle rules, child fares and access |
 | day-trips-from-tirana | day trips | europe | Choose viable returns from the main gateway with a fallback |
 | albania-bus-self-drive-and-ionian-ferries | planning | europe | Check authorised stations, roads and cross-border ferry duties |
-|  no assumed night transfer | planning | europe | undefined |
 | tirana | destination | europe | airport, transport and central districts |
 | berat | destination | europe | old quarters, road and lodging |
 | vlore | destination | europe | coast, parking and season |

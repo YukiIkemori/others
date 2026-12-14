@@ -33,7 +33,7 @@
 | Cyprus | [15 files](cyprus/) | 26 | Larnaca 3n / Nicosia 2n / Paphos 4n; 14d Larnaca 3n, Nicosia 3n, Limassol 3n, Paphos 4n. EUR 2,272.16 for two including 10% buffer; international fare separate. Republic-controlled stays only. |
 | Montenegro | [15 files](montenegro/) | 26 | Podgorica 2n / Kotor 4n / Budva 3n; 14d Podgorica 2n, Kolašin 3n, Kotor 4n, Budva 4n. EUR 2,145.88 for two including 10% buffer; international fare separate. |
 | Serbia | [15 files](serbia/) | 26 | Belgrade 4n / Novi Sad 3n / Niš 2n; 14d Belgrade 4n, Novi Sad 3n, Subotica 2n, Niš 2n, Vrnjačka Banja 2n. RSD 184,479 for two incl. 10% buffer; international fare separate. |
-| Albania | Pending | 28 | Tirana 4n → Berat 2n → Vlore 3n; longer Tirana 4n → Berat 2n → Gjirokaster 2n → Sarande 3n → Vlore 2n. |
+| Albania | Pending | 27 | Tirana 4n → Berat 2n → Vlore 3n; longer Tirana 4n → Berat 2n → Gjirokaster 2n → Sarande 3n → Vlore 2n. |
 
 ## Coverage, safety and open questions
 
