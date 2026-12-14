@@ -160,7 +160,6 @@
 |---|---|---|---|---|
 | George Town day trips | day-trips-from-george-town | day-trips | George Townを拠点に、始発・最終便で往復できる近郊候補を比較。 | B |
 | Kota Kinabalu day trips | day-trips-from-kota-kinabalu | day-trips | Kota Kinabaluを拠点に、始発・最終便で往復できる近郊候補を比較。 | B |
-| family malaysia | family-malaysia | planning | 子どもの運賃・年齢制限と家族で泊まる拠点 | B |
 | Kota Kinabalu lodging | where-to-stay-kota-kinabalu | where-to-stay | Kota Kinabaluで複数泊する場合の地区・駅／空港アクセス・宿の選択。 | B |
 | where to stay malaysia | where-to-stay-malaysia | where-to-stay | 複数都市の宿泊配分と空港・駅からの移動 | B |
 
