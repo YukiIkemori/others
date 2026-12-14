@@ -9,6 +9,7 @@
 エストニアは15ファイル。タリン4泊・タルトゥ3泊・パルヌ2泊の試算は2人EUR 2,237.84（予備費込み、国際線別）。ロシアへの陸路と非公式の氷上横断を外し、島旅の空席と接続は日程確定後に再照合する。
 ラトビアは15ファイル。リガ4泊・スィグルダ2泊・リエパーヤ3泊で2人EUR 1,918.64（リガ宿泊税・予備費込み、国際線別）。ロシア・ベラルーシを経由せず、2027年の接続と現地の通行条件は出発前に確認する。
 リトアニアは15ファイル。ヴィリニュス4泊・カウナス2泊・クライペダ3泊で2人EUR 2,121.00（予備費込み、国際線別）。砂州のフェリー、車両入域料、駐車は別料金。ロシア・ベラルーシへ抜ける経路は採用しない。
+マルタは15ファイル。バレッタ4泊・スリーマ2泊・ゴゾのヴィクトリア3泊で2人EUR 2,645.50の試算（予備費込み、国際線別）。2027年の値上げ案を現行の制度と分け、海況で欠航した時は陸路の候補に切り替える。
 
 - [Europe wave 1 research](https://github.com/YukiIkemori/others/pull/9)
 - [Europe wave 2 research](https://github.com/YukiIkemori/others/pull/10)
@@ -25,7 +26,7 @@
 | Estonia | [15 files](estonia/) | 26 | Tallinn 4n / Tartu 3n / Pärnu 2n; long option adds Kuressaare 3n and Haapsalu 1n. EUR 2,237.84 for two with 10% buffer; international fare separate. |
 | Latvia | [15 files](latvia/) | 26 | Riga 4n / Sigulda 2n / Liepāja 3n; long route adds Cēsis 2n and Kuldīga 2n. EUR 1,918.64 for two with 10% buffer; international fare separate. |
 | Lithuania | [15 files](lithuania/) | 27 | Vilnius 4n / Kaunas 2n / Klaipėda 3n; long adds Nida 2n and Druskininkai 2n. EUR 2,121.00 for two including 10% buffer, international fare separate. |
-| Malta | Pending | 26 | Valletta 4n → Sliema 2n → Victoria 3n; longer Valletta 4n → Sliema 3n → Victoria 3n → Mellieha 3n. |
+| Malta | [15 files](malta/) | 26 | Valletta 4n / Sliema 2n / Victoria (Gozo) 3n; 14d Valletta 4n, Sliema 3n, Victoria 3n, Mellieħa 3n. EUR 2,645.50 for two, 10% buffer included; international fare and unimplemented proposal sensitivities separate. |
 | Cyprus | Pending | 27 | Larnaca 3n → Nicosia 2n → Paphos 4n; longer Larnaca 3n → Nicosia 3n → Limassol 3n → Paphos 4n. |
 | Montenegro | Pending | 26 | Podgorica 2n → Kotor 4n → Budva 3n; longer Podgorica 2n → Kolasin 3n → Kotor 4n → Budva 4n. |
 | Serbia | Pending | 26 | Belgrade 4n → Novi Sad 3n → Nis 2n; longer Belgrade 4n → Novi Sad 3n → Subotica 2n → Nis 2n → Vrnjacka Banja 2n. |
@@ -42,5 +43,6 @@
 | Estonia | 25 passports; six Tallinn day trips; 27 direct properties; 45 mapped OSM objects; 335 distinct sources. | Named in-country road chain had no geographic all/essential-only veto in the sources read. FAILED Russian road/foot crossings, seasonal Pakri cliff-face/front access, unofficial ice crossings. Use the Estonian domestic roads/ferries and only permitted cliff viewpoints. [Exact access](estonia/safety.md). | 1. Date-specific gross Tallinn/Tartu stays and meals. 2. Island fares/capacity, exact Pärnu–Saaremaa/Haapsalu connections and flight buffer. 3. Fresh German full-text advice and local access conditions. |
 | Latvia | 25 passports; six Riga day trips; 27 hotels (26 own-site checks); 44 mapped OSM objects; 350 distinct sources. | FAILED extra transit through Russia or Belarus (UK advises against all travel), the closed Silene crossing, unofficial ice/closed trails. Use domestic Latvian routes only. [Exact scopes and quotes](latvia/safety.md). | 1. Gross room/event rates. 2. 2027 westbound interchanges and airport timing. 3. German full advisory and seasonal coastal/Gauja access. |
 | Lithuania | 25 ordinary passports; Vilnius day trips; 33 direct hotels; 50 mapped OSM objects; 331 distinct sources. | FAILED Russia/Belarus transit and southern Curonian Spit, closed Raigardas and permit-controlled areas, closed/off-trail dune and unsafe beaches or ice. Use Lithuanian ferry/road 167 and marked routes only. [Exact scopes and quotes](lithuania/safety.md). | 1. Dated ferry and west/south coach/airport pairings. 2. Gross room and meal rates and event peaks. 3. Active park closures, beach flags and ETIAS go-live. |
+| Malta | 25 ordinary passports; seven Valletta day trips; 43 mapped OSM objects; 298 distinct sources. | FAILED unauthorised vessel access in the Blue Lagoon swimming zone and charted local swimmer/vessel restrictions in Comino, the Għadira area and Blue Grotto; obey coastal closures. Use licensed crossings and land-only alternate on adverse days. [Exact scopes and quotes](malta/safety.md). | 1. Enacted 2027 fees and operator rates. 2. Real ferry-airport pairings, exact closures and 2027 schedules. 3. Live room rates, festival ending-date discrepancy and seasonal hours. |
 
 **推奨する執筆順:** ベルギー、デンマーク、スウェーデン、フィンランド、エストニア、ラトビア、リトアニア、マルタ、キプロス、モンテネグロ、セルビア、アルバニア。各国は入国と交通、宿泊と費用、最後に季節・周遊の順で参照。
