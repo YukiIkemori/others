@@ -1,7 +1,7 @@
 # AsiaVela 未整備ガイド調査 第3弾
 
 2026-12-14。対象は既存49か国と4地域ハブ。調査専用。記事作成・翻訳・公開は対象外。
- 優先度内訳：A28, B159, C67。
+ 優先度内訳：A28, B157, C67。
 ## 照合対象と優先度
 
 - mononippon の main `82f48ccfc6962c633425c226d7c39545bbb441fc`：49の国別 registry と3地域 registry、公開・drafted を同じく既存扱い。
@@ -635,11 +635,10 @@
 | Missing guide | Slug | Kind | Why it matters | Priority |
 |---|---|---|---|---|
 | day trips from monteverde | day-trips-from-monteverde | day-trips | Santa Elena / Monteverde：Cloud-forest booking and independent overnights, not one airport hop. | B |
-| day trips from san jos | day-trips-from-san-jos | day-trips | San José：Compare city nights vs airport-side accommodation. | B |
 | costa rica 14 days | costa-rica-14-days | itinerary | 14日で泊地・日数・空港と移動手段を決める地図付きモデルコース | B |
 | where to stay la fortuna | where-to-stay-la-fortuna | where-to-stay | La Fortuna：Town vs lake/hot springs booking; exact day trips already. | B |
 | where to stay monteverde | where-to-stay-monteverde | where-to-stay | Santa Elena / Monteverde：Cloud-forest booking and independent overnights, not one airport hop. | B |
-| where to stay san jos | where-to-stay-san-jos | where-to-stay | San José：Compare city nights vs airport-side accommodation. | B |
+| San José lodging | where-to-stay-san-jose | where-to-stay | Compare multi-night city bases with airport and bus access and direct room evidence; the published day-trips-from-san-jose covers day trips. | B |
 | guanacaste pacific beaches | guanacaste-pacific-beaches | destination | Source supports commercial/visitor centres; decide whether a distinct multi-night destination is beach corridor rather than unsupported Liberia-only itinerary. | C |
 
 拠点選定の一次資料: [出典1](https://www.visitcostarica.com/planning-your-trip/itineraries/adventure-8-days) / [出典2](https://www.visitcostarica.com/where-to-go/guanacaste)
@@ -711,10 +710,9 @@
 
 | Missing guide | Slug | Kind | Why it matters | Priority |
 |---|---|---|---|---|
-| day trips from bogot | day-trips-from-bogot | day-trips | Bogotá：District/access lodging guide distinct, but exact day trips exist. | B |
 | cali | cali | destination | Standalone cultural base; safety screening before lineup (no nearby regional assumption). | B |
 | colombia 14 days | colombia-14-days | itinerary | 14日で泊地・日数・空港と移動手段を決める地図付きモデルコース | B |
-| where to stay bogot | where-to-stay-bogot | where-to-stay | Bogotá：District/access lodging guide distinct, but exact day trips exist. | B |
+| Bogotá lodging | where-to-stay-bogota | where-to-stay | Compare districts by airport access and evenings, with direct accommodation evidence; the published day-trips-from-bogota covers day trips. | B |
 | Medellín lodging | where-to-stay-medellin | where-to-stay | Compare districts by airport and metro access and verified lodging. Existing published day-trips-from-medellin covers day trips. | B |
 
 拠点選定の一次資料: [出典1](https://colombia.travel/en/where-to-go) / [出典2](https://colombia.travel/en/cali)
