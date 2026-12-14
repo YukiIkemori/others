@@ -1,6 +1,6 @@
 # AsiaVela worldwide research: Africa additions
 
-下調べのみ。ジンバブエの一次資料を保存。予約できる旅程としては、現地の区間別確認が残るため未承認。フランスの渡航情報が示すマランジェ／チアズワ採掘地帯とモザンビーク北部国境は除外。ザンビアは滝の両岸の条件を分けて保存。次はボツワナ、セーシェル、マダガスカル、チュニジアの順。
+下調べのみ。ジンバブエの一次資料を保存。予約できる旅程としては、現地の区間別確認が残るため未承認。フランスの渡航情報が示すマランジェ／チアズワ採掘地帯とモザンビーク北部国境は除外。ザンビアは滝の両岸の条件を分けて保存。ボツワナの資料も保存済み。次はセーシェル、マダガスカル、チュニジアの順。
 
 [Lineup](LINEUP.md) and editorial safety gates. No site or guide files are changed.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|
 | Zimbabwe | 25 | 15 | Start with Zimbabwe-bank Victoria Falls; test a daylight exact-gate Hwange connection independently. Full western circuit is not cleared as bookable. |
 | Zambia | 24 | 15 | Livingstone conditional; Mfuwe park-entrance bridge held, and the two Falls banks are separate. |
-| Botswana | 25 | Pending | Distinguish Delta camp access, Chobe and dry-season driving. |
+| Botswana | 25 | 15 | Verified route, camp access and matching departure dates required; no through-park shortcut. |
 | Seychelles | 24 | Pending | Establish safe and timely island transfers. |
 | Madagascar | 26 | Pending | Verify dated air links and road exclusion zones. |
 | Tunisia | 26 | Pending | Require a regional and named road safety decision. |
@@ -30,6 +30,14 @@
 3. **Practical contingency:** confirm hospital/evacuation and insurance remotely, licensed transfer availability and price, camps' power/communications and opening; get operator and government confirmation for 2027 events or revised public holidays.
 
 **FAILED / held:** Germany: « Von nicht erforderlichen Reisen in die unmittelbaren Grenzgebiete zur Demokratischen Republik Kongo wird abgeraten. » No itinerary near that border. Separate, route-specific holds on unverified main-entrance bridge and local unsafe transport. France warns of assaults between Livingstone and the falls: no walking substitute; keep any route conditional on confirmed, licensed daytime door-to-door transfers. No independent foreign-bank access or late-night road clearance inferred. See [safety](zambia/safety.md), [current route checks](zambia/transport.md) and [full sources](zambia/sources.md).
+
+## Botswana: three hard open questions
+
+1. **Road and water conditions:** obtain contemporaneous DWNP authorisation/gate status for named Moremi and Khwai sectors, exact reopening and daylight crew/vehicle requirements. A documented opening for one tourism road does not clear side tracks, or a Savuti shortcut. A3/A33 construction also needs a dated local check.
+2. **Bookable air and lodge chain:** require two matching daylight seats on actual Maun–strip–Kasane legs, confirmed landing strips/luggage/pickup and included fuel/levies. The nine-night pair model uses rate evidence for 60 meal portions but is not a quote or proof of any flight running on those dates.
+3. **Fees and cross-border scope:** recheck current Botswana park charges including child/residency/vehicle classes, operator retail inclusions, confirmed immigration passenger hours at Kazungula and country-specific re-entry. Keep the 2027 labour-day substitution, later festival dates and confirmed camp communications open.
+
+**Held; no blanket veto inferred:** The Botswana government reported the Shorobe–Sankoyo–Mababe–Khwai road “flooded and unsafe for travel” on 11 March 2026. That dated finding is not a current blanket closure or clearance; verify each open segment. Exclude unverified flood-affected Khwai/Moremi through routes, substitute only an independently confirmed airport/camp or standalone town. Intercountry links, lake and river travel are conditional and not default. See [safety](botswana/safety.md), [transport](botswana/transport.md) and [sources](botswana/sources.md).
 
 ## Editorial order
 
