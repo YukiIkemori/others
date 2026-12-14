@@ -1,7 +1,7 @@
 # AsiaVela 未整備ガイド調査 第3弾
 
 2026-12-14。対象は既存49か国と4地域ハブ。調査専用。記事作成・翻訳・公開は対象外。
- 優先度内訳：A28, B161, C67。
+ 優先度内訳：A28, B160, C67。
 ## 照合対象と優先度
 
 - mononippon の main `82f48ccfc6962c633425c226d7c39545bbb441fc`：49の国別 registry と3地域 registry、公開・drafted を同じく既存扱い。
@@ -526,11 +526,11 @@
 
 | Missing guide | Slug | Kind | Why it matters | Priority |
 |---|---|---|---|---|
-| day trips from l deritz | day-trips-from-l-deritz | day-trips | Lüderitz：Southern coastal spur versus driving through Fish River/Karas; separate town rather than assuming shared coverage. | B |
+| Lüderitz day trips | day-trips-from-luderitz | day-trips | Lüderitz：Southern coastal spur versus driving through Fish River/Karas; separate town rather than assuming shared coverage. | B |
 | day trips from windhoek | day-trips-from-windhoek | day-trips | Windhoek：Airport access and beginning/end car-hire nights; archived lodging pack exists. | B |
 | luderitz | luderitz | destination | Separate southern coastal base conditional on verified route; distinguish Walvis Bay overlap with Erongo travel guide. | B |
 | namibia 7 days | namibia-7-days | itinerary | 7日で泊地・日数・空港と移動手段を決める地図付きモデルコース | B |
-| where to stay l deritz | where-to-stay-l-deritz | where-to-stay | Lüderitz：Southern coastal spur versus driving through Fish River/Karas; separate town rather than assuming shared coverage. | B |
+| Lüderitz lodging | where-to-stay-luderitz | where-to-stay | Lüderitz：Southern coastal spur versus driving through Fish River/Karas; separate town rather than assuming shared coverage. | B |
 | where to stay swakopmund | where-to-stay-swakopmund | where-to-stay | Swakopmund：Independent coastal base and already published day trips. | B |
 
 拠点選定の一次資料: [出典1](https://visitnamibia.com.na/explore/khomas-region/) / [出典2](https://visitnamibia.com.na/explore/erongo-region/) / [出典3](https://visitnamibia.com.na/explore/karas-region/)
@@ -701,9 +701,8 @@
 
 | Missing guide | Slug | Kind | Why it matters | Priority |
 |---|---|---|---|---|
-| day trips from s o paulo | day-trips-from-s-o-paulo | day-trips | São Paulo：City/night stop near transport versus preferred neighbourhood; day trips covered already. | B |
 | recife | recife | destination | Distinct north-east coastal urban base, 2027 event support; account for overlap in adjacent Olinda if covered. | B |
-| where to stay s o paulo | where-to-stay-s-o-paulo | where-to-stay | São Paulo：City/night stop near transport versus preferred neighbourhood; day trips covered already. | B |
+| São Paulo lodging | where-to-stay-sao-paulo | where-to-stay | Compare multi-night bases by station and airport access, district choice, and local lodging; no separate day-trip pack because the published day-trips-from-sao-paulo covers it. | B |
 | where to stay salvador | where-to-stay-salvador | where-to-stay | Salvador：Historic centre vs seaside; exact day trips already exist. | B |
 
 拠点選定の一次資料: [出典1](https://www.visitbrasil.com/en/location/rio-de-janeiro-en/) / [出典2](https://www.visitbrasil.com/pt/2027/recife/)
