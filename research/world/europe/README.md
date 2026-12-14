@@ -7,6 +7,7 @@
 スウェーデンは15ファイル。ストックホルム4泊・ヨーテボリ3泊・マルメ2泊の6月試算は2人SEK 33,984.50（予備費込み、国際線別）。冬季の山岳行動、工事区間、フェリーは選んだ日の運行条件を再確認する。
 フィンランドは15ファイル。6月のヘルシンキ4泊・タンペレ2泊・トゥルク3泊は2人EUR 3,007.07（予備費込み、国際線別）。ロシア国境と氷上の近道は旅程から外し、夏の鉄道・フェリーは日程を決めてから再確認する。
 エストニアは15ファイル。タリン4泊・タルトゥ3泊・パルヌ2泊の試算は2人EUR 2,237.84（予備費込み、国際線別）。ロシアへの陸路と非公式の氷上横断を外し、島旅の空席と接続は日程確定後に再照合する。
+ラトビアは15ファイル。リガ4泊・スィグルダ2泊・リエパーヤ3泊で2人EUR 1,918.64（リガ宿泊税・予備費込み、国際線別）。ロシア・ベラルーシを経由せず、2027年の接続と現地の通行条件は出発前に確認する。
 
 - [Europe wave 1 research](https://github.com/YukiIkemori/others/pull/9)
 - [Europe wave 2 research](https://github.com/YukiIkemori/others/pull/10)
@@ -21,7 +22,7 @@
 | Sweden | [15 files](sweden/) | 28 | Stockholm 4n → Gothenburg 3n → Malmö 2n; 14-day alternative Stockholm 4n / Uppsala 2n / Gothenburg 3n / Malmö 2n / Lund 2n. SEK 33,984.50 modeled for two incl. 10% buffer; international airfare separate. |
 | Finland | [15 files](finland/) | 28 | Helsinki 4n / Tampere 2n / Turku 3n; long option Helsinki 4n / Tampere 2n / Turku 2n / Rovaniemi 3n / Porvoo 2n. EUR 3,007.07 for two with 10% buffer; airfare separate. |
 | Estonia | [15 files](estonia/) | 26 | Tallinn 4n / Tartu 3n / Pärnu 2n; long option adds Kuressaare 3n and Haapsalu 1n. EUR 2,237.84 for two with 10% buffer; international fare separate. |
-| Latvia | Pending | 26 | Riga 4n → Sigulda 2n → Liepaja 3n; longer Riga 4n → Sigulda 2n → Cesis 2n → Kuldiga 2n → Liepaja 3n. |
+| Latvia | [15 files](latvia/) | 26 | Riga 4n / Sigulda 2n / Liepāja 3n; long route adds Cēsis 2n and Kuldīga 2n. EUR 1,918.64 for two with 10% buffer; international fare separate. |
 | Lithuania | Pending | 27 | Vilnius 4n → Kaunas 2n → Klaipeda 3n; longer Vilnius 4n → Kaunas 2n → Klaipeda 3n → Nida 2n → Druskininkai 2n. |
 | Malta | Pending | 26 | Valletta 4n → Sliema 2n → Victoria 3n; longer Valletta 4n → Sliema 3n → Victoria 3n → Mellieha 3n. |
 | Cyprus | Pending | 27 | Larnaca 3n → Nicosia 2n → Paphos 4n; longer Larnaca 3n → Nicosia 3n → Limassol 3n → Paphos 4n. |
@@ -38,5 +39,6 @@
 | Sweden | 25 passports; six Stockholm days out; 30 directly sourced hotels; 46 mapped OSM objects; 333 distinct sources. | No geographic all/essential-only veto identified on core routes. Scope fails: unguided mountain/glacier excursion (« Ne pas randonner seul »), after-dark disadvantaged-area avoidance as scoped by France, fenced old Kiruna, and specific dated rail work segments. Use staffed/verified alternatives. [Exact access](sweden/safety.md). | 1. Travel-date west coast rail construction/last departures. 2. Arctic weather, route opening and qualified guides. 3. Direct room/trains and real Malmö–CPH fare for exact dates. |
 | Finland | 25 passports; six Helsinki day trips; 30 directly sourced hotels; 52 mapped OSM objects; 389 distinct sources. | City chain not subject to an identified all- or essential-only geographic veto. FAILED Russian border-zone stays (German warning and land crossings closed); substitute inland Finland. Also exclude independent river/sea-ice shortcuts and use seasonal restriction dates. [Scope and original wording](finland/safety.md). | 1. Exact-date rooms, trains and HEL coach quotes. 2. Rail replacement/ferry return times and port changes. 3. Border/weather recheck and venue seasonal opening. |
 | Estonia | 25 passports; six Tallinn day trips; 27 direct properties; 45 mapped OSM objects; 335 distinct sources. | Named in-country road chain had no geographic all/essential-only veto in the sources read. FAILED Russian road/foot crossings, seasonal Pakri cliff-face/front access, unofficial ice crossings. Use the Estonian domestic roads/ferries and only permitted cliff viewpoints. [Exact access](estonia/safety.md). | 1. Date-specific gross Tallinn/Tartu stays and meals. 2. Island fares/capacity, exact Pärnu–Saaremaa/Haapsalu connections and flight buffer. 3. Fresh German full-text advice and local access conditions. |
+| Latvia | 25 passports; six Riga day trips; 27 hotels (26 own-site checks); 44 mapped OSM objects; 350 distinct sources. | FAILED extra transit through Russia or Belarus (UK advises against all travel), the closed Silene crossing, unofficial ice/closed trails. Use domestic Latvian routes only. [Exact scopes and quotes](latvia/safety.md). | 1. Gross room/event rates. 2. 2027 westbound interchanges and airport timing. 3. German full advisory and seasonal coastal/Gauja access. |
 
 **推奨する執筆順:** ベルギー、デンマーク、スウェーデン、フィンランド、エストニア、ラトビア、リトアニア、マルタ、キプロス、モンテネグロ、セルビア、アルバニア。各国は入国と交通、宿泊と費用、最後に季節・周遊の順で参照。
