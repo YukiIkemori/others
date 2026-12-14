@@ -1,7 +1,7 @@
 # AsiaVela 未整備ガイド調査 第3弾
 
 2026-12-14。対象は既存49か国と4地域ハブ。調査専用。記事作成・翻訳・公開は対象外。
- 優先度内訳：A28, B160, C67。
+ 優先度内訳：A28, B159, C67。
 ## 照合対象と優先度
 
 - mononippon の main `82f48ccfc6962c633425c226d7c39545bbb441fc`：49の国別 registry と3地域 registry、公開・drafted を同じく既存扱い。
@@ -502,10 +502,10 @@
 
 | Missing guide | Slug | Kind | Why it matters | Priority |
 |---|---|---|---|---|
-| day trips from f s | day-trips-from-f-s | day-trips | Fès：Old medina vs rail access; preserved city identity. | B |
+| Fes day trips | day-trips-from-fes | day-trips | Fès：Old medina vs rail access; preserved city identity. | B |
 | day trips from tangier | day-trips-from-tangier | day-trips | Tangier：Northern hub and distinct overnight booking; not Chefchaouen, Morocco's southern desert or Spain-facing ports as a whole. | B |
 | tangier | tangier | destination | Tourism board describes a standalone city and medina. Consider Essaouira next if city-scope diversity needed; its destination already exists. | B |
-| where to stay f s | where-to-stay-f-s | where-to-stay | Fès：Old medina vs rail access; preserved city identity. | B |
+| Fes lodging | where-to-stay-fes | where-to-stay | Fès：Old medina vs rail access; preserved city identity. | B |
 | where to stay tangier | where-to-stay-tangier | where-to-stay | Tangier：Northern hub and distinct overnight booking; not Chefchaouen, Morocco's southern desert or Spain-facing ports as a whole. | B |
 
 - 別名 `morocco-food` は food に既存扱い。
@@ -712,11 +712,10 @@
 | Missing guide | Slug | Kind | Why it matters | Priority |
 |---|---|---|---|---|
 | day trips from bogot | day-trips-from-bogot | day-trips | Bogotá：District/access lodging guide distinct, but exact day trips exist. | B |
-| day trips from medell n | day-trips-from-medell-n | day-trips | Medellín：Distinct base; exact day trips exist. | B |
 | cali | cali | destination | Standalone cultural base; safety screening before lineup (no nearby regional assumption). | B |
 | colombia 14 days | colombia-14-days | itinerary | 14日で泊地・日数・空港と移動手段を決める地図付きモデルコース | B |
 | where to stay bogot | where-to-stay-bogot | where-to-stay | Bogotá：District/access lodging guide distinct, but exact day trips exist. | B |
-| where to stay medell n | where-to-stay-medell-n | where-to-stay | Medellín：Distinct base; exact day trips exist. | B |
+| Medellín lodging | where-to-stay-medellin | where-to-stay | Compare districts by airport and metro access and verified lodging. Existing published day-trips-from-medellin covers day trips. | B |
 
 拠点選定の一次資料: [出典1](https://colombia.travel/en/where-to-go) / [出典2](https://colombia.travel/en/cali)
 
