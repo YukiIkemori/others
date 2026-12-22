@@ -139,3 +139,4 @@ mononippon は同リポジトリの `ops/mononippon-growth/` に、日付付き�
 ## 実行環境の注意
 日次のチェックは `python3 site-ops/tools/daily_check.py`(リポジトリ内に保存しているので、コンテナがリセットされても残る)。サイトのクローンが消えていたら、add_repo のあと `git clone --depth 1` で取り直す。
 定期実行は『毎回新規セッション』ではリポジトリにアクセスできないため、運用セッション（persistent）に宛てている。クローンが消えていたら add_repo で再取得し、1つずつクローンする。
+- AI回答（AI Overviews / AI Mode）の計測(2026-12-23 ユーザー指示): `python3 site-ops/tools/ai_overview.py --days 7`（週次）/ `--days 28`（月次）。Google の Search Console MCP サーバー(https://searchconsole.googleapis.com/mcp、tools/call の query、scope="GENERATIVE_AI")から取る。scope 以外(type・searchType)に入れるとエラー、QUERY 別は取れない。週次・月次のレポートだけに入れ、日次には入れない。基準値は records/2026-12-23-ai-answers-baseline.md。
