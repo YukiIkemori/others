@@ -2,12 +2,12 @@
 
 ## 再開地点
 
-次は期限 D76 の south-africa。
+次は期限 D82 の uae。
 
-保存済み 488 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 493 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
-- 期限 85/92。残り 76、82–86、92。
+- 期限 86/92。残り 82–86、92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
 
@@ -62,7 +62,8 @@
 | [rwanda](rwanda.jsonl) | 4 | 0 | 0 | 4 | 0 | 0 | 2027-01-01 18:28 JST | D71 D72 D73 D74 |
 | [tanzania](tanzania.jsonl) | 6 | 0 | 0 | 3 | 0 | 3 | 2027-01-01 18:31 JST | D81 |
 | [kenya](kenya.jsonl) | 28 | 0 | 0 | 18 | 0 | 10 | 2027-01-01 18:32 JST | D40 D41 D42 D43 D44 D45 D46 D47 D48 D49 D50 D51 D52 D53 D54 D55 D56 |
-| 計 | 488 | 67 | 0 | 304 | 3 | 114 | | |
+| [south-africa](south-africa.jsonl) | 5 | 1 | 0 | 1 | 0 | 3 | 2027-01-01 18:32 JST | D76 |
+| 計 | 493 | 68 | 0 | 305 | 3 | 117 | | |
 
 ## 対象の内訳
 
@@ -70,7 +71,7 @@
 
 - 候補あり 69 か国　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、iceland、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
 - 国別候補なし 7 か国　azerbaijan、bahrain、cuba、dominican-republic、qatar、tunisia、uruguay
-- 候補ありのうち未保存　albania、armenia、bolivia、botswana、brazil、costa-rica、fiji、french-polynesia、georgia、guatemala、jamaica、jordan、latvia、madagascar、montenegro、namibia、oman、panama、romania、serbia、seychelles、south-africa、zambia、zimbabwe
+- 候補ありのうち未保存　albania、armenia、bolivia、botswana、brazil、costa-rica、fiji、french-polynesia、georgia、guatemala、jamaica、jordan、latvia、madagascar、montenegro、namibia、oman、panama、romania、serbia、seychelles、zambia、zimbabwe
 
 ## 調査分担
 
@@ -80,7 +81,7 @@
 |---|---|---|---|
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
-| 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania | belgium、chile、czechia、estonia、kenya |
+| 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania | belgium、chile、czechia、estonia、kenya |
 
 ## 照合方法
 
@@ -88,4 +89,4 @@
 
 最終再照合 2027-01-01 18:30 JST。main は 07d1ac28c785fed848cbb26a51a78dff055ca1fd、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事と入国表に変更なし。
 
-others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 57 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
+others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 58 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
