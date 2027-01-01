@@ -4,10 +4,10 @@
 
 次は期限 D34 の greece。
 
-保存済み 412 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 415 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
-- 期限 36/92。残り 34、36–38、40–56、58–92。
+- 期限 39/92。残り 34、36–38、40–56、58–59、63–92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
 
@@ -58,7 +58,8 @@
 | [colombia](colombia.jsonl) | 1 | 0 | 0 | 1 | 0 | 0 | 2027-01-01 18:25 JST | D15 D16 D17 |
 | [ecuador](ecuador.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:26 JST | D22 D23 |
 | [lithuania](lithuania.jsonl) | 1 | 0 | 0 | 1 | 0 | 0 | 2027-01-01 18:26 JST | D57 |
-| 計 | 412 | 66 | 0 | 249 | 3 | 94 | | |
+| [mauritius](mauritius.jsonl) | 3 | 0 | 0 | 2 | 0 | 1 | 2027-01-01 18:27 JST | D60 D61 D62 |
+| 計 | 415 | 66 | 0 | 251 | 3 | 95 | | |
 
 ## 対象の内訳
 
@@ -66,7 +67,7 @@
 
 - 候補あり 69 か国　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、iceland、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
 - 国別候補なし 7 か国　azerbaijan、bahrain、cuba、dominican-republic、qatar、tunisia、uruguay
-- 候補ありのうち未保存　albania、armenia、bolivia、botswana、brazil、costa-rica、fiji、french-polynesia、georgia、guatemala、jamaica、jordan、kenya、latvia、madagascar、mauritius、montenegro、namibia、oman、panama、romania、rwanda、serbia、seychelles、south-africa、tanzania、zambia、zimbabwe
+- 候補ありのうち未保存　albania、armenia、bolivia、botswana、brazil、costa-rica、fiji、french-polynesia、georgia、guatemala、jamaica、jordan、kenya、latvia、madagascar、montenegro、namibia、oman、panama、romania、rwanda、serbia、seychelles、south-africa、tanzania、zambia、zimbabwe
 
 ## 調査分担
 
@@ -76,7 +77,7 @@
 |---|---|---|---|
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
-| 期限 | argentina、colombia、ecuador、finland | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania | belgium、chile、czechia、estonia |
+| 期限 | argentina、colombia、ecuador、finland | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius | belgium、chile、czechia、estonia |
 
 ## 照合方法
 
