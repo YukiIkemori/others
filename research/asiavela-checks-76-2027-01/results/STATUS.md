@@ -4,11 +4,11 @@
 
 次はリンク L10 の georgia。
 
-保存済み 597 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 605 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
-- リンク 54/313。残り 10、12–15、17–18、20–28、30–39、44–50、53、56–59、61、64–69、72–75、77、79–82、84–137、139–152、155–170、172–180、182、184–187、189–194、196–207、210–227、231–235、237、240、242、244–261、264–268、270、272–273、275–286、288–292、294–313。
+- リンク 61/313。残り 10、12、17–18、20–28、30–39、45–50、53、56–59、61、64–69、72–75、77、79–82、84–137、140–152、155–170、172–180、182、184–187、189–193、196–207、210–227、231、233–235、237、240、242、244–261、264–268、270、272–273、275–286、288–292、294–313。
 - 古い料金 0/33。残り 1–33。
 
 下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
@@ -73,7 +73,8 @@
 | [links-serbia](links-serbia.jsonl) | 6 | 0 | 0 | 2 | 0 | 4 | 2027-01-01 18:39 JST | L9 L40 L41 L42 L43 L183 L274 |
 | [links-ecuador](links-ecuador.jsonl) | 13 | 0 | 0 | 13 | 0 | 0 | 2027-01-01 18:39 JST | L11 L19 L238 L239 |
 | [links-bulgaria](links-bulgaria.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 18:39 JST | L8 L154 L287 |
-| 計 | 597 | 74 | 1 | 358 | 3 | 161 | | |
+| [links-montenegro](links-montenegro.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:40 JST | L13 L14 L15 L44 L139 L194 L232 |
+| 計 | 605 | 74 | 1 | 365 | 3 | 162 | | |
 
 ## 対象の内訳
 
@@ -81,7 +82,7 @@
 
 - 候補あり 69 か国　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、iceland、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
 - 国別候補なし 7 か国　azerbaijan、bahrain、cuba、dominican-republic、qatar、tunisia、uruguay
-- 候補ありのうち未保存　bolivia、botswana、brazil、costa-rica、fiji、french-polynesia、georgia、guatemala、jamaica、jordan、latvia、madagascar、montenegro、namibia、oman、panama、romania、seychelles、zambia
+- 候補ありのうち未保存　bolivia、botswana、brazil、costa-rica、fiji、french-polynesia、georgia、guatemala、jamaica、jordan、latvia、madagascar、namibia、oman、panama、romania、seychelles、zambia
 
 ## 調査分担
 
@@ -92,7 +93,7 @@
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
 | 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae、zimbabwe | belgium、chile、czechia、estonia、kenya、united-kingdom |
-| リンク | turkey、albania、ecuador | peru、poland、armenia、serbia | australia、bulgaria |
+| リンク | turkey、albania、ecuador | peru、poland、armenia、serbia、montenegro | australia、bulgaria |
 
 ## 照合方法
 
