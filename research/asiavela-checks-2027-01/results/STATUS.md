@@ -65,3 +65,35 @@
 | ラオスの査証・空港 | [001–004](laos.jsonl) | 日本の一般旅券での観光は30日。照会画面の相違は未解決。シエンクワーンは1月5日～3月5日、ヘリを除く便が停止。 |
 | カンボジアの博物館 | [001](cambodia.jsonl) | トゥールスレンの10～17歳料金は公式案内に食い違いがあり未確認。 |
 | ネパールの現金申告 | [004–006](nepal.jsonl) | 仏政府は2,000米ドル超、ネパール中銀は5,000米ドル超、税関は5,000米ドル以上。ちょうど5,000米ドルの扱いは未解決。 |
+
+## 2027年の発表に関する補足
+
+1月1日時点で、会社・施設別の25項目のうち8項目で公式発表または掲載案内を確認。未確認は発表がないことを意味しない。発表の有無だけを扱うため、上の英語記事の判定件数には含めていない。
+
+| 公式照会先 | 確認状況 | 掲載範囲・留保 |
+|---|---|---|
+| [PeruRail](https://www.perurail.com/news-releases/changes-to-operations-2027-rainy-season/) | 発表あり | 雨季の運行変更と接続バス時刻表を掲載。1月1日～4月30日。年間全列車の時刻を確認したものではない。 |
+| [AirKenya](https://airkenya.com/our-services/) | 発表あり | 運営会社から「AirKenya's route network & flight timetable for the year 2027」へのリンクあり。 |
+| [Safarilink](https://www.flysafarilink.com/) | 未確認 | 運営会社で2027年の時刻表本体を確認できず。 |
+| [グラナダ245番](https://siu.ctagr.es/es/tarifa.php?lang=es) | 未確認 | 公式運賃表の一時割引は2026年末まで。新年度の適用額は確認できず。 |
+| [ボローニャ宿泊税](https://www.bolognawelcome.com/en/information/tourist-tax-in-bologna) | 未確認 | 観光局の税率表は2026年12月末まで。 |
+| [ニダのバス](https://www.visitneringa.com/en/information/arrival/bus/) | 発表あり | 冬の地域バス時刻表「Local Bus Timetable 2026.12.01-2027.03.31」。夏季は未確認。 |
+| [Victoria Falls Safari Lodge](https://victoria-falls-safari-collection.com/en-US/accommodation/victoria-falls-safari-lodge/rates) | 未確認 | ホテルの料金ページでは2026年末までの表を確認。 |
+| [ハニア空港バス](https://www.e-ktel.com/de/printable-timetables/) | 発表あり | 運行会社の空港路線に「TIMETABLE VALID FROM 01-01-2027 UNTIL 07-01-2027」。 |
+| [ウシュアイアのCanoero](https://www.canoerocatamaranes.com.ar/tarifas/) | 未確認 | 公式料金表の期限は「Vigencia: hasta el 31/12/2026」。 |
+| [アルゼンチンのPersonal](https://www.personal.com.ar/prepago) | 発表あり | プリペイドパックに「Vigente desde el 28/12/2026 al 28/02/2027」。 |
+| [アルゼンチンのMovistar](https://www.movistar.com.ar/legales/paquetes/eventuales/) | 未確認 | 確認できたパック規約は2026年12月まで。 |
+| [コロンビアのTigo](https://prepago.tigo.com.co/paquetes/es) | 未確認 | 販売ページに商品はあるが、2027年分の適用期間を確認できず。 |
+| [キロトア観光](https://daytoursecuador.com/quilotoa-day-tour/) | 未確認 | 日帰り商品のページに2027年専用の料金・日程を確認できず。 |
+| [ミロドンの洞窟](https://www.pasesparques.cl/es/puerto-natales-298/monumento-natural-cueva-del-milodon-3411) | 未確認 | 1月の購入カレンダーあり。年度別の新料金までは確認できず。 |
+| [トーレス・デル・パイネ](https://www.pasesparques.cl/es/puerto-natales-298/parque-nacional-torres-del-paine-3412) | 未確認 | 2027年の通行登録案内と入場料は別。料金改定の発表を確認できず。 |
+| [ワルシャワ王宮](https://zamek-krolewski.pl/en/strona/opening-hours-and-ticket-prices/2958-ticket-prices-january-2027) | 未確認 | 「Ticket prices in January, 2027」は掲載。2月以降の料金は未確認。 |
+| [マルタ環境負担金](https://mtca.gov.mt/news-results-page/2026/12/30/new-eco-contribution-rates-on-accommodation-applicable-from-1st-january-2027) | 発表あり | 税関税務当局が12月30日に宿泊に関する改定を告知。2027年1月1日以降に始まる滞在が対象。 |
+| [フエのHQ1・HQ2](https://vr.com.vn/cac-uu-dai-danh-cho-khach-hang/di-tau-hue--tho-loc-theo-nhom-duoc-uu-dai-gia-ve.html) | 未確認 | 鉄道会社の団体割引告知は本文を取得できず。昨年の報道は延長の根拠にしていない。 |
+| [マニラのGo 24/7](https://www.gohotels.ph/promos-and-packages/go-247) | 未確認 | 予約期限2026年12月28日、宿泊期限同31日。新期間の発表を確認できず。 |
+| [南投客運のセット券](https://ntbus.com.tw/package.html) | 未確認 | 公式パッケージページを開けず。 |
+| [バデン山ロープウェイ](https://sunworld.vn/vi/ba-den/tin-tuc-sunworld/gia-ve-nui-ba-den-2027-moi-nhat-tim-hieu-gia-le-combo-buffet-va-ve-dac-thu-41133) | 発表あり | 運営会社に「Bảng giá vé Núi Bà Đen 2027 áp dụng trong tháng 1」。1月分。 |
+| [韓国民俗村](https://www.koreanfolk.co.kr/ticket/admission-fees) | 未確認 | 入場料金表はあるが、外国人向け料金に2026年までとの注記。継続を確認できず。 |
+| [トルコの出国税](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-9.pdf) | 発表あり | 2026年12月31日付官報・第33477号第5増刊。第2条「Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.」。PDF画像も確認。 |
+| [シンガポールのSkyPark](https://www.marinabaysands.com/attractions/skypark-observation-deck.html) | 未確認 | 2027年の工事案内は確認。新しい入場料の発表は未確認。 |
+| [ラブアンバジョのSiOra](https://www.siora.id/reservasiv2) | 未確認 | 予約画面の本文が取得できず、2027年の新しい料金・定員は判断保留。 |
