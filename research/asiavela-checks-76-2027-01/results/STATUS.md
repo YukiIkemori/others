@@ -1,0 +1,35 @@
+# AsiaVela 英語版の確認記録　残り76か国
+
+## 再開地点
+
+安全の続きは豪州、次にポルトガル。続いて1月1日切替のエジプトから。
+
+保存済み 4 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+
+- leads.md の候補は箇条書き66行。完了 1 行、部分完了 0 行（なし）。未完の行番号は 4, 5, 6, 7, 9, 10, 11, 13, 14, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 40, 41, 42, 44, 45, 46, 47, 49, 50, 52, 54, 56, 57, 59, 61, 63, 64, 65, 67, 69, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 97, 98, 99。
+- 期限 0/92。残り 1–92。
+- リンク 0/313。残り 1–313。
+- 古い料金 0/33。残り 1–33。
+
+下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
+
+## 保存済み判定
+
+| 国・地域 | 件数 | wrong | will_change | correct | already_fixed | unverified | 最終保存時刻 | 照合した候補 |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| [iceland](iceland.jsonl) | 4 | 0 | 0 | 3 | 0 | 1 | 2027-01-01 17:46 JST | 71 |
+| 計 | 4 | 0 | 0 | 3 | 0 | 1 | | |
+
+## 対象の内訳
+
+前回の24か国・地域と地域別5フォルダを除く76か国を母集団とした。候補のない国は調査済みに含めない。地域別記事、共通表、翻訳用リンクも月次の行数に含む。
+
+- 候補あり 69 か国　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、iceland、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
+- 国別候補なし 7 か国　azerbaijan、bahrain、cuba、dominican-republic、qatar、tunisia、uruguay
+- 候補ありのうち未保存　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
+
+## 照合方法
+
+2027-01-01 に mononippon の main を再取得（19516be7afb8f572f37779e05cbbe5e0788cc69e）。claude/project-thread-fsvr5k（50d15c3d5ef368d4b0095a772178617ba14589b1）は main を祖先に持ち8コミット先。指定の FR IT ES GB US TR EG MA AE AU NZ DE CH GR PT MX PE CA AT NL HR IS はいずれも英語ファイルに差分があるため同枝を採用し、その他は main。入国表は両者同一。更新検出時は該当欄と引用を再照合する。
+
+others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 0 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
