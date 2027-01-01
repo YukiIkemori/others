@@ -4,12 +4,12 @@
 
 次は料金 F9 の rwanda。
 
-保存済み 1048 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 1059 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
 - リンク 313/313。残り なし。
-- 古い料金 10/33。残り 9、12–33。
+- 古い料金 11/33。残り 9、12–22、24–33。
 
 下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
 
@@ -21,7 +21,7 @@
 | leads 残り | 275 | 50 | 0 | 164 | 3 | 58 | 40 |
 | 期限 | 144 | 9 | 1 | 97 | 0 | 37 | 9 |
 | リンク | 526 | 11 | 0 | 171 | 0 | 344 | 11 |
-| 料金 | 14 | 0 | 0 | 11 | 2 | 1 | 0 |
+| 料金 | 25 | 0 | 0 | 21 | 2 | 2 | 0 |
 
 優先調査と leads 残りを合わせて leads.md 66行。期限 D85 は優先調査の united-kingdom-012～015 で再照合し、期限欄に判定を重ねて計上していない。リンクの未確認には、旧URLが開かず代替先で本文と一致したものも含む。
 
@@ -144,7 +144,8 @@
 | [links-rwanda](links-rwanda.jsonl) | 36 | 0 | 0 | 1 | 0 | 35 | 2027-01-01 19:05 JST | L173 L177 L178 L179 L180 |
 | [europe](europe.jsonl) | 9 | 0 | 0 | 9 | 0 | 0 | 2027-01-01 19:07 JST | F1 F2 F3 F4 F5 F6 F7 F8 |
 | [brazil](brazil.jsonl) | 5 | 0 | 0 | 2 | 2 | 1 | 2027-01-01 19:08 JST | F10 F11 |
-| 計 | 1048 | 81 | 1 | 499 | 5 | 462 | | |
+| [zambia](zambia.jsonl) | 11 | 0 | 0 | 10 | 0 | 1 | 2027-01-01 19:10 JST | F23 |
+| 計 | 1059 | 81 | 1 | 509 | 5 | 463 | | |
 
 ## 対象の内訳
 
@@ -165,12 +166,12 @@
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
 | 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae、zimbabwe | belgium、chile、czechia、estonia、kenya、united-kingdom |
 | リンク | turkey、albania、ecuador、costa-rica、botswana、new-zealand、argentina、panama、slovenia、denmark、united-states、estonia、belgium、egypt、hungary、croatia、guatemala、italy、austria、kenya、norway、greece | peru、poland、armenia、serbia、montenegro、tanzania、romania、mexico、morocco、germany、finland、french-polynesia、nepal、iceland、jamaica、colombia、oman、south-africa、lithuania、madagascar、spain、france、switzerland | australia、bulgaria、georgia、sweden、czechia、bolivia、latvia、united-kingdom、malta、fiji、jordan、ireland、brazil、namibia、zambia、cyprus、canada、seychelles、chile、uae、rwanda |
-| 料金 | europe | — | brazil |
+| 料金 | europe、zambia | — | brazil |
 
 ## 照合方法
 
 2027-01-01 に mononippon の main を再取得（19516be7afb8f572f37779e05cbbe5e0788cc69e）。claude/project-thread-fsvr5k（50d15c3d5ef368d4b0095a772178617ba14589b1）は main を祖先に持ち8コミット先。指定の FR IT ES GB US TR EG MA AE AU NZ DE CH GR PT MX PE CA AT NL HR IS はいずれも英語ファイルに差分があるため同枝を採用し、その他は main。入国表は両者同一。更新検出時は該当欄と引用を再照合する。
 
-最終再照合 2027-01-01 19:05 JST。main は 6d72500960fee99e97f6b0646555dbd63b37735e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事・共通表の該当欄に変更なし。入国表で変更のあった国は前回対象の kyrgyzstan のみ。
+最終再照合 2027-01-01 19:09 JST。main は 6d72500960fee99e97f6b0646555dbd63b37735e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事・共通表の該当欄に変更なし。入国表で変更のあった国は前回対象の kyrgyzstan のみ。
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
