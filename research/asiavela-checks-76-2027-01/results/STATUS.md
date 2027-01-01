@@ -2,7 +2,7 @@
 
 ## 再開地点
 
-当初の504候補行を保存済み。main 更新の再照合を継続。次は malta。
+当初の504候補行を保存済み。main 更新の再照合を継続。次は finland。
 
 保存済み 1101 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
@@ -18,8 +18,8 @@
 | 区分 | 判定数 | wrong | will_change | correct | already_fixed | unverified | A・B独立検収 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 優先調査（安全・元日） | 89 | 11 | 0 | 56 | 0 | 22 | 11 |
-| leads 残り | 275 | 50 | 0 | 163 | 5 | 57 | 40 |
-| 期限 | 144 | 9 | 1 | 97 | 0 | 37 | 9 |
+| leads 残り | 275 | 50 | 0 | 162 | 5 | 58 | 40 |
+| 期限 | 144 | 8 | 1 | 97 | 1 | 37 | 8 |
 | リンク | 526 | 11 | 0 | 171 | 0 | 344 | 11 |
 | 料金 | 67 | 0 | 0 | 59 | 2 | 6 | 0 |
 
@@ -60,7 +60,7 @@
 | [denmark](denmark.jsonl) | 7 | 0 | 0 | 4 | 0 | 3 | 2027-01-01 19:17 JST | 92 D21 |
 | [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 1 | 0 | 2027-01-01 19:18 JST | 94 |
 | [estonia](estonia.jsonl) | 20 | 2 | 0 | 14 | 0 | 4 | 2027-01-01 19:17 JST | 96 D24 D25 D26 D27 D28 D29 |
-| [malta](malta.jsonl) | 13 | 2 | 0 | 9 | 0 | 2 | 2027-01-01 18:29 JST | 97 D58 D59 |
+| [malta](malta.jsonl) | 13 | 1 | 0 | 8 | 1 | 3 | 2027-01-01 19:19 JST | 97 D58 D59 |
 | [slovenia](slovenia.jsonl) | 13 | 0 | 0 | 11 | 1 | 1 | 2027-01-01 19:18 JST | 98 D75 |
 | [finland](finland.jsonl) | 9 | 2 | 0 | 5 | 0 | 2 | 2027-01-01 18:26 JST | 99 D31 |
 | [bulgaria](bulgaria.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:23 JST | D11 |
@@ -99,7 +99,7 @@
 | [links-latvia](links-latvia.jsonl) | 7 | 0 | 0 | 0 | 0 | 7 | 2027-01-01 18:44 JST | L26 L157 L251 L303 |
 | [links-united-kingdom](links-united-kingdom.jsonl) | 6 | 0 | 0 | 5 | 0 | 1 | 2027-01-01 18:45 JST | L32 L233 L283 |
 | [links-panama](links-panama.jsonl) | 7 | 1 | 0 | 4 | 0 | 2 | 2027-01-01 18:45 JST | L46 L47 L143 L219 |
-| [links-malta](links-malta.jsonl) | 3 | 0 | 0 | 2 | 0 | 1 | 2027-01-01 18:45 JST | L39 L277 L278 |
+| [links-malta](links-malta.jsonl) | 3 | 0 | 0 | 2 | 0 | 1 | 2027-01-01 19:19 JST | L39 L277 L278 |
 | [links-slovenia](links-slovenia.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 19:18 JST | L53 L150 L212 L242 L258 |
 | [links-denmark](links-denmark.jsonl) | 12 | 0 | 0 | 0 | 0 | 12 | 2027-01-01 19:17 JST | L56 L57 L64 L65 L66 L166 L249 L250 |
 | [links-fiji](links-fiji.jsonl) | 21 | 0 | 0 | 8 | 0 | 13 | 2027-01-01 18:49 JST | L48 L49 L50 L58 L59 L79 L80 L81 L213 L217 L218 L290 |
@@ -146,7 +146,7 @@
 | [brazil](brazil.jsonl) | 5 | 0 | 0 | 2 | 2 | 1 | 2027-01-01 19:08 JST | F10 F11 |
 | [zambia](zambia.jsonl) | 11 | 0 | 0 | 10 | 0 | 1 | 2027-01-01 19:10 JST | F23 |
 | [bolivia](bolivia.jsonl) | 6 | 0 | 0 | 5 | 0 | 1 | 2027-01-01 19:10 JST | F18 F19 F28 |
-| 計 | 1101 | 81 | 1 | 546 | 7 | 466 | | |
+| 計 | 1101 | 80 | 1 | 545 | 8 | 467 | | |
 
 ## 対象の内訳
 
@@ -173,14 +173,14 @@
 
 2027-01-01 に mononippon の main を再取得（19516be7afb8f572f37779e05cbbe5e0788cc69e）。claude/project-thread-fsvr5k（50d15c3d5ef368d4b0095a772178617ba14589b1）は main を祖先に持ち8コミット先。指定の FR IT ES GB US TR EG MA AE AU NZ DE CH GR PT MX PE CA AT NL HR IS はいずれも英語ファイルに差分があるため同枝を採用し、その他は main。入国表は両者同一。更新検出時は該当欄と引用を再照合する。
 
-最終再照合 2027-01-01 19:18 JST。main は b7cb7f524886d5bb5bb2f9f6fdc93be2029a599e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。Claude 枝は main に取り込み済みで、指定22か国も main を採用。入国表で変わったのは前回対象の kyrgyzstan のみ。
+最終再照合 2027-01-01 19:19 JST。main は b7cb7f524886d5bb5bb2f9f6fdc93be2029a599e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。Claude 枝は main に取り込み済みで、指定22か国も main を採用。入国表で変わったのは前回対象の kyrgyzstan のみ。
 
 main 更新で追加の12か国に英文の変更があり、採用版の303記事、判定188件の参照欄515か所に差分を検出。114件の旧引用が新版で不一致。欧州記事のデンマーク・フィンランドの料金計算は根拠となる国別表の数値に変更なし。既存IDのまま引用と判定を再照合し、新規件数には加算しない。更新前の保存版は当時の判定・引用を記録している。
 
 - A班　ireland、czechia、belgium、sweden
 - B班　estonia、hungary、poland、norway
 - C班　denmark、slovenia、malta、finland
-- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia、belgium、norway、sweden
-- 旧版で保存中、再照合の反映待ち　malta、finland
+- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia、belgium、norway、sweden、malta
+- 旧版で保存中、再照合の反映待ち　finland
 
-others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
+others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 70 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
