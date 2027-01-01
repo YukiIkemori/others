@@ -2,7 +2,7 @@
 
 ## 再開地点
 
-当初の504候補行を保存済み。main 更新の再照合に着手。次は ireland。
+当初の504候補行を保存済み。main 更新の再照合を継続。次は estonia。
 
 保存済み 1101 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
@@ -34,7 +34,7 @@
 | [portugal](portugal.jsonl) | 16 | 0 | 0 | 15 | 0 | 1 | 2027-01-01 18:09 JST | 61a 61b |
 | [egypt](egypt.jsonl) | 19 | 7 | 0 | 1 | 0 | 11 | 2027-01-01 18:05 JST | 33 34 35 36 37 38 |
 | [uae](uae.jsonl) | 30 | 5 | 0 | 17 | 0 | 8 | 2027-01-01 18:33 JST | 44 45 46 47 D82 D83 |
-| [ireland](ireland.jsonl) | 17 | 1 | 0 | 11 | 0 | 5 | 2027-01-01 18:27 JST | 80 D36 D37 D38 |
+| [ireland](ireland.jsonl) | 17 | 1 | 0 | 11 | 0 | 5 | 2027-01-01 19:17 JST | 80 D36 D37 D38 |
 | [united-states](united-states.jsonl) | 19 | 1 | 0 | 15 | 1 | 2 | 2027-01-01 18:30 JST | 23 24 25 26 D87 D88 D89 D90 D91 |
 | [united-kingdom](united-kingdom.jsonl) | 26 | 3 | 1 | 19 | 0 | 3 | 2027-01-01 18:33 JST | 16 20 21 17 18 19 D84 D85 D86 |
 | [turkey](turkey.jsonl) | 15 | 1 | 0 | 9 | 0 | 5 | 2027-01-01 18:03 JST | 31 28 29 30 |
@@ -104,7 +104,7 @@
 | [links-denmark](links-denmark.jsonl) | 12 | 0 | 0 | 0 | 0 | 12 | 2027-01-01 18:48 JST | L56 L57 L64 L65 L66 L166 L249 L250 |
 | [links-fiji](links-fiji.jsonl) | 21 | 0 | 0 | 8 | 0 | 13 | 2027-01-01 18:49 JST | L48 L49 L50 L58 L59 L79 L80 L81 L213 L217 L218 L290 |
 | [links-jordan](links-jordan.jsonl) | 1 | 0 | 0 | 1 | 0 | 0 | 2027-01-01 18:49 JST | L61 |
-| [links-ireland](links-ireland.jsonl) | 6 | 0 | 0 | 0 | 0 | 6 | 2027-01-01 18:49 JST | L67 L74 L295 |
+| [links-ireland](links-ireland.jsonl) | 6 | 0 | 0 | 0 | 0 | 6 | 2027-01-01 19:17 JST | L67 L74 L295 |
 | [links-united-states](links-united-states.jsonl) | 14 | 0 | 0 | 1 | 0 | 13 | 2027-01-01 18:50 JST | L68 L160 L189 L231 L234 L244 L264 L286 L297 |
 | [links-mexico](links-mexico.jsonl) | 61 | 1 | 0 | 8 | 0 | 52 | 2027-01-01 18:51 JST | L33 L34 L35 L36 L37 L69 L84 L85 L86 L87 L88 L89 L90 L91 L92 L93 L94 L95 L96 L97 L98 L99 L100 L101 L102 L103 L104 L105 L106 L107 L108 L109 L110 L111 L112 L113 L114 L115 L116 L117 L118 L119 L120 L121 L122 L123 L124 L125 L126 L127 L128 L129 L130 L131 L132 L144 L207 L226 L227 L235 L246 |
 | [links-estonia](links-estonia.jsonl) | 1 | 0 | 0 | 0 | 0 | 1 | 2027-01-01 18:51 JST | L75 |
@@ -173,14 +173,14 @@
 
 2027-01-01 に mononippon の main を再取得（19516be7afb8f572f37779e05cbbe5e0788cc69e）。claude/project-thread-fsvr5k（50d15c3d5ef368d4b0095a772178617ba14589b1）は main を祖先に持ち8コミット先。指定の FR IT ES GB US TR EG MA AE AU NZ DE CH GR PT MX PE CA AT NL HR IS はいずれも英語ファイルに差分があるため同枝を採用し、その他は main。入国表は両者同一。更新検出時は該当欄と引用を再照合する。
 
-最終再照合 2027-01-01 19:16 JST。main は b7cb7f524886d5bb5bb2f9f6fdc93be2029a599e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。Claude 枝は main に取り込み済みで、指定22か国も main を採用。入国表で変わったのは前回対象の kyrgyzstan のみ。
+最終再照合 2027-01-01 19:17 JST。main は b7cb7f524886d5bb5bb2f9f6fdc93be2029a599e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。Claude 枝は main に取り込み済みで、指定22か国も main を採用。入国表で変わったのは前回対象の kyrgyzstan のみ。
 
 main 更新で追加の12か国に英文の変更があり、採用版の303記事、判定188件の参照欄515か所に差分を検出。114件の旧引用が新版で不一致。欧州記事のデンマーク・フィンランドの料金計算は根拠となる国別表の数値に変更なし。既存IDのまま引用と判定を再照合し、新規件数には加算しない。更新前の保存版は当時の判定・引用を記録している。
 
 - A班　ireland、czechia、belgium、sweden
 - B班　estonia、hungary、poland、norway
 - C班　denmark、slovenia、malta、finland
-- 更新後の再照合を保存済み　なし
-- 旧版で保存中、再照合の反映待ち　ireland、estonia、denmark、czechia、hungary、slovenia、belgium、poland、malta、sweden、norway、finland
+- 更新後の再照合を保存済み　ireland
+- 旧版で保存中、再照合の反映待ち　estonia、denmark、czechia、hungary、slovenia、belgium、poland、malta、sweden、norway、finland
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
