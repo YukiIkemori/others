@@ -18,7 +18,7 @@
 | 区分 | 判定数 | wrong | will_change | correct | already_fixed | unverified | A・B独立検収 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 優先調査（安全・元日） | 89 | 11 | 0 | 56 | 0 | 22 | 11 |
-| leads 残り | 275 | 50 | 0 | 164 | 3 | 58 | 40 |
+| leads 残り | 275 | 50 | 0 | 163 | 4 | 58 | 40 |
 | 期限 | 144 | 9 | 1 | 97 | 0 | 37 | 9 |
 | リンク | 526 | 11 | 0 | 171 | 0 | 344 | 11 |
 | 料金 | 67 | 0 | 0 | 59 | 2 | 6 | 0 |
@@ -56,7 +56,7 @@
 | [czechia](czechia.jsonl) | 15 | 1 | 0 | 14 | 0 | 0 | 2027-01-01 19:17 JST | 84 D20 F30 |
 | [belgium](belgium.jsonl) | 7 | 0 | 0 | 5 | 0 | 2 | 2027-01-01 18:23 JST | 86 D8 D9 D10 |
 | [hungary](hungary.jsonl) | 15 | 3 | 0 | 12 | 0 | 0 | 2027-01-01 19:17 JST | 88 D30 D35 |
-| [poland](poland.jsonl) | 10 | 2 | 0 | 7 | 0 | 1 | 2027-01-01 19:10 JST | 90 F20 |
+| [poland](poland.jsonl) | 10 | 2 | 0 | 6 | 1 | 1 | 2027-01-01 19:18 JST | 90 F20 |
 | [denmark](denmark.jsonl) | 7 | 0 | 0 | 4 | 0 | 3 | 2027-01-01 19:17 JST | 92 D21 |
 | [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:19 JST | 94 |
 | [estonia](estonia.jsonl) | 20 | 2 | 0 | 14 | 0 | 4 | 2027-01-01 19:17 JST | 96 D24 D25 D26 D27 D28 D29 |
@@ -78,7 +78,7 @@
 | [zimbabwe](zimbabwe.jsonl) | 5 | 1 | 0 | 4 | 0 | 0 | 2027-01-01 19:12 JST | D92 F24 F25 F26 F27 |
 | [links-turkey](links-turkey.jsonl) | 4 | 0 | 0 | 0 | 0 | 4 | 2027-01-01 18:36 JST | L1 L188 L271 |
 | [links-peru](links-peru.jsonl) | 8 | 1 | 0 | 3 | 0 | 4 | 2027-01-01 18:37 JST | L2 L60 L78 L138 L236 L243 |
-| [links-poland](links-poland.jsonl) | 3 | 0 | 0 | 0 | 0 | 3 | 2027-01-01 18:37 JST | L5 L83 L181 |
+| [links-poland](links-poland.jsonl) | 3 | 0 | 0 | 0 | 0 | 3 | 2027-01-01 19:18 JST | L5 L83 L181 |
 | [links-armenia](links-armenia.jsonl) | 2 | 0 | 0 | 1 | 0 | 1 | 2027-01-01 18:38 JST | L6 L54 |
 | [links-australia](links-australia.jsonl) | 24 | 3 | 0 | 11 | 0 | 10 | 2027-01-01 18:39 JST | L3 L7 L16 L29 L195 L208 L228 L229 L262 L263 L269 L293 |
 | [links-albania](links-albania.jsonl) | 24 | 0 | 0 | 11 | 0 | 13 | 2027-01-01 18:39 JST | L4 L51 L52 L55 L62 L63 L70 L71 L76 L153 L171 L209 L230 L241 |
@@ -146,7 +146,7 @@
 | [brazil](brazil.jsonl) | 5 | 0 | 0 | 2 | 2 | 1 | 2027-01-01 19:08 JST | F10 F11 |
 | [zambia](zambia.jsonl) | 11 | 0 | 0 | 10 | 0 | 1 | 2027-01-01 19:10 JST | F23 |
 | [bolivia](bolivia.jsonl) | 6 | 0 | 0 | 5 | 0 | 1 | 2027-01-01 19:10 JST | F18 F19 F28 |
-| 計 | 1101 | 81 | 1 | 547 | 5 | 467 | | |
+| 計 | 1101 | 81 | 1 | 546 | 6 | 467 | | |
 
 ## 対象の内訳
 
@@ -173,14 +173,14 @@
 
 2027-01-01 に mononippon の main を再取得（19516be7afb8f572f37779e05cbbe5e0788cc69e）。claude/project-thread-fsvr5k（50d15c3d5ef368d4b0095a772178617ba14589b1）は main を祖先に持ち8コミット先。指定の FR IT ES GB US TR EG MA AE AU NZ DE CH GR PT MX PE CA AT NL HR IS はいずれも英語ファイルに差分があるため同枝を採用し、その他は main。入国表は両者同一。更新検出時は該当欄と引用を再照合する。
 
-最終再照合 2027-01-01 19:17 JST。main は b7cb7f524886d5bb5bb2f9f6fdc93be2029a599e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。Claude 枝は main に取り込み済みで、指定22か国も main を採用。入国表で変わったのは前回対象の kyrgyzstan のみ。
+最終再照合 2027-01-01 19:18 JST。main は b7cb7f524886d5bb5bb2f9f6fdc93be2029a599e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。Claude 枝は main に取り込み済みで、指定22か国も main を採用。入国表で変わったのは前回対象の kyrgyzstan のみ。
 
 main 更新で追加の12か国に英文の変更があり、採用版の303記事、判定188件の参照欄515か所に差分を検出。114件の旧引用が新版で不一致。欧州記事のデンマーク・フィンランドの料金計算は根拠となる国別表の数値に変更なし。既存IDのまま引用と判定を再照合し、新規件数には加算しない。更新前の保存版は当時の判定・引用を記録している。
 
 - A班　ireland、czechia、belgium、sweden
 - B班　estonia、hungary、poland、norway
 - C班　denmark、slovenia、malta、finland
-- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia
-- 旧版で保存中、再照合の反映待ち　slovenia、belgium、poland、malta、sweden、norway、finland
+- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland
+- 旧版で保存中、再照合の反映待ち　slovenia、belgium、malta、sweden、norway、finland
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
