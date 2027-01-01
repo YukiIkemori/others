@@ -2,14 +2,14 @@
 
 ## 再開地点
 
-次は料金 F32 の peru。
+当初の504候補行を保存済み。main 更新の再照合に着手。次は ireland。
 
-保存済み 1090 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 1101 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
 - リンク 313/313。残り なし。
-- 古い料金 32/33。残り 32。
+- 古い料金 33/33。残り なし。
 
 下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
 
@@ -21,7 +21,7 @@
 | leads 残り | 275 | 50 | 0 | 164 | 3 | 58 | 40 |
 | 期限 | 144 | 9 | 1 | 97 | 0 | 37 | 9 |
 | リンク | 526 | 11 | 0 | 171 | 0 | 344 | 11 |
-| 料金 | 56 | 0 | 0 | 49 | 2 | 5 | 0 |
+| 料金 | 67 | 0 | 0 | 59 | 2 | 6 | 0 |
 
 優先調査と leads 残りを合わせて leads.md 66行。期限 D85 は優先調査の united-kingdom-012～015 で再照合し、期限欄に判定を重ねて計上していない。リンクの未確認には、旧URLが開かず代替先で本文と一致したものも含む。
 
@@ -47,7 +47,7 @@
 | [germany](germany.jsonl) | 9 | 3 | 0 | 5 | 0 | 1 | 2027-01-01 18:09 JST | 54 |
 | [switzerland](switzerland.jsonl) | 10 | 1 | 0 | 6 | 0 | 3 | 2027-01-01 18:09 JST | 56 57 |
 | [greece](greece.jsonl) | 12 | 3 | 0 | 5 | 0 | 4 | 2027-01-01 18:27 JST | 59 D34 |
-| [peru](peru.jsonl) | 17 | 2 | 0 | 11 | 0 | 4 | 2027-01-01 18:31 JST | 67 D66 D67 D68 D69 D70 |
+| [peru](peru.jsonl) | 28 | 2 | 0 | 21 | 0 | 5 | 2027-01-01 19:16 JST | 67 D66 D67 D68 D69 D70 F32 |
 | [canada](canada.jsonl) | 8 | 5 | 0 | 3 | 0 | 0 | 2027-01-01 18:12 JST | 69 |
 | [netherlands](netherlands.jsonl) | 7 | 0 | 0 | 7 | 0 | 0 | 2027-01-01 19:12 JST | 74 F31 |
 | [austria](austria.jsonl) | 15 | 7 | 0 | 5 | 1 | 2 | 2027-01-01 18:23 JST | 76 D5 D6 D7 |
@@ -146,7 +146,7 @@
 | [brazil](brazil.jsonl) | 5 | 0 | 0 | 2 | 2 | 1 | 2027-01-01 19:08 JST | F10 F11 |
 | [zambia](zambia.jsonl) | 11 | 0 | 0 | 10 | 0 | 1 | 2027-01-01 19:10 JST | F23 |
 | [bolivia](bolivia.jsonl) | 6 | 0 | 0 | 5 | 0 | 1 | 2027-01-01 19:10 JST | F18 F19 F28 |
-| 計 | 1090 | 81 | 1 | 537 | 5 | 466 | | |
+| 計 | 1101 | 81 | 1 | 547 | 5 | 467 | | |
 
 ## 対象の内訳
 
@@ -167,12 +167,20 @@
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
 | 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae、zimbabwe | belgium、chile、czechia、estonia、kenya、united-kingdom |
 | リンク | turkey、albania、ecuador、costa-rica、botswana、new-zealand、argentina、panama、slovenia、denmark、united-states、estonia、belgium、egypt、hungary、croatia、guatemala、italy、austria、kenya、norway、greece | peru、poland、armenia、serbia、montenegro、tanzania、romania、mexico、morocco、germany、finland、french-polynesia、nepal、iceland、jamaica、colombia、oman、south-africa、lithuania、madagascar、spain、france、switzerland | australia、bulgaria、georgia、sweden、czechia、bolivia、latvia、united-kingdom、malta、fiji、jordan、ireland、brazil、namibia、zambia、cyprus、canada、seychelles、chile、uae、rwanda |
-| 料金 | europe、zambia、czechia | rwanda、zimbabwe | brazil、bolivia、poland、cyprus、italy、netherlands |
+| 料金 | europe、zambia、czechia、peru | rwanda、zimbabwe | brazil、bolivia、poland、cyprus、italy、netherlands |
 
 ## 照合方法
 
 2027-01-01 に mononippon の main を再取得（19516be7afb8f572f37779e05cbbe5e0788cc69e）。claude/project-thread-fsvr5k（50d15c3d5ef368d4b0095a772178617ba14589b1）は main を祖先に持ち8コミット先。指定の FR IT ES GB US TR EG MA AE AU NZ DE CH GR PT MX PE CA AT NL HR IS はいずれも英語ファイルに差分があるため同枝を採用し、その他は main。入国表は両者同一。更新検出時は該当欄と引用を再照合する。
 
-最終再照合 2027-01-01 19:12 JST。main は 6d72500960fee99e97f6b0646555dbd63b37735e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事・共通表の該当欄に変更なし。入国表で変更のあった国は前回対象の kyrgyzstan のみ。
+最終再照合 2027-01-01 19:16 JST。main は b7cb7f524886d5bb5bb2f9f6fdc93be2029a599e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。Claude 枝は main に取り込み済みで、指定22か国も main を採用。入国表で変わったのは前回対象の kyrgyzstan のみ。
+
+main 更新で追加の12か国に英文の変更があり、採用版の303記事、判定188件の参照欄515か所に差分を検出。114件の旧引用が新版で不一致。欧州記事のデンマーク・フィンランドの料金計算は根拠となる国別表の数値に変更なし。既存IDのまま引用と判定を再照合し、新規件数には加算しない。更新前の保存版は当時の判定・引用を記録している。
+
+- A班　ireland、czechia、belgium、sweden
+- B班　estonia、hungary、poland、norway
+- C班　denmark、slovenia、malta、finland
+- 更新後の再照合を保存済み　なし
+- 旧版で保存中、再照合の反映待ち　ireland、estonia、denmark、czechia、hungary、slovenia、belgium、poland、malta、sweden、norway、finland
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
