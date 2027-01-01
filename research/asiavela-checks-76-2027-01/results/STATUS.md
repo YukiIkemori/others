@@ -1,10 +1,10 @@
 # AsiaVela 英語版の確認記録　残り76か国
 
-## 再開地点
+## 完了状況
 
-当初の504候補行を保存済み。main 更新の再照合を継続。次は finland。
+指定の504候補行をすべて照合済み。次の国、未着手の候補、未保存の判定はいずれもなし。
 
-保存済み 1101 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 1101 件。未確認は実査済みで、理由は各行の note に記載。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
@@ -24,6 +24,14 @@
 | 料金 | 67 | 0 | 0 | 59 | 2 | 6 | 0 |
 
 優先調査と leads 残りを合わせて leads.md 66行。期限 D85 は優先調査の united-kingdom-012～015 で再照合し、期限欄に判定を重ねて計上していない。リンクの未確認には、旧URLが開かず代替先で本文と一致したものも含む。
+
+## 重要度別の内訳
+
+| 重要度 | 判定数 | wrong | will_change | correct | already_fixed | unverified | 独立検収 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A 安全・入国・法令・閉鎖 | 172 | 16 | 1 | 83 | 0 | 72 | 17 |
+| B 料金・時刻・予約 | 725 | 53 | 0 | 366 | 6 | 300 | 53 |
+| C その他 | 204 | 11 | 0 | 96 | 2 | 95 | 0 |
 
 ## 保存済み判定
 
@@ -62,7 +70,7 @@
 | [estonia](estonia.jsonl) | 20 | 2 | 0 | 14 | 0 | 4 | 2027-01-01 19:17 JST | 96 D24 D25 D26 D27 D28 D29 |
 | [malta](malta.jsonl) | 13 | 1 | 0 | 8 | 1 | 3 | 2027-01-01 19:19 JST | 97 D58 D59 |
 | [slovenia](slovenia.jsonl) | 13 | 0 | 0 | 11 | 1 | 1 | 2027-01-01 19:18 JST | 98 D75 |
-| [finland](finland.jsonl) | 9 | 2 | 0 | 5 | 0 | 2 | 2027-01-01 18:26 JST | 99 D31 |
+| [finland](finland.jsonl) | 9 | 2 | 0 | 5 | 0 | 2 | 2027-01-01 19:19 JST | 99 D31 |
 | [bulgaria](bulgaria.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:23 JST | D11 |
 | [cyprus](cyprus.jsonl) | 4 | 0 | 0 | 3 | 0 | 1 | 2027-01-01 19:11 JST | D18 D19 F22 |
 | [argentina](argentina.jsonl) | 10 | 2 | 0 | 2 | 0 | 6 | 2027-01-01 18:24 JST | D1 D2 D3 D4 |
@@ -113,7 +121,7 @@
 | [links-brazil](links-brazil.jsonl) | 17 | 0 | 0 | 4 | 0 | 13 | 2027-01-01 18:52 JST | L73 L137 L165 L304 L308 L309 L310 L311 |
 | [links-egypt](links-egypt.jsonl) | 12 | 2 | 0 | 6 | 0 | 4 | 2027-01-01 18:53 JST | L134 L172 |
 | [links-germany](links-germany.jsonl) | 5 | 1 | 0 | 0 | 0 | 4 | 2027-01-01 18:53 JST | L185 L282 L292 |
-| [links-finland](links-finland.jsonl) | 6 | 0 | 0 | 0 | 0 | 6 | 2027-01-01 18:54 JST | L198 L203 L255 L259 L306 |
+| [links-finland](links-finland.jsonl) | 6 | 0 | 0 | 0 | 0 | 6 | 2027-01-01 19:19 JST | L198 L203 L255 L259 L306 |
 | [links-namibia](links-namibia.jsonl) | 12 | 0 | 0 | 3 | 0 | 9 | 2027-01-01 18:54 JST | L82 L176 L256 L267 |
 | [links-hungary](links-hungary.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 19:17 JST | L141 L275 |
 | [links-french-polynesia](links-french-polynesia.jsonl) | 2 | 0 | 0 | 1 | 0 | 1 | 2027-01-01 18:54 JST | L216 L289 |
@@ -154,7 +162,7 @@
 
 - 候補あり 69 か国　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、iceland、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
 - 国別候補なし 7 か国　azerbaijan、bahrain、cuba、dominican-republic、qatar、tunisia、uruguay
-- 1件以上保存した国　69/69 か国。国の一部が完了した場合も含む。
+- 国別の全候補を確認して保存した国　69/69 か国。
 - 候補ありのうち未保存　なし
 
 ## 調査分担
@@ -180,7 +188,21 @@ main 更新で追加の12か国に英文の変更があり、採用版の303記�
 - A班　ireland、czechia、belgium、sweden
 - B班　estonia、hungary、poland、norway
 - C班　denmark、slovenia、malta、finland
-- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia、belgium、norway、sweden、malta
-- 旧版で保存中、再照合の反映待ち　finland
+- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia、belgium、norway、sweden、malta、finland
+- 旧版で保存中、再照合の反映待ち　なし
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 70 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
+
+## 段階別の保存版
+
+[優先調査10か国](https://github.com/YukiIkemori/others/tree/922114da862925f29492cbf62f77f7e8bf1f4a4c/research/asiavela-checks-76-2027-01/results) ／ [leads 全66行](https://github.com/YukiIkemori/others/tree/c4b50f947218339284db8b6078ee3bbc3503b235/research/asiavela-checks-76-2027-01/results) ／ [期限まで](https://github.com/YukiIkemori/others/tree/5fcdeca22df04f2518b996073a12de69cb4919e9/research/asiavela-checks-76-2027-01/results) ／ [リンクまで](https://github.com/YukiIkemori/others/tree/6cece1b0d4a1a9b5c8b98549ba9b3c42add6d006/research/asiavela-checks-76-2027-01/results)
+
+
+## main 更新による判定の変更
+
+12か国の通常・リンク全197件を再確認し、114件の引用を更新。判定変更は次の4件。上記の集計はすべて更新後の値。
+
+- [poland-108](poland.jsonl)　correct → already_fixed　without oneの示す物と54 PLNの適用範囲。
+- [malta-101](malta.jsonl)　correct → unverified　空港からValletta B1までTD4の早朝便は約12～15分か。
+- [malta-206](malta.jsonl)　wrong → already_fixed　同一旧額を旅行費記事で現行とするのは妥当か。
+- [sweden-108](sweden.jsonl)　unverified → already_fixed　旅行者に数百クローナで十分か
