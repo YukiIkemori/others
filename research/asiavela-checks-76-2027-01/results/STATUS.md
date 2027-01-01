@@ -55,7 +55,7 @@
 | [norway](norway.jsonl) | 7 | 0 | 0 | 5 | 0 | 2 | 2027-01-01 18:27 JST | 82 D65 |
 | [czechia](czechia.jsonl) | 15 | 1 | 0 | 14 | 0 | 0 | 2027-01-01 19:11 JST | 84 D20 F30 |
 | [belgium](belgium.jsonl) | 7 | 0 | 0 | 5 | 0 | 2 | 2027-01-01 18:23 JST | 86 D8 D9 D10 |
-| [hungary](hungary.jsonl) | 15 | 3 | 0 | 12 | 0 | 0 | 2027-01-01 18:25 JST | 88 D30 D35 |
+| [hungary](hungary.jsonl) | 15 | 3 | 0 | 12 | 0 | 0 | 2027-01-01 19:17 JST | 88 D30 D35 |
 | [poland](poland.jsonl) | 10 | 2 | 0 | 7 | 0 | 1 | 2027-01-01 19:10 JST | 90 F20 |
 | [denmark](denmark.jsonl) | 7 | 0 | 0 | 4 | 0 | 3 | 2027-01-01 19:17 JST | 92 D21 |
 | [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:19 JST | 94 |
@@ -115,7 +115,7 @@
 | [links-germany](links-germany.jsonl) | 5 | 1 | 0 | 0 | 0 | 4 | 2027-01-01 18:53 JST | L185 L282 L292 |
 | [links-finland](links-finland.jsonl) | 6 | 0 | 0 | 0 | 0 | 6 | 2027-01-01 18:54 JST | L198 L203 L255 L259 L306 |
 | [links-namibia](links-namibia.jsonl) | 12 | 0 | 0 | 3 | 0 | 9 | 2027-01-01 18:54 JST | L82 L176 L256 L267 |
-| [links-hungary](links-hungary.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 18:54 JST | L141 L275 |
+| [links-hungary](links-hungary.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 19:17 JST | L141 L275 |
 | [links-french-polynesia](links-french-polynesia.jsonl) | 2 | 0 | 0 | 1 | 0 | 1 | 2027-01-01 18:54 JST | L216 L289 |
 | [links-zambia](links-zambia.jsonl) | 3 | 0 | 0 | 0 | 0 | 3 | 2027-01-01 18:55 JST | L135 L197 |
 | [links-croatia](links-croatia.jsonl) | 9 | 0 | 0 | 7 | 0 | 2 | 2027-01-01 18:55 JST | L147 L148 L174 |
@@ -180,7 +180,7 @@ main 更新で追加の12か国に英文の変更があり、採用版の303記�
 - A班　ireland、czechia、belgium、sweden
 - B班　estonia、hungary、poland、norway
 - C班　denmark、slovenia、malta、finland
-- 更新後の再照合を保存済み　ireland、estonia、denmark
-- 旧版で保存中、再照合の反映待ち　czechia、hungary、slovenia、belgium、poland、malta、sweden、norway、finland
+- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary
+- 旧版で保存中、再照合の反映待ち　czechia、slovenia、belgium、poland、malta、sweden、norway、finland
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
