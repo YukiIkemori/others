@@ -2,12 +2,12 @@
 
 ## 再開地点
 
-次は期限 D82 の uae。
+次は期限 D84 の united-kingdom。
 
-保存済み 493 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 501 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
-- 期限 86/92。残り 82–86、92。
+- 期限 88/92。残り 84–86、92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
 
@@ -21,7 +21,7 @@
 | [australia](australia.jsonl) | 16 | 0 | 0 | 12 | 0 | 4 | 2027-01-01 18:06 JST | 49 50 |
 | [portugal](portugal.jsonl) | 16 | 0 | 0 | 15 | 0 | 1 | 2027-01-01 18:09 JST | 61a 61b |
 | [egypt](egypt.jsonl) | 19 | 7 | 0 | 1 | 0 | 11 | 2027-01-01 18:05 JST | 33 34 35 36 37 38 |
-| [uae](uae.jsonl) | 22 | 4 | 0 | 10 | 0 | 8 | 2027-01-01 18:06 JST | 44 45 46 47 |
+| [uae](uae.jsonl) | 30 | 5 | 0 | 17 | 0 | 8 | 2027-01-01 18:33 JST | 44 45 46 47 D82 D83 |
 | [ireland](ireland.jsonl) | 17 | 1 | 0 | 11 | 0 | 5 | 2027-01-01 18:27 JST | 80 D36 D37 D38 |
 | [united-states](united-states.jsonl) | 19 | 1 | 0 | 15 | 1 | 2 | 2027-01-01 18:30 JST | 23 24 25 26 D87 D88 D89 D90 D91 |
 | [united-kingdom](united-kingdom.jsonl) | 22 | 3 | 0 | 16 | 0 | 3 | 2027-01-01 18:00 JST | 16 20 21 17 18 19 |
@@ -63,7 +63,7 @@
 | [tanzania](tanzania.jsonl) | 6 | 0 | 0 | 3 | 0 | 3 | 2027-01-01 18:31 JST | D81 |
 | [kenya](kenya.jsonl) | 28 | 0 | 0 | 18 | 0 | 10 | 2027-01-01 18:32 JST | D40 D41 D42 D43 D44 D45 D46 D47 D48 D49 D50 D51 D52 D53 D54 D55 D56 |
 | [south-africa](south-africa.jsonl) | 5 | 1 | 0 | 1 | 0 | 3 | 2027-01-01 18:32 JST | D76 |
-| 計 | 493 | 68 | 0 | 305 | 3 | 117 | | |
+| 計 | 501 | 69 | 0 | 312 | 3 | 117 | | |
 
 ## 対象の内訳
 
@@ -81,12 +81,12 @@
 |---|---|---|---|
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
-| 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania | belgium、chile、czechia、estonia、kenya |
+| 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae | belgium、chile、czechia、estonia、kenya |
 
 ## 照合方法
 
 2027-01-01 に mononippon の main を再取得（19516be7afb8f572f37779e05cbbe5e0788cc69e）。claude/project-thread-fsvr5k（50d15c3d5ef368d4b0095a772178617ba14589b1）は main を祖先に持ち8コミット先。指定の FR IT ES GB US TR EG MA AE AU NZ DE CH GR PT MX PE CA AT NL HR IS はいずれも英語ファイルに差分があるため同枝を採用し、その他は main。入国表は両者同一。更新検出時は該当欄と引用を再照合する。
 
-最終再照合 2027-01-01 18:30 JST。main は 07d1ac28c785fed848cbb26a51a78dff055ca1fd、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事と入国表に変更なし。
+最終再照合 2027-01-01 18:33 JST。main は 07d1ac28c785fed848cbb26a51a78dff055ca1fd、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事と入国表に変更なし。
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 58 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
