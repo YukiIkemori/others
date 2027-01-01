@@ -2,7 +2,7 @@
 
 急ぎ17項目を74件に分けて照合。誤り11、変更予定9、現行のまま29、修正済み6、未確認19。
 
-国別候補の照合は4 / 23か国・地域を保存済み。 次は india。残りは india, nepal, indonesia, south-korea, taiwan, vietnam, hong-kong, malaysia, macau, sri-lanka, china, cambodia, laos, uzbekistan, kazakhstan, kyrgyzstan, bhutan, brunei, mongolia。
+国別候補の照合は5 / 23か国・地域を保存済み。 次は nepal。残りは nepal, indonesia, south-korea, taiwan, vietnam, hong-kong, malaysia, macau, sri-lanka, china, cambodia, laos, uzbekistan, kazakhstan, kyrgyzstan, bhutan, brunei, mongolia。
 
 月次は期限15件、料金11件、リンク220件（repeat優先）、手確認103件の順で未着手。シンガポールは月次のみ。
 
@@ -14,7 +14,7 @@
 | brunei | 急ぎのみ | 3 | 0 | 0 | 3 | 0 | 0 | 2027-01-01 14:30 JST |
 | cambodia | 急ぎのみ | 1 | 0 | 0 | 0 | 0 | 1 | 2027-01-01 14:30 JST |
 | hong-kong | 急ぎのみ | 31 | 1 | 9 | 6 | 2 | 13 | 2027-01-01 14:30 JST |
-| india | 急ぎのみ | 3 | 1 | 0 | 2 | 0 | 0 | 2027-01-01 14:28 JST |
+| india | 国別まで | 10 | 3 | 0 | 6 | 1 | 0 | 2027-01-01 14:35 JST |
 | japan | 国別まで | 12 | 2 | 0 | 3 | 4 | 3 | 2027-01-01 14:33 JST |
 | kyrgyzstan | 急ぎのみ | 5 | 0 | 0 | 5 | 0 | 0 | 2027-01-01 14:27 JST |
 | laos | 急ぎのみ | 4 | 0 | 0 | 3 | 0 | 1 | 2027-01-01 14:30 JST |
@@ -28,4 +28,4 @@
 | taiwan | 急ぎのみ | 2 | 2 | 0 | 0 | 0 | 0 | 2027-01-01 14:27 JST |
 | thailand | 国別まで | 8 | 2 | 0 | 3 | 1 | 2 | 2027-01-01 14:33 JST |
 | uzbekistan | 急ぎのみ | 2 | 1 | 0 | 0 | 1 | 0 | 2027-01-01 14:27 JST |
-| 合計 |  | 109 | 15 | 9 | 46 | 13 | 26 |  |
+| 合計 |  | 116 | 17 | 9 | 50 | 14 | 26 |  |
