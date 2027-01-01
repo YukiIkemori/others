@@ -1,0 +1,450 @@
+# 自動チェックの分（公開中でない76か国）
+
+2026-12-29 のレポートから、2027-01-01 の本文にまだ残っているものだけを抜き出しました。機械が見つけた候補です。
+
+## 期限が過ぎた日付（92件）
+
+- argentina/connectivity-argentina `sections[1].paragraphs[3]` 2026-12-31: …of ARS 9,000 or more. Personal's and Movistar's packs in the table are offers that run to 31 December 2026; after that, the Mi Personal and Mi Movistar…
+- argentina/patagonia-argentina-chile-2-weeks `sections[3].paragraphs[2]` 2026-12-31: …ARS 123,000 with the port charge, and at the ticket booth ARS 136,000; both prices run to 31 December 2026. If the forecast is rough, swap days 2 and 3…
+- argentina/ushuaia `sections[3].paragraphs[1]` 2026-12-31: …Booked online it costs ARS 123,000, the ARS 6,000 port charge included, on fares valid to 31 December 2026; children aged 0-3 travel free and those age…
+- argentina/where-to-stay-bariloche `sections[0].paragraphs[3]` 2026-12-31: … are KAYAK's average weeknight price for the named hotels below over the two weeks before December 2026. Rates climb sharply in July, the ski holida…
+- austria/best-time-austria `answer` 2026-12-26: …the season for Christmas markets: Vienna's Rathausplatz market runs from **13 November to 26 December 2026** and Salzburg's Domplatz market to **1 Janu…
+- austria/best-time-austria `sections[6].paragraphs[0]` 2026-12-26: … mid-November to Christmas; Vienna's largest, on Rathausplatz, runs from **13 November to 26 December 2026**, with its New Year section open to 6 Janua…
+- austria/festivals-and-events-austria `sections[6].paragraphs[0]` 2027-01-01: …'s **Christkindlmarkt** on the Domplatz and Residenzplatz runs from **19 November 2026 to 1 January 2027** (24 December 09:00 to 15:00, 25 and 26 Dec…
+- belgium/festivals-and-events-belgium `sections[3].paragraphs[1]` 2026-12-30: The Liège organiser lists the Christmas Village from 27 November to 30 December 2026, and the separate ice rink on Place de la Ca…
+- belgium/liege `answer` 2026-12-30: …rand Curtius** is closed on Tuesdays. The **Christmas Village** chalets run **27 November–30 December 2026**; the rink near the cathedral runs through …
+- belgium/liege `faqs[3].a` 2026-12-30: For the published 2026–27 programme, the chalets run 27 November to 30 December 2026, and the separate Cathedral Square rink thro…
+- bulgaria/money-bulgaria `sections[0].paragraphs[1]` 2026-12-31: …ven. Commercial banks and designated post offices were required to offer exchange through 31 December 2026 and could charge from July. In 2027, check t…
+- chile/chile-14-days `sections[7].paragraphs[0]` 2026-12-31: …es, about 30 minutes, and a short section inside the main cave is closed for safety until 31 December 2026. Buy the entry on pasesparques.cl, as Bus-Su…
+- chile/day-trips-from-puerto-natales `sections[1].paragraphs[0]` 2026-12-31: … to four hours, links smaller caves and rock shelters such as the Silla del Diablo. Until 31 December 2026 a short stretch of the trail inside the main…
+- chile/money-chile `sections[5].paragraphs[1]` 2026-12-20: …unset rate CLP 30,000 | | SKY Santiago to Calama, return | CLP 83,980 | Basic fare, 16 to 20 December 2026 | | Calama airport to San Pedro van | CLP 17…
+- colombia/colombia-7-days `sections[9].paragraphs[3]` 2026-12-31: … Museo de Antioquia, COP 215,400 each. The budget uses Tigo’s prepaid offer valid through 31 December 2026. For COP 15,000 per line, you get 3.5 GB for…
+- colombia/colombia-trip-cost `sections[1].paragraphs[4]` 2026-12-31: …e full San Felipe ticket (COP 38,000). The budget uses Tigo’s prepaid offer valid through 31 December 2026. For COP 15,000 per line, you get 3.5 GB for…
+- colombia/first-trip-colombia `sections[7].paragraphs[1]` 2026-12-31: …, and staff must ask before adding it. The budget uses Tigo’s prepaid offer valid through 31 December 2026. For COP 15,000 per line, you get 3.5 GB for…
+- cyprus/day-trips-from-larnaca `sections[3].paragraphs[1]` 2026-12-31: … Choirokoitia on the same motorway. The published notice closes the chapel from 3 through 31 December 2026. If reopening is confirmed, normal weekday h…
+- cyprus/nicosia-republic-of-cyprus `sections[2].paragraphs[1]` 2026-12-26: …on Mondays and public holidays, and is **free**. The museum also announced closures on 25–26 December 2026 and 1, 2 and 6 January 2027.
+- czechia/best-time-czechia `sections[1].paragraphs[0]` 2027-01-01: …ptember. In winter, plan around the museum and tower. Both close from 21 December 2026 to 1 January 2027 inclusive, then open Tuesday to Sunday until…
+- denmark/festivals-and-events-denmark `sections[0].paragraphs[1]` 2027-01-01: …ar lists a summer break from 26 June to 6 August 2027, Christmas from 21 December 2026 to 1 January 2027 and winter break from 15 to 19 February 2027…
+- ecuador/cotopaxi-and-quilotoa `sections[5].paragraphs[1]` 2026-12-31: … and returns at about 17:00, at USD 162 a person for two on its 2026 prices, which run to 31 December 2026; lunch is not included.
+- ecuador/day-trips-from-quito `sections[9].paragraphs[0]` 2026-12-31: …is back about 17:00 and costs USD 162 a person for two, without lunch, on prices valid to 31 December 2026.
+- estonia/best-time-estonia `sections[3].paragraphs[1]` 2026-12-25: … and around the holidays: Kuressaare Castle’s current Estonian notice lists closure on 24–25 December 2026 and 1 January 2027, special opening on 21–22…
+- estonia/festivals-and-events-estonia `sections[3].paragraphs[0]` 2026-12-25: …s for individual sights. Kuressaare Castle’s current Estonian notice lists closures on 24–25 December 2026 and 1 January 2027, openings on 21–22 and 28…
+- estonia/haapsalu `sections[1].paragraphs[1]` 2026-12-25: …ly admission, subject to scope. For the 2026/27 holidays, the museum lists closures on 24–25 December 2026 and 1 January 2027, with 11:00–14:00 hours o…
+- estonia/kuressaare `sections[0].paragraphs[0]` 2026-12-25: …free for children through age 8. The current Estonian holiday notice lists closures on 24–25 December 2026 and 1 January 2027, openings on 21–22 and 28…
+- estonia/rakvere `answer` 2026-12-30: …dmission; check the seasonal and holiday timetable. The museum lists public opening on 28–30 December 2026 and 2–3 January 2027, 10:00–16:00, but the f…
+- estonia/rakvere `sections[0].paragraphs[1]` 2026-12-30: …vember. December is normally for pre-booked groups. The posted holiday exceptions were 28–30 December 2026 and 2–3 January 2027, 10:00–16:00. The castl…
+- europe/where-to-go-in-europe-november `sections[2].paragraphs[1]` 2027-01-01: … on **Vörösmarty tér** began on 13 November, and the Basilica market was due to run until 1 January 2027. The 2027 dates are not out yet; if you are …
+- finland/family-finland `sections[0].paragraphs[0]` 2027-01-01: …e 50% off | | HSL local services | Under 7 free; ages 7–17 use an HSL child ticket; after 1 January 2027 app AB EUR 1.65 / ABC EUR 2.25 | | HSL day t…
+- france/france-trip-cost `sections[4].paragraphs[0]` 2027-01-01: …unt about EUR 170 towards the lower end of the regional listing of EUR 165 to 420 through 1 January 2027. Confirm the April price. At **La Mirande** …
+- france/where-to-stay-france `sections[2].paragraphs[1]` 2027-01-01: …re **Carlton Lyon MGallery**. The regional listing starts at **EUR 165** and runs only to 1 January 2027. See our [Lyon guide](france/lyon).
+- greece/chania `sections[7].paragraphs[0]` 2026-12-22: …bus station at the edge of the old town. Allow **25–30 minutes** plus waiting time. The 1–22 December 2026 timetable lists **EUR 2.70** one way. Check …
+- hungary/pecs `sections[2].paragraphs[1]` 2026-12-26: …and Wednesday, and the mausoleum has midday breaks. The posted holiday closures were **24–26 December 2026** and **1 January 2027**; the other days fro…
+- ireland/limerick `answer` 2026-12-27: …ays, leaves Galway at 10:25 and arrives at Limerick Colbert at 12:22. The castle lists 24–27 December 2026 and 1 January 2027 closures.
+- ireland/limerick `faqs[1].a` 2026-12-27: …6:00), and 09:30–18:00 April–September (last entry 17:00). The castle lists closures **24–27 December 2026** and **1 January 2027**. Check your date fo…
+- ireland/limerick `sections[0].paragraphs[0]` 2026-12-27: …ions, and look out over the River Shannon. It normally opens daily; the operator lists 24–27 December 2026 and 1 January 2027 closures. Usual periods: …
+- italy/money-italy `sections[3].paragraphs[1]` 2026-12-31: …, under-12s exempt | | Bologna | EUR 6.50 at EUR 71-120.99 per person per night | Through 31 December 2026, under-14s exempt | | Milan | EUR 7 for 3 st…
+- kenya/amboseli `sections[3].paragraphs[0]` 2026-12-31: … taxes, on a service that runs with at least four passengers. All three timetables run to the end of 2026, and bags are limited to 15 kg per person in…
+- kenya/amboseli `sections[6].paragraphs[0]` 2026-12-31: …uide](kenya/where-to-stay-kenya) quotes lower Amboseli rates because it prices October to December 2026.
+- kenya/kenya-10-days `sections[1].paragraphs[1]` 2026-12-31: Then book the coast flights. On Safarilink's 2026 timetable, valid to 31 December 2026, it flies Wilson to Ukunda, the airstrip als…
+- kenya/kenya-7-days `sections[1].paragraphs[0]` 2026-12-31: … day 2 and its 11:15 back on day 5. Both times are on AirKenya's 2026 timetable, valid to 31 December 2026, so check the 2027 times when you book. AirK…
+- kenya/kenya-trip-cost `sections[2].paragraphs[1]` 2027-01-01: …he rate: USD 2,210 from 1 October to 19 December 2026, USD 2,550 from 20 December 2026 to 1 January 2027, USD 1,865 from 1 April to 31 May 2027, USD …
+- kenya/laikipia-and-ol-pejeta `sections[9].paragraphs[2]` 2026-12-19: …uests at Lewa Downs. Borana Lodge charges USD 1,025 per adult per night from 1 October to 19 December 2026 (minimum two nights), with a 24% conservatio…
+- kenya/laikipia-and-ol-pejeta `sections[6].paragraphs[1]` 2026-12-20: …ere elephants and buffalo come to drink. Serena's Adventure Air Package, for 1 October to 20 December 2026, costs USD 1,010 per person for two nights w…
+- kenya/laikipia-and-ol-pejeta `sections[7].paragraphs[1]` 2026-12-31: …rate of KES 172.72 to the pound, a later season than the room rates; fares for October to December 2026 were not read. To fly in and still stay at T…
+- kenya/lake-naivasha-and-hells-gate `sections[7].paragraphs[3]` 2026-12-21: …ht per room, full board, in the rates listed by African Spice Safaris, from 1 November to 21 December 2026 (single USD 265), and USD 550 from 22 Decemb…
+- kenya/lake-naivasha-and-hells-gate `sections[8].paragraphs[3]` 2026-12-31: … bed only, before meals; at Sopa two nights on full board cost USD 830 on its November to December 2026 rate.
+- kenya/samburu `sections[11].paragraphs[0]` 2026-12-19: …, with shared drives and Kalama transfers, is USD 1,550 a night for two from 1 October to 19 December 2026. The [where-to-stay guide](kenya/where-to-st…
+- kenya/transport-kenya `season` 2026-12-31: …rom October can make park and minor roads impassable; the airline timetables below run to 31 December 2026.
+- kenya/transport-kenya `sections[1].paragraphs[2]` 2026-12-31: Three airlines fly from Wilson to the parks on the 2026 timetables, valid to 31 December 2026. AirKenya, with its own terminal at Wilson, …
+- kenya/transport-kenya `sections[2].paragraphs[0]` 2026-12-31: …nda airstrip, also called Diani Beach Airport, every day. On its 2026 timetable, valid to 31 December 2026, the 09:45 and the 14:00 from Wilson land at…
+- kenya/watamu `sections[8].paragraphs[0]` 2026-12-31: … check-in closes 60 minutes before departure at both airports. The 2026 timetable runs to 31 December 2026, so a 2027 trip takes its times from the boo…
+- kenya/where-to-stay-nairobi `sections[1].paragraphs[4]` 2026-12-17: …robi**, looking out to the Ngong Hills, has 45 suites; a Deluxe Suite costs USD 865 until 17 December 2026 and USD 1,060 from 18 December to 4 January,…
+- kenya/where-to-stay-nairobi `sections[4].paragraphs[2]` 2026-12-19: …d, with 170 rooms and suites around tropical gardens, at USD 330 in a Fairmont Room until 19 December 2026 and USD 350 from 20 December to 2 January.
+- lithuania/nida `airport.onward` 2026-12-31: …bus to Nida (about 1 hour); or the direct coach from Vilnius (07:00, arriving 12:35 until 31 December 2026).
+- malta/entry-malta `sections[6].paragraphs[0]` 2026-12-31: There is no entry fee or tourist tax at the airport. Through 31 December 2026, the published accommodation contribution is…
+- malta/money-malta `sections[2].paragraphs[0]` 2026-12-31: For check-ins to 31 December 2026, the rule collects EUR 1.50 per night from e…
+- mauritius/best-time-mauritius `sections[0].paragraphs[3]` 2026-12-31: …and Baie, the average nightly rate that travellers found on KAYAK in the twelve months to December 2026 was USD 238 in June, its cheapest month, and…
+- mauritius/mauritius-trip-cost `sections[0].paragraphs[1]` 2026-12-06: …ounds are converted at the Mauritius Revenue Authority's customs rates for 30 November to 6 December 2026, about MUR 47.8 to the dollar, MUR 52.1 to t…
+- mauritius/money-mauritius `sections[0].paragraphs[0]` 2026-12-06: … as car hire and tourist SIMs, quote euros or dollars too. For the week of 30 November to 6 December 2026 the customs rates are EUR 1 = MUR 52.14, USD…
+- morocco/morocco-10-days `sections[4].paragraphs[0]` 2026-12-18: … ticket site, closes on Wednesdays, and its permanent gallery is shut from 29 November to 18 December 2026. Then walk to the Koutoubia, the mosque buil…
+- morocco/where-to-stay-tangier `sections[0].paragraphs[2]` 2026-12-23: …em, otherwise the lowest with fees on KAYAK, a booking site, for single nights from 19 to 23 December 2026. Take official taxis, and keep to the lit pr…
+- norway/kristiansand `sections[4].paragraphs[0]` 2026-12-29: …tember to 12 May. Check dated departures; the published 23:15 example was dated 31 August–29 December 2026 and is not an all-season guarantee. Our [Sta…
+- peru/day-trips-from-cusco `sections[3].paragraphs[1]` 2026-12-31: PeruRail is the alternative: in its May to December 2026 timetable a bus leaves Wanchaq station at 03…
+- peru/machu-picchu `sections[4].paragraphs[1]` 2026-12-31: PeruRail runs 15 trains a day from Ollantaytambo between 05:05 and 21:00 in its May to December 2026 timetable, in three classes, Expedition, Vis…
+- peru/puno-and-lake-titicaca `sections[5].paragraphs[1]` 2026-12-31: …caca train takes about 10 hours 30 minutes, with meals on board; its timetable for May to December 2026 runs it from Cusco's Wanchaq station on Wedn…
+- peru/transport-peru `sections[4].paragraphs[0]` 2026-12-31: …5. PeruRail runs 15 trains a day from Ollantaytambo between 05:05 and 21:00 in its May to December 2026 timetable, in Expedition, Vistadome and Vist…
+- peru/transport-peru `sections[6].paragraphs[1]` 2026-12-31: …t 10 hours 30 minutes with meals on board and takes a suitcase of up to 23 kg; its May to December 2026 timetable runs it from Cusco's Wanchaq stati…
+- rwanda/volcanoes-national-park `sections[7].paragraphs[0]` 2026-12-14: … a village outside Kinigi, costs USD 1,850 for two with full board and house drinks until 14 December 2026 and USD 2,420 from 15 December 2026 to 5 Jan…
+- rwanda/where-to-stay-rwanda `sections[2].paragraphs[1]` 2026-12-14: …uhabura, Gahinga and Sabyinyo, at USD 1,850 for two with all meals and house drinks until 14 December 2026 and USD 2,420 from 15 December 2026 to 5 Jan…
+- rwanda/where-to-stay-rwanda `sections[2].paragraphs[2]` 2026-12-14: …**Singita Kwitonda Lodge** charges USD 2,720 per adult a night sharing from 1 November to 14 December 2026 and USD 3,630 from 15 December 2026 to 5 Jan…
+- rwanda/where-to-stay-rwanda `sections[3].paragraphs[3]` 2026-12-15: …012 to USD 1,467 per person a night, depending on the dates (USD 1,117 from 1 November to 15 December 2026), with all meals, local drinks, laundry, the…
+- slovenia/kranjska-gora `sections[0].paragraphs[1]` 2026-12-31: … full, use the turnaround, not the through lane. The free parking notice ran only through the end of 2026. A free 2026 summer bus ran 26 June–31 Augus…
+- south-africa/panorama-route `sections[3].paragraphs[2]` 2026-12-10: … dinner booked ahead, so every meal of the two days is in the table; the car rate runs to 10 December 2026 and rises to ZAR 845 a day from 11 December …
+- spain/granada `faqs[4].a` 2026-12-31: …n Vía de Colón. The full trip takes about 45 minutes. The single fare is EUR 3.10 through 31 December 2026.
+- spain/granada `sections[6].paragraphs[0]` 2026-12-31: …and Paseo del Violón. The full journey takes about 45 minutes. The temporary fare through 31 December 2026 is EUR 3.10 single or EUR 1.62 with the cons…
+- spain/transport-spain `sections[3].paragraphs[0]` 2026-12-31: …sta and Plaza de Armas | EUR 6 | | Granada (GRX) | Bus 245 to the city | EUR 3.10 through 31 December 2026 | | Málaga (AGP) | C1 train to María Zambran…
+- spain/transport-spain `sections[3].paragraphs[3]` 2026-12-31: … the bus station, Gran Vía de Colón and Paseo del Violón. Check the fare for travel after 31 December 2026.
+- tanzania/nairobi-to-arusha `sections[8].paragraphs[0]` 2026-12-31: …er airline, at USD 210 one way or USD 378 return before taxes; its 2026 timetable runs to 31 December 2026, check-in closes 90 minutes before departure…
+- uae/best-time-uae `sections[3].paragraphs[0]` 2027-01-01: …ulum take a mid-term break on 12–16 October 2026, a winter break from 14 December 2026 to 1 January 2027 and a spring break on 5–9 April 2027; the la…
+- uae/festivals-and-events-uae `sections[5].paragraphs[0]` 2026-12-05: …hows: for the 55th Eid Al Etihad it holds five consecutive nights of sky shows, from 1 to 5 December 2026. The festival runs from 30 October 2026 to 1…
+- united-kingdom/family-united-kingdom `sections[1].paragraphs[0]` 2026-12-26: …Kensington is free and open daily from 10:00 to 17:50 except for closures including 24 to 26 December 2026 and 10 February 2027. Go at opening time on …
+- united-kingdom/festivals-and-events-united-kingdom `sections[0].paragraphs[0]` 2027-01-01: …kets | |---|---|---|---| | Edinburgh's Hogmanay 2026-27 | Edinburgh | 29 December 2026 to 1 January 2027 | Torchlight Procession from £22, Street Par…
+- united-kingdom/united-kingdom-10-days `sections[1].paragraphs[1]` 2026-12-26: …tze Hall. General entry is free. The museum usually opens 10:00 to 17:50 but closes on 24–26 December 2026 and 10 February 2027. Getting around: one co…
+- united-states/national-park-entry-and-reservations-united-states `sections[3].paragraphs[2]` 2026-12-25: …te vehicles while shuttles run. In winter 2026-27 there is no service from 29 November to 25 December 2026 and a holiday service from 26 December to 2 …
+- united-states/san-diego `faqs[2].a` 2026-12-31: …from 1 January 2027. The city charged for parking during 2026, and the charges stop after 31 December 2026. The Zoo charges USD 16 a day for its own ca…
+- united-states/springdale-zion `season` 2026-12-25: …rly March to late November, and in winter 2026-27 there is no service from 29 November to 25 December 2026, then a holiday service from 26 December to …
+- united-states/springdale-zion `sections[0].paragraphs[0]` 2026-12-25: …ed parking on the Scenic Drive. In winter 2026–27 there is no service from 29 November to 25 December 2026 and a holiday service from 26 December to 2 …
+- united-states/yellowstone `sections[1].paragraphs[3]` 2026-12-31: …d since a hydrothermal explosion in 2024, and the park had announced no reopening date by December 2026. Check the park's road and closure pages bef…
+- zimbabwe/zimbabwe-trip-cost `sections[2].paragraphs[0]` 2026-12-31: …ove a waterhole 3 km from town, at USD 330 per person a night with breakfast from July to December 2026: USD 2,640 for four nights. From January to …
+
+## 開けないリンク（313件）
+
+- http://www.kas.gov.tr/ilcemiz-hakkinda — HTTP 404 — turkey/kas
+- https://agueda.pe/carta/ — unknown host — peru/day-trips-from-cusco, peru/family-peru, peru/food-peru +1
+- https://airportlink.com.au/trip-information/price/ — unknown host — australia/australia-10-days, australia/australia-14-days, australia/australia-and-new-zealand-3-weeks +7
+- https://albania.al/wp-content/uploads/2019/08/ALBANIAN-GASTRONOMY-compressed.pdf#page=33 — HTTP 404 — albania/food-albania
+- https://api.kopalnia.pl/storage/2026/45/regulamin-sprzedazy-uslug-oferowanych-przez-kopalnie-soli-wieliczka-s-a.2027.pdf — HTTP 404 — poland/10-days-in-poland, poland/krakow
+- https://api.mtad.am/api/file/download/page/6754 — HTTP 404 — armenia/ashtarak
+- https://at.govt.nz/media/3igbyuqo/nn01-devonport-ferry_ttb_web.pdf — HTTP 404 — australia/australia-and-new-zealand-3-weeks, new-zealand/auckland, new-zealand/day-trips-from-auckland +2
+- https://autogaravn.com/novini/nov-kurs-po-liniya-varna-burgas-ot-13-yuli-2026-g.-v-18.40 — unknown host — bulgaria/transport-bulgaria
+- https://bgprevoz.rs/linije/red-voznje/linija/400/prikaz — HTTP 404 — serbia/day-trips-from-belgrade
+- https://boulevardhotel.ge/ — unknown host — georgia/where-to-stay-georgia
+- https://boutiquehotelmansionalcazar.com/es/ — unknown host — ecuador/where-to-stay-cuenca
+- https://bransch.trafikverket.se/contentassets/6434e3900f514e9fbd78bc8a49bc1f1a/2026-05-08_of0002221_1-gotland.pdf#page=2 — HTTP 404 — sweden/sweden-rail-and-island-ferries
+- https://budva.me/sites/default/files/PDF/UpravaLP/Odluka-o-boravisnoj-taksi.pdf — HTTP 404 — montenegro/where-to-stay-montenegro, site/tourist-tax.json (rows[28].items[1].source)
+- https://budva.travel/attraction/20 — unknown host — montenegro/budva
+- https://budva.travel/registration-fee?lang=en — unknown host — montenegro/10-days-in-montenegro, montenegro/14-days-in-montenegro, montenegro/budva +5
+- https://burleighpavilion.com/menus/ — unknown host — australia/gold-coast
+- https://cariblue.com/ — unknown host — costa-rica/where-to-stay-costa-rica
+- https://celnisprava.gov.cz/cz/dane/informace-pro-fyzicke-osoby/Form_VAT/25%205235_3.pdf#page=2 — HTTP 404 — czechia/money-czechia
+- https://chordeleg.gob.ec/pueblo-magico/ — unknown host — ecuador/day-trips-from-cuenca
+- https://cloudforestmonteverde.com/wp-content/uploads/2025/09/RBBNM-Cierre-del-puente-Quebrada-Cuecha-def-5.pdf — HTTP 404 — costa-rica/where-to-stay-monteverde
+- https://concejomunicipaloruro.com/download/17/leyes-municipales/1703/ley-municipal-057.pdf — HTTP 404 — bolivia/food-bolivia
+- https://culturalheritagetz.com/visit/ — unknown host — tanzania/arusha, tanzania/day-trips-from-arusha
+- https://dailynews.gov.bw/news-detail/90220 — HTTP 404 — botswana/botswana-park-permits
+- https://dailynews.gov.bw/news-detail/91632 — HTTP 404 — botswana/botswana-park-permits, botswana/botswana-self-drive-safari, botswana/day-trips-from-maun +3
+- https://dailynews.gov.bw/news-detail/92656 — HTTP 404 — botswana/festivals-and-events-botswana
+- https://data.gov.lv/dati/dataset/c5e4608f-c5a0-4374-ad8d-beb99348e1e7/ — HTTP 404 — europe/where-to-go-in-europe-june, latvia/best-time-latvia, latvia/first-trip-latvia
+- https://dbenational.org/recipes/seswaa — HTTP 404 — botswana/14-days-in-botswana, botswana/7-days-in-botswana, botswana/food-botswana +5
+- other: https://depoteatery.co.nz/ — unknown host — translation overlay
+- https://depoteatery.co.nz/assets/depot-online-menu.pdf — unknown host — australia/australia-and-new-zealand-3-weeks, new-zealand/auckland, new-zealand/food-new-zealand +4
+- https://diva-portal.org/smash/get/diva2%3A2033753/FULLTEXT01.pdf#page=43 — HTTP 404 — sweden/sweden-trip-cost
+- https://dreamcoffeeturda.ro/meniu.pdf#page=11 — unknown host — romania/romania-trip-cost
+- https://ee.co.uk/content/dam/help/terms-and-conditions/mobile/pay-as-you-go/data-sim/ee-travel-data-esim-plan-plan-and-price-guide-oct-2025.pdf#page=2 — HTTP 404 — united-kingdom/connectivity-united-kingdom
+- https://ekab.mx/es/costo-transporte/aeropuerto-cancun/zona-hotelera-cancun — HTTP 404 — mexico/cancun
+- https://ekab.mx/es/costo-transporte/merida/cenote-san-ignacio — HTTP 404 — mexico/merida
+- https://ekab.mx/es/costo-transporte/merida/uxmal — HTTP 404 — mexico/merida, mexico/mexico-14-days
+- https://ekab.mx/es/costo-transporte/valladolid/ek-balam — HTTP 404 — mexico/chichen-itza-and-valladolid
+- https://ekab.mx/es/costo-transporte/zona-hotelera-cancun/coba — HTTP 404 — mexico/day-trips-from-cancun
+- https://elchalten.tur.ar/wp-content/uploads/2026/04/MAPA-GASTRONOMICO.pdf — HTTP 404 — argentina/el-chalten
+- https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/malta-european-health-insurance-card_en — HTTP 404 — malta/entry-malta
+- https://eterhotel.rs/ — unknown host — serbia/money-serbia, serbia/nis, serbia/where-to-stay-serbia
+- https://eterhotel.rs/about-us/ — unknown host — serbia/10-days-in-serbia, serbia/14-days-in-serbia, serbia/serbia-trip-cost
+- https://eterhotel.rs/all-room-list/street-view-single-room/ — unknown host — serbia/where-to-stay-serbia
+- https://eterhotel.rs/room-list/rooms/ — unknown host — serbia/10-days-in-serbia, serbia/14-days-in-serbia, serbia/nis +2
+- https://europcar.me/en/i/T%26C-Montenegro-ENG.pdf — HTTP 404 — montenegro/montenegro-self-drive-and-coast-transfers
+- https://familiaweiss.com.ar/bariloche — HTTP 404 — argentina/bariloche
+- https://ferrybocas.com/es/prices/ — unknown host — panama/where-to-stay-bocas-town
+- https://ferrybocas.com/es/schedule/ — unknown host — panama/where-to-stay-bocas-town
+- https://fijicoralcoastsevens.com/ — unknown host — fiji/best-time-fiji, fiji/coral-coast, fiji/family-fiji +5
+- https://fijicoralcoastsevens.com/tickets/ — unknown host — fiji/festivals-and-events-fiji
+- https://fijicoralcoastsevens.com/tournament-info — unknown host — fiji/festivals-and-events-fiji, site/calendar.json (rows[968].source[1].url)
+- other: https://finikas-lines.com/ — unknown host — translation overlay
+- https://finikas-lines.com/about-us/ — unknown host — albania/sarande
+- https://food.ec.europa.eu/food-safety/food-information-consumers/mandatory-food-information_en — HTTP 404 — slovenia/food-slovenia
+- https://gardeninnresort.com/contacts/ — unknown host — armenia/where-to-stay-armenia
+- https://gjirokaster.al/accommodation?id=20 — unknown host — albania/14-days-in-albania, albania/albania-trip-cost
+- https://gocollective.dk/nyheder/gocollectives-togdrift-overgaar-til-dsb-vores-tog/ — HTTP 404 — denmark/10-days-in-denmark, denmark/14-days-in-denmark, denmark/denmark-trip-cost
+- https://gocollective.dk/wp-content/uploads/2026/01/Esbjerg-Niebull-soe-K27-Periode-2-30.03.2027-11.12.2027.pdf#page=1 — HTTP 404 — denmark/10-days-in-denmark, denmark/14-days-in-denmark, denmark/denmark-trip-cost
+- https://grandpacifichotel.com.fj/history — unknown host — fiji/suva
+- https://grandpacifichotel.com.fj/offers-events-experiences/ — unknown host — fiji/suva
+- https://granhotelbolivar.com.pe/ — unknown host — peru/where-to-stay-lima
+- https://gutenberg.net.au/ebooks01/0100111h.html — unknown host — jordan/wadi-rum
+- https://hanipazarit.al/contact/ — unknown host — albania/korca, albania/solo-female-travel-albania, albania/where-to-stay-albania
+- https://hanipazarit.al/rooms-suites/ — unknown host — albania/korca
+- https://hcandersenshus.dk/en/openinghours/ — HTTP 404 — denmark/odense
+- https://hcandersenshus.dk/en/plan-your-visit/ — HTTP 404 — denmark/odense
+- https://hcandersenshus.dk/en/ticket/ — HTTP 404 — denmark/10-days-in-denmark, denmark/14-days-in-denmark, denmark/odense
+- https://heritageireland.ie/places-to-visit/muckross-house-gardens-and-traditional-farms/ — HTTP 404 — ireland/14-days-in-ireland, ireland/killarney
+- https://history-hosting.princeton.edu/getting-to-princeton-from-nycs-penn-station — HTTP 404 — united-states/day-trips-from-new-york-city
+- https://holboxexpress.com/holbox-ferry-rates-and-departures-timetable/ — unknown host — mexico/day-trips-from-cancun
+- https://hotel-colombo.al/room/double-room/ — HTTP 404 — albania/berat, albania/money-albania, albania/where-to-stay-albania
+- https://hotel-colombo.al/room/single/ — HTTP 404 — albania/solo-female-travel-albania
+- https://hotelbricks.ge/contacts/ — unknown host — georgia/where-to-stay-georgia
+- https://ilhabelatm.com.br/contato — unknown host — brazil/day-trips-from-salvador
+- https://junglecafegalway.com/wp-content/uploads/2025/03/Jungle-full-Menu-2025-1.pdf — HTTP 404 — ireland/10-days-in-ireland, ireland/14-days-in-ireland, ireland/ireland-trip-cost
+- https://kadriorumuuseum.ekm.ee/en/visit/ — HTTP 404 — estonia/10-days-in-estonia, estonia/tallinn
+- https://labohemetirana.com/contacts/ — unknown host — albania/where-to-stay-albania
+- https://lapaz.bo/turismo/mallasa-valle-de-la-luna/ — unknown host — bolivia/day-trips-from-la-paz
+- https://laredmiraflores.pe/wp-content/uploads/2024/09/CARTA-DIGITAL-LA-RED.pdf — unknown host — peru/food-peru, peru/lima, peru/money-peru +3
+- https://likulikulagoon.com/dining/ — HTTP 404 — fiji/malolo-island
+- https://likulikulagoon.com/island-transfers/ — HTTP 404 — fiji/island-transfers-fiji, fiji/malolo-island
+- https://likulikulagoon.com/rates/ — HTTP 404 — fiji/family-fiji, fiji/fiji-14-days, fiji/food-fiji +2
+- https://livingdeserttours.com.na/ — unknown host — namibia/first-trip-namibia, namibia/money-namibia, namibia/namibia-10-days +4
+- https://lka.lodzkie.pl/Nowy-rozklad-jazdy-LKA-juz-w-niedziele-13-grudnia/ — HTTP 404 — poland/first-trip-poland
+- https://lugares.inah.gob.mx/en/node/4236 — unknown host — mexico/first-trip-mexico, mexico/mexico-10-days, mexico/mexico-14-days +2
+- https://lugares.inah.gob.mx/en/node/4252 — unknown host — mexico/mexico-14-days, mexico/mexico-7-days
+- https://lugares.inah.gob.mx/en/node/4284 — unknown host — mexico/cancun, mexico/playa-del-carmen
+- https://lugares.inah.gob.mx/en/node/4473 — unknown host — mexico/day-trips-from-mexico-city
+- https://lugares.inah.gob.mx/en/node/4704 — unknown host — mexico/day-trips-from-mexico-city
+- https://lugares.inah.gob.mx/en/node/5547 — unknown host — mexico/day-trips-from-mexico-city
+- https://lugares.inah.gob.mx/en/node/5610 — unknown host — mexico/bacalar
+- https://lugares.inah.gob.mx/en/node/5626 — unknown host — mexico/bacalar
+- https://lugares.inah.gob.mx/en/node/5693 — unknown host — mexico/tulum
+- https://lugares.inah.gob.mx/en/node/5741 — unknown host — mexico/bacalar
+- https://lugares.inah.gob.mx/en/node/5764 — unknown host — mexico/day-trips-from-mexico-city
+- https://lugares.inah.gob.mx/en/node/5793 — unknown host — mexico/mexico-7-days, mexico/oaxaca, mexico/solo-female-travel-mexico
+- https://lugares.inah.gob.mx/en/node/5811 — unknown host — mexico/tulum
+- https://lugares.inah.gob.mx/en/node/6130 — unknown host — mexico/day-trips-from-mexico-city, mexico/first-trip-mexico, mexico/mexico-14-days +3
+- https://lugares.inah.gob.mx/en/node/6252 — unknown host — mexico/bacalar
+- https://lugares.inah.gob.mx/en/node/6425 — unknown host — mexico/tulum
+- https://lugares.inah.gob.mx/en/pagina-de-elemento/1594 — unknown host — mexico/mexico-14-days, mexico/mexico-7-days, mexico/oaxaca
+- https://lugares.inah.gob.mx/es/node/4237 — unknown host — mexico/family-mexico, mexico/mexico-10-days, mexico/mexico-14-days +4
+- https://lugares.inah.gob.mx/es/node/4247 — unknown host — mexico/guadalajara, mexico/where-to-stay-guadalajara
+- https://lugares.inah.gob.mx/es/node/4252 — unknown host — mexico/first-trip-mexico, mexico/oaxaca
+- https://lugares.inah.gob.mx/es/node/4258 — unknown host — mexico/merida, mexico/mexico-10-days, mexico/mexico-14-days
+- https://lugares.inah.gob.mx/es/node/4335 — unknown host — mexico/best-time-mexico, mexico/chichen-itza-and-valladolid, mexico/day-trips-from-cancun +6
+- https://lugares.inah.gob.mx/es/node/4350 — unknown host — mexico/day-trips-from-oaxaca
+- https://lugares.inah.gob.mx/es/node/4351 — unknown host — mexico/day-trips-from-oaxaca, mexico/first-trip-mexico, mexico/mexico-14-days +2
+- https://lugares.inah.gob.mx/es/node/4360 — unknown host — mexico/day-trips-from-mexico-city
+- https://lugares.inah.gob.mx/es/node/4365 — unknown host — mexico/day-trips-from-oaxaca
+- https://lugares.inah.gob.mx/es/node/4368 — unknown host — mexico/day-trips-from-oaxaca
+- https://lugares.inah.gob.mx/es/node/4482 — unknown host — mexico/merida
+- https://lugares.inah.gob.mx/es/node/4528 — unknown host — mexico/day-trips-from-mexico-city, mexico/family-mexico, mexico/first-trip-mexico +3
+- https://lugares.inah.gob.mx/es/node/4917 — unknown host — mexico/cancun
+- https://lugares.inah.gob.mx/es/node/4955 — unknown host — latin-america/where-to-go-in-latin-america-april, latin-america/where-to-go-in-latin-america-january
+- https://lugares.inah.gob.mx/es/node/5230 — unknown host — mexico/day-trips-from-mexico-city
+- https://lugares.inah.gob.mx/es/node/5310 — unknown host — mexico/day-trips-from-mexico-city
+- https://lugares.inah.gob.mx/es/node/5381 — unknown host — mexico/mexico-10-days, mexico/mexico-14-days, mexico/playa-del-carmen
+- https://lugares.inah.gob.mx/es/node/5387 — unknown host — mexico/cancun
+- https://lugares.inah.gob.mx/es/node/5429 — unknown host — mexico/day-trips-from-oaxaca, mexico/mexico-7-days, mexico/oaxaca
+- https://lugares.inah.gob.mx/es/node/5504 — unknown host — mexico/merida
+- https://lugares.inah.gob.mx/es/node/5617 — unknown host — mexico/day-trips-from-mexico-city, mexico/mexico-14-days, mexico/mexico-7-days +1
+- https://lugares.inah.gob.mx/es/node/5678 — unknown host — mexico/day-trips-from-mexico-city, mexico/puebla
+- https://lugares.inah.gob.mx/es/node/5693 — unknown host — mexico/day-trips-from-cancun
+- https://lugares.inah.gob.mx/es/node/5779 — unknown host — mexico/cancun
+- https://lugares.inah.gob.mx/es/node/5781 — unknown host — mexico/cancun
+- https://lugares.inah.gob.mx/es/node/5786 — unknown host — mexico/day-trips-from-cancun, mexico/mexico-10-days, mexico/mexico-14-days +1
+- https://lugares.inah.gob.mx/es/node/5793 — unknown host — mexico/day-trips-from-oaxaca
+- https://lugares.inah.gob.mx/es/node/5797 — unknown host — mexico/merida, mexico/mexico-14-days
+- https://lugares.inah.gob.mx/es/node/5803 — unknown host — latin-america/where-to-go-in-latin-america-october, mexico/best-time-mexico, mexico/day-trips-from-oaxaca +5
+- https://lugares.inah.gob.mx/es/node/6138 — unknown host — mexico/day-trips-from-mexico-city
+- https://lugares.inah.gob.mx/es/node/6146 — unknown host — mexico/guadalajara, mexico/where-to-stay-guadalajara
+- https://lugares.inah.gob.mx/sites/default/files/zonasf/382_teotihuacan.pdf — unknown host — mexico/teotihuacan
+- https://mas.be/en/accessibility — HTTP 404 — belgium/antwerp
+- https://masterliveaboards.com/egypt/brothers-daedalus-elphinstone — unknown host — egypt/red-sea-diving-egypt
+- https://media.zambialii.org/media/legislation/20557/source_file/a522bf833eba3759/zm-act-si-2021-72-publication-document.pdf — unknown host — zambia/festivals-and-events-zambia, site/calendar.json (rows[1367].source.url)
+- https://misticopark.com/deals/self-guided-hanging-bridges-walk-los-lagos-hot-springs/ — HTTP 404 — costa-rica/la-fortuna-and-arenal
+- https://mobilidade.salvador.ba.gov.br/elevador-lacerda/ — unknown host — brazil/salvador
+- https://muyuna.com/en/contact/ — HTTP 404 — peru/iquitos
+- https://muzejiigalerijebd.me/bedemi-grada-budve/ — unknown host — montenegro/budva
+- https://nouveaureseau.letec.be/wp-content/uploads/2025/07/Prendre-le-Tram-avec-handicap-TEC-et-Esenca-FALC-VF2025_web.pdf#page=15 — unknown host — belgium/liege
+- https://oif.gov.hu/index.php/factsheets/information-notice-for-persons-entitled-to-a-visa-free-stay — HTTP 404 — hungary/entry-hungary
+- https://pafoschess.com/hotel-offers-2/ — unknown host — cyprus/cyprus-trip-cost
+- https://pancanal.com/en/contact-us/ — HTTP 404 — panama/panama-canal
+- https://papalote.org.mx/visita/ — HTTP 404 — mexico/family-mexico
+- https://paradisehotsprings.net/origin-and-benefits/ — HTTP 404 — costa-rica/family-costa-rica, costa-rica/la-fortuna-and-arenal
+- https://parks.canada.ca/pn-np/ab/banff/visit/securite-safety — HTTP 404 — canada/family-canada, canada/health-and-safety-canada, canada/solo-female-travel-canada
+- https://platanus.hr/dubrovnik-airport-shuttle/ — unknown host — croatia/dubrovnik, croatia/transport-croatia, croatia/where-to-stay-croatia
+- https://platanus.hr/dubrovnik-to-airport-shuttle-bus/ — unknown host — croatia/croatia-10-days, croatia/croatia-14-days, croatia/dubrovnik +2
+- https://primariasighisoara.ro/portal/mures/sighisoara/portal.nsf/pagini/peste%2B25000%2Bde%2Bpersoane%2Bau%2Bparticipat%2Bla%2Bcea%2Bdea%2Bxxxia%2Bediie%2Ba%2Bfestivalului%2Bsighisoara%2Bmedievala%2Bcomunicat%2Bde%2Bpresa-00042386 — HTTP 404 — romania/festivals-and-events-romania
+- https://prodaja.blejskiotok.si/en/item/1000047 — HTTP 404 — slovenia/bled
+- https://rabati.ge/en/news/uqme-dgheebi-2026/85 — HTTP 404 — georgia/georgia-and-armenia-2-weeks
+- https://redwoods.co.nz/info/how-to-get-there/ — unknown host — new-zealand/new-zealand-10-days, new-zealand/new-zealand-14-days
+- https://restorantbardhi.com/our-menu-1/ — unknown host — albania/10-days-in-albania, albania/14-days-in-albania, albania/albania-trip-cost
+- https://rilskimanastir.org/en/about/index.html — HTTP 404 — bulgaria/day-trips-from-sofia
+- https://royalbcmuseum.bc.ca/visit/tickets — HTTP 404 — canada/first-trip-canada, canada/vancouver
+- https://sanbuenaventuradeatitlan.com/ — unknown host — guatemala/where-to-stay-panajachel
+- https://sigulda.kebabfactory.lv/edienkarte/ — HTTP 404 — latvia/food-latvia, latvia/sigulda
+- https://sitasudtrasporti.it/campania/wp-content/uploads/sites/3/2024/02/5070_09_11_26.pdf — unknown host — italy/sorrento
+- https://skycityauckland.co.nz/sky-tower/ — unknown host — new-zealand/auckland
+- https://themobmuseum.org/visit/ — HTTP 404 — united-states/las-vegas
+- https://theseaboards.com/dining/ — unknown host — seychelles/14-days-in-seychelles, seychelles/first-trip-seychelles, seychelles/food-seychelles +2
+- https://tikalexpedition.com/en/destino/atardecer-yaxha-grupal/ — unknown host — guatemala/day-trips-from-flores
+- https://tikalexpedition.com/en/transporte-privado/ — unknown host — guatemala/day-trips-from-flores
+- https://tramwm.wienerlinien.at/documents/11594409/11607040/fahrplan-tram-18--gilt-am-24-und-31-12--burggasse-stadthalle-stadion-u-handelskai.pdf/f802d5a7-5b81-623b-c9c7-4e7c73cf421e?t=1797348959793&version=1.0#page=39 — HTTP 404 — austria/austria-10-days, austria/austria-14-days, austria/austria-trip-cost
+- https://transparencia.webservicesistemas.com.br/app/output/barreirinhas/diario/3b415dad87dedaf860e3c964a1b78fda8016c929.pdf — HTTP 404 — brazil/lencois-maranhenses
+- https://travel-europe.europa.eu/ees/faq/frequently-asked-questions_en — HTTP 404 — denmark/family-denmark
+- https://turistik.com/tours/tours-compartidos/tour-embalse-el-yeso-laguna-escondida-casa-chocolate/ — HTTP 404 — chile/day-trips-from-santiago
+- https://u.ae/en/information-and-services/social-affairs/women/public-transport-facilities-for-women- — HTTP 404 — uae/family-uae
+- https://unesco.go.ke/biosphere-reserves — unknown host — kenya/watamu
+- https://uyuni.bo/tour/uyuni-salt-flats-colored-lagoons-3-day-guided-tour/ — unknown host — bolivia/solo-female-travel-bolivia
+- https://v2.mangalemihotel.com/acommodation/ — unknown host — albania/berat, albania/where-to-stay-albania
+- https://visit.panmajack.com/en/transfers — HTTP 410 — egypt/day-trips-from-luxor
+- https://visitakagera.org/wp-content/uploads/2026/07/FAQ_Akagera-NP_compressed.pdf — HTTP 404 — rwanda/akagera, rwanda/best-time-rwanda, rwanda/day-trips-from-kigali +8
+- https://visitdubrovnik.hr/wp-content/uploads/2026/02/Odluka-o-visini-tur.pristojbe-za-2026.-s-dopunom.pdf#page=7 — HTTP 404 — croatia/dubrovnik
+- https://visitmarrakech.com/en/planning/Transportation/ — HTTP 404 — morocco/day-trips-from-marrakech, morocco/first-trip-morocco, morocco/marrakech +7
+- https://visitnamibia.com.na/central-region — HTTP 404 — namibia/self-drive-namibia
+- https://visitnyungwe.org/wp-content/uploads/sites/5/2024/06/Frequently-Asked-Questions.pdf — HTTP 404 — rwanda/best-time-rwanda, rwanda/day-trips-from-kigali, rwanda/family-rwanda +6
+- https://visitnyungwe.org/wp-content/uploads/sites/5/2025/02/2025-2026-Activity-Prices-in-Nyungwe-National-Park.pdf — HTTP 404 — rwanda/nyungwe, rwanda/solo-female-travel-rwanda
+- https://visitnyungwe.org/wp-content/uploads/sites/5/2025/02/2025_2026-Prices-for-Zipline-and-Rope-Course_Final.pdf — HTTP 404 — rwanda/nyungwe
+- https://visitnyungwe.org/wp-content/uploads/sites/5/2025/02/Nyungwe-Map-Very-Large.pdf — HTTP 404 — rwanda/nyungwe, rwanda/rwanda-9-days, rwanda/where-to-stay-rwanda
+- https://wawel.krakow.pl/en/route/castle-1st-2nd-floor-of-the-castle — HTTP 404 — poland/krakow
+- https://wildlandscampsandlodges.com/moyoni-airport-lodge/ — unknown host — tanzania/where-to-stay-arusha
+- https://www.abs.gov.rs/static/uploads/15770_zakon-o-bezbednosti-saobracaja-na-putevima-republike-srbije.pdf#page=25 — HTTP 404 — serbia/family-serbia
+- https://www.acatenangovolcano.gt/ — unknown host — guatemala/day-trips-from-antigua, guatemala/money-guatemala, guatemala/volcano-hikes-near-antigua
+- https://www.alditalk.de/tarife — HTTP 404 — germany/connectivity-germany
+- https://www.altamontcourt.com/contact — HTTP 404 — jamaica/where-to-stay-jamaica
+- https://www.ambq.gov.co/barranquilla-se-prepara-para-la-final-de-la-sudamericana-y-asi-se-conecta-su-transporte-publico/ — unknown host — colombia/barranquilla
+- https://www.anzachotel.com/ — unknown host — turkey/where-to-stay-turkey
+- https://www.architecture.org/architecturecruise — HTTP 404 — united-states/chicago
+- https://www.artuexpeditions.com/embalakai-authentic-camp-ngorongoro — unknown host — tanzania/tanzania-trip-cost
+- https://www.autopassferje.no/en/ferrypay-agreement/ — HTTP 404 — norway/norway-scenic-road-and-ferry-rules
+- https://www.bccr.fi.cr/billetes-y-monedas — HTTP 404 — costa-rica/money-costa-rica
+- https://www.bergen.kommune.no/hvaskjer/kultur-og-idrett/viser-frem-ulykkelig-kjaerlighet-i-hansatidens-bergen — HTTP 404 — norway/bergen
+- https://www.budva.travel/attraction/1 — unknown host — montenegro/budva
+- https://www.burleighbrewing.com.au/pages/visit-us — HTTP 404 — australia/gold-coast
+- https://www.businessdailyafrica.com/lifestyle/travel/Growing-Craze-For-Kitesurfing/3815716-5098276-ofca8t/index.html — HTTP 404 — kenya/best-time-kenya, kenya/diani-beach, kenya/first-trip-kenya +1
+- https://www.caa.co.zm/api/document-repository/get-folder/464/download — unknown host — zambia/entry-zambia
+- https://www.cafebar21.fi/yhteystiedot — HTTP 404 — finland/rovaniemi
+- https://www.calgarystampede.com/superpass — HTTP 404 — canada/calgary, canada/festivals-and-events-canada
+- https://www.calgarytransit.com/safety.html — HTTP 404 — canada/solo-female-travel-canada
+- https://www.calgaryzoo.com/plan-your-visit/hours-admission/ — HTTP 404 — canada/calgary
+- https://www.cbsa-asfc.gc.ca/services/arrivecan-eng.html — HTTP 404 — canada/entry-canada
+- https://www.cd.cz/assets/typy-jizdenek/mezinarodni-jizdenky/interrail-pass-price-list-valid-from-5--1--2026.pdf#page=1 — HTTP 404 — finland/10-days-in-finland, finland/14-days-in-finland, finland/finland-trip-cost
+- https://www.cdc.gov/malaria/travelers/country_table/o.html — HTTP 404 — oman/family-oman
+- other: https://www.centralbank.go.ke/uploads/weekly_bulletin/816739182_Weekly%20Bulletin%20Week%20Ending%20November%2013,%202026.pdf — HTTP 404 — kenya/kenya-trip-cost
+- https://www.chocolatesparati.net/nosotros-2/historia/ — unknown host — bolivia/food-bolivia
+- other: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_Estatal_de_Hacienda_%28Ref_dto_884_aprob_LXVI_Legis_8_dic_2025_PO_Extra_10_dic_2025 — HTTP 404 — site/tourist-tax.json (rows[78].items[5].source)
+- https://www.darwinairport.com.au/parking-and-transport/transport-options — unknown host — australia/darwin, australia/transport-australia
+- https://www.dpshtrr.al/sites/default/files/downloads/2026-12/Ligj%20nr.%208378%2C%20dat%C3%AB%2022.07.1998%20-%20KODI%20RRUGOR%20I%20REPUBLIK%C3%8BS%20S%C3%8B%20SHQIP%C3%8BRIS%C3%8B%2C%20i%20ndryshuar%20%281%29.pdf — unknown host — albania/family-albania
+- https://www.drydock.co.za/wp-content/uploads/2026/11/Drydock-Lunch-Dinner-Menu-Nov-2026.pdf — HTTP 404 — south-africa/food-south-africa, south-africa/garden-route, south-africa/south-africa-14-days +1
+- https://www.drydock.co.za/wp-content/uploads/2026/11/Drydock-Wine-Beverages-Nov-2026.pdf — HTTP 404 — south-africa/south-africa-trip-cost
+- other: https://www.ecb.europa.eu/euro.html — HTTP 404 — slovenia/slovenia-trip-cost
+- https://www.ecotrax.com.fj/bookings — unknown host — fiji/coral-coast, fiji/family-fiji, fiji/fiji-10-days +3
+- https://www.education.govt.nz/school-terms-and-holidays-dates — HTTP 404 — new-zealand/best-time-new-zealand, new-zealand/family-new-zealand, new-zealand/festivals-and-events-new-zealand
+- https://www.elysium.gr/en — HTTP 404 — greece/rhodes
+- https://www.faredhotestutehau.com/online-reservation/ — HTTP 404 — french-polynesia/french-polynesia-10-days, french-polynesia/french-polynesia-14-days
+- https://www.fiji.gov.fj/fiji-declares-national-state-of-disaster-as-el-nino-drought-reaches-crisis-level/ — unknown host — fiji/best-time-fiji, fiji/family-fiji, fiji/fiji-14-days +5
+- https://www.fijiwomen.com/wp-content/uploads/2026/11/fijiprevalencestudy2025SummaryReport.pdf#page=27 — HTTP 404 — fiji/health-and-safety-fiji, fiji/solo-female-travel-fiji
+- https://www.gacetaoficial.gob.pa/storage/gacetas/2025/01/30201/109984.pdf — unknown host — panama/entry-panama
+- https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/152968 — HTTP 404 — bolivia/family-bolivia
+- https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280892 — HTTP 404 — bolivia/day-trips-from-uyuni
+- https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992 — HTTP 404 — bolivia/entry-bolivia, site/entry-table.json (rows[44].official), site/entry-table.json (rows[44].yours.de.sources[0]) +13
+- https://www.gasthof-simony.at/en/ — unknown host — austria/hallstatt, austria/where-to-stay-austria
+- https://www.glenbow.org/visit/ — HTTP 404 — canada/calgary
+- https://www.grimaldi-lines.com/en/destinations/greece/corfu/ — HTTP 404 — greece/corfu
+- https://www.grutastolantongo.com.mx/como-llegar.html — HTTP 404 — mexico/day-trips-from-mexico-city
+- https://www.grutastolantongo.com.mx/costos.html — HTTP 404 — mexico/day-trips-from-mexico-city
+- https://www.hadleyshotel.com.au/contact-us — unknown host — australia/where-to-stay-australia
+- https://www.haighschocolates.com.au/our-story — unknown host — australia/adelaide
+- https://www.hanigjelit.com/sq/faqja-kryesore/ — HTTP 404 — albania/korca, albania/where-to-stay-albania
+- https://www.help.cbp.gov/s/article/Article-1870?language=en_US — HTTP 404 — united-states/entry-united-states
+- https://www.hercegfest.me/en/locations/ — unknown host — montenegro/herceg-novi
+- https://www.homebaked.org.uk/our-story — HTTP 404 — united-kingdom/liverpool
+- https://www.honolulu.gov/bfs/wp-content/uploads/sites/62/2026/01/FAQ-Revise-01-2026-v2.pdf — HTTP 404 — united-states/honolulu
+- https://www.hotelaeropuerto.com.mx/ — unknown host — mexico/where-to-stay-mexico-city
+- https://www.hotelelturista.com/ — unknown host — peru/where-to-stay-arequipa
+- https://www.hotelgranodeoro.com/contact — HTTP 404 — costa-rica/where-to-stay-costa-rica, costa-rica/where-to-stay-san-jose
+- https://www.hotelmainao.com/es/ — unknown host — ecuador/ecuador-10-days, ecuador/ecuador-trip-cost
+- https://www.hotelmainao.com/es/tarifas/ — unknown host — ecuador/ecuador-10-days, ecuador/ecuador-trip-cost, ecuador/family-ecuador +1
+- https://www.hotelmichaelson.com/kaip-mus-rasti — HTTP 404 — lithuania/klaipeda, lithuania/where-to-stay-lithuania
+- https://www.hotelveliera.com/about/ — unknown host — albania/durres, albania/where-to-stay-albania
+- https://www.hotelzala.com/datoteke/nav_web/207_HRANA-ANG-print-6.pdf#page=1 — HTTP 404 — slovenia/slovenia-trip-cost
+- https://www.inkaterra.com/inkaterra/el-mapi-by-inkaterra/ — HTTP 404 — peru/peru-trip-cost, peru/where-to-stay-peru
+- https://www.ivars.com/acres-of-clams — HTTP 404 — united-states/seattle
+- https://www.javahouseafrica.com/locations/ — HTTP 404 — kenya/kenya-10-days, kenya/kenya-trip-cost
+- https://www.karnegaribaldi.com.mx/menu/ — unknown host — mexico/day-trips-from-guadalajara
+- https://www.kenyaforestservice.org/arabuko-sokoke-forest-kenya/ — unknown host — kenya/first-trip-kenya, kenya/watamu
+- https://www.kingofdonair.ca/content/user_files/2024/10/24-KOD-MENU-WEB.pdf — HTTP 404 — canada/food-canada
+- https://www.kk.dk/borger/pasning-og-skole/skole-og-fritid/ferie-og-fridage — HTTP 404 — denmark/best-time-denmark
+- https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/admission-charges.html — HTTP 404 — denmark/copenhagen-stockholm-oslo-2-weeks
+- https://www.latvia.travel/en/city/saulkrasti — HTTP 404 — latvia/day-trips-from-riga
+- https://www.lausanne.ch/dam/jcr%3Ad04a62c3-239a-4935-af6b-611bb4cf46a3/Infos_TS.pdf — unknown host — switzerland/lausanne, switzerland/switzerland-trip-cost, switzerland/where-to-stay-switzerland
+- https://www.lausanne.ch/guet-cathedrale — unknown host — switzerland/lausanne
+- https://www.lausanne.ch/officiel/administration/logement-environnement-et-architecture/architecture-et-logement/etablissements-publics/vieil-ouchy.html — unknown host — switzerland/food-switzerland, switzerland/lausanne
+- https://www.liikenneturva.fi/en/road-safety/child-car-seats/ — HTTP 404 — finland/family-finland
+- https://www.livingdeserttours.com.na — unknown host — namibia/day-trips-from-swakopmund, namibia/family-namibia, namibia/namibia-7-days +3
+- https://www.losnotables.com.ar/cartas/carta-el-federal.pdf — unknown host — argentina/argentina-trip-cost, argentina/first-trip-argentina
+- https://www.lpp.si/sites/www.jhl.si/files/dokumenti/cenik_vozovnic_v_mestnem_in_integriranem_pot._prom._in_cenik_mesecnih_in_letnih_imenskih_voz._v_medkr._pot._prom._oktober_2025__0.pdf#page=1 — HTTP 404 — slovenia/slovenia-trip-cost
+- https://www.luontoon.fi/en/destinations/nuuksio-national-park/directions — HTTP 404 — finland/day-trips-from-helsinki
+- https://www.matterhornterminal.ch/en/ — HTTP 404 — switzerland/transport-switzerland
+- https://www.mcc.gov.mg/Actualit%C3%A9s/post/946 — unknown host — madagascar/day-trips-from-antananarivo
+- https://www.mcg.org.au/australian-sports-museum-mcg-tours/plan-visit/tickets — unknown host — australia/australia-14-days, australia/australia-and-new-zealand-3-weeks
+- https://www.mcg.org.au/plan-a-visit/get-to-the-mcg — unknown host — australia/australia-14-days
+- https://www.melaobakery.com/menu/ — HTTP 404 — united-states/orlando
+- https://www.milanocastello.it/en/content/tickets — HTTP 404 — italy/milan
+- https://www.minoan.gr/en/routes — HTTP 404 — greece/heraklion
+- https://www.mme.gov.na/files/publications/528_A4_TWYFELFONTEIN_en.pdf — unknown host — namibia/damaraland, namibia/namibia-14-days
+- https://www.mmstadium.com/attraction/stadium-tours-2/ — unknown host — south-africa/durban
+- https://www.mpi.govt.nz/bring-send-to-nz/bringing-and-posting-items-to-nz/check-if-you-can-bring-or-send-an-item-to-nz/food/meals-and-ingredients/ — HTTP 404 — australia/australia-and-new-zealand-3-weeks
+- https://www.nairobimarathon.com/faqs.html — HTTP 404 — kenya/festivals-and-events-kenya
+- https://www.newgoreme.com/cappadocia-airport-transfers/ — HTTP 404 — turkey/cappadocia
+- https://www.oebb.at/de/fahrplan/baustelleninformation/bauarbeiten-deutsche-bahn/bauarbeiten-deutsche-bahn-2027 — HTTP 404 — austria/austria-10-days, austria/austria-14-days, austria/best-time-austria +6
+- https://www.orange.ma/Recharges/Pass-Internet — HTTP 404 — morocco/connectivity-morocco
+- https://www.pascalnovisad.rs/wp-content/uploads/2024/11/Menu-english.pdf#page=8 — HTTP 404 — serbia/serbia-trip-cost
+- https://www.pecsibazilika.hu/en — unknown host — hungary/pecs
+- other: https://www.peninsulanepal.com/ — unknown host — translation overlay
+- https://www.plazahotelsmalta.com/contactus.php — HTTP 410 — malta/malta-trip-cost
+- https://www.publictransport.com.mt/file.aspx?f=40721#page=1 — HTTP 404 — malta/14-days-in-malta
+- https://www.rhb.ch/fileadmin/user_upload/redaktion/Dokumente/Verkaufshandbuch/SalesManual_RhB_2026_EN.pdf#page=14 — HTTP 404 — switzerland/transport-switzerland
+- https://www.riverside-shuttle.com/arusha-to-nairobi-shuttle — unknown host — tanzania/nairobi-to-arusha
+- https://www.rovehotels.com/en/offer/beach-staycation/ — HTTP 404 — uae/money-uae, uae/ras-al-khaimah
+- https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt — HTTP 410 — germany/best-time-germany, germany/festivals-and-events-germany
+- https://www.sallylunns.co.uk/ — unknown host — united-kingdom/bath, united-kingdom/food-united-kingdom, united-kingdom/united-kingdom-14-days
+- https://www.samburureserve.com/ — unknown host — kenya/samburu
+- https://www.santacruzdetenerife.es/web/servicios-municipales/fiestas/noticias/noticia/santa-cruz-retrasa-dos-semanas-el-inicio-de-las-actividades-de-celebracion-del-carnaval-2027 — HTTP 404 — spain/tenerife
+- https://www.santamonica.gov/topic-explainers/transient-occupancy-tax — HTTP 404 — united-states/los-angeles
+- https://www.sars.gov.bg/wp-content/uploads/2026/02/%D0%97%D0%94%D0%92%D0%9F.pdf#page=51 — HTTP 404 — bulgaria/bulgaria-self-drive-and-vignette
+- https://www.serenahotels.com/offers/serena-adventure-air-package — HTTP 404 — kenya/amboseli, kenya/laikipia-and-ol-pejeta, kenya/where-to-stay-kenya
+- https://www.service-public.pf/dtt/wp-content/uploads/sites/47/2025/01/T1_CRPF_20250130.pdf — HTTP 404 — french-polynesia/family-french-polynesia, french-polynesia/health-and-safety-french-polynesia
+- https://www.sigatokariver.com/ — unknown host — fiji/coral-coast
+- https://www.spruengli.ch/images/spruengli-welt/medien/medienmitteilungen/60-jahre-luxemburgerli.pdf#page=1 — HTTP 404 — switzerland/zurich
+- https://www.stadtgeschichtliches-museum-leipzig.de/en/visit/our-museums/monument-of-the-battle-of-the-nations — HTTP 404 — germany/leipzig
+- https://www.swanvalley.com.au/ — unknown host — australia/perth
+- https://www.takamakarum.com/visit — HTTP 404 — seychelles/food-seychelles, seychelles/south-mahe
+- https://www.theshelbourne.com/contact-us/ — HTTP 404 — ireland/where-to-stay-ireland
+- https://www.thjodminjasafn.is/english/visit/opening-hours-and-admission — HTTP 404 — iceland/10-days-in-iceland, iceland/family-iceland
+- https://www.tommydinics.com/menu — HTTP 404 — united-states/philadelphia
+- https://www.tourainevaldeloire.com/en/offers/hotel-oceania-lunivers-tours-tours-en-5152524/ — unknown host — france/where-to-stay-france
+- https://www.tourainevaldeloire.com/en/preparing-your-stay/accommodation/all-accommodation/le-grand-hotel-tours-tours-en-5152291/ — unknown host — france/france-14-days, france/where-to-stay-france
+- https://www.varsom.no/en/avalanche/avalanche-warnings/ — HTTP 404 — norway/voss
+- https://www.vasttrafik.se/en/travel-with-us/timetables/ — HTTP 404 — sweden/best-time-sweden
+- https://www.vedur.is/um-vi/frettir/varasamar-adstaedur-vid-spord-solheimajokuls — HTTP 404 — iceland/vik
+- https://www.ventspilsreiss.lv/lv/kustibas-saraksti/starppils%C4%93tu-un-novada-mar%C5%A1ruti/liepaja/ — HTTP 404 — latvia/latvia-trains-and-coaches
+- https://www.viacaoultra.com.br/ — unknown host — brazil/day-trips-from-sao-paulo
+- https://www.visitmonaco.com/Documents-Site/Monaco_Malin.pdf — HTTP 404 — france/nice
+- https://www.vr.fi/en/discounts-on-train-tickets/children — HTTP 404 — finland/family-finland
+- https://www.zanrevenue.org/tax/hotel-levy — unknown host — tanzania/money-tanzania, tanzania/solo-female-travel-tanzania, tanzania/tanzania-10-days +7
+- https://www3.santoandre.sp.gov.br/fip/como-chegar/ — HTTP 404 — brazil/day-trips-from-sao-paulo
+- https://www3.santoandre.sp.gov.br/turismosantoandre/museu-castelo/ — HTTP 404 — brazil/day-trips-from-sao-paulo
+- https://www3.santoandre.sp.gov.br/turismosantoandre/relogio-da-estacao/ — HTTP 404 — brazil/day-trips-from-sao-paulo
+- https://www3.santoandre.sp.gov.br/turismosantoandre/wp-content/uploads/2025/07/Anexo-Unico-Segunda-Revisao-do-Plano-Diretor-de-Turismo-de-Santo-Andre.pdf — HTTP 404 — brazil/day-trips-from-sao-paulo
+- other: https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2026.pdf — HTTP 404 — tanzania/tanzania-trip-cost, tanzania/where-to-stay-tanzania, tanzania/zanzibar-beaches
+- other: https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2027.pdf — HTTP 404 — tanzania/tanzania-10-days, tanzania/tanzania-trip-cost, tanzania/where-to-stay-tanzania +1
+
+## 古い料金（33件。1つの料金表を複数の記事で使っているものはまとめて1件でよい）
+
+- europe/where-to-go-in-europe-july `answer` checked None (guide check): … Ring Road and a bus into the highlands at Landmannalaugar. A mid-range day costs about **EUR 255** a person in Switzerland, EUR 285 in Icelan…
+- europe/where-to-go-in-europe-july `sections[0].paragraphs[1]` checked None (guide check): … | --- | | Switzerland: Interlaken and the high trails | Warm valleys, thundery showers | EUR 255 | Montreux Jazz Festival, 2-17 July 2027 | |…
+- europe/where-to-go-in-europe-july `sections[0].paragraphs[2]` checked None (guide check): …ith two in a room, and divide it by ten: that is the number above, rounded to the nearest EUR 5. Beds, meals, transport on the route, sights…
+- europe/where-to-go-in-europe-july `sections[1].paragraphs[3]` checked None (guide check): …ends with four nights in Interlaken after Zurich and Lucerne. That route comes to about **EUR 255 per person per day** in our [Switzerland tri…
+- europe/where-to-go-in-europe-july `sections[2].paragraphs[2]` checked None (guide check): …kishólmur to Vík. The shorter ten-day route along the south coast is the one behind the **EUR 285 per person per day** in our [Iceland trip-co…
+- europe/where-to-go-in-europe-july `sections[3].paragraphs[3]` checked None (guide check): …era tickets, give Turku’s three nights to Savonlinna instead. As written it costs about **EUR 195 per person per day** in our [Finland trip-co…
+- europe/where-to-go-in-europe-july `sections[4].paragraphs[3]` checked None (guide check): …ys-in-denmark) stays in Aalborg, and Skagen is a long day trip by train from there. The **EUR 220 per person per day** in our [Denmark trip-co…
+- europe/where-to-go-in-europe-july `faqs[4].a` checked None (guide check): Seven mid-range days for one person, sharing a room, come to roughly EUR 1,365 in Finland, EUR 1,540 in Denmark, EUR 1,785 …
+- rwanda/solo-female-travel-rwanda `sections[5].paragraphs[3]` price list dated 2019-12-31: …rt transfer included; on day 2 take a taxi to Nyabugogo (about 11 km, RWF 8,500 on RURA's 2019 tariff) and the morning bus to Musanze (RWF 3,821);…
+- brazil/foz-do-iguacu `sections[3].paragraphs[2]` price list dated 2025-12-31: …s R$254 a person in tickets (R$134 and R$120), or about R$640 with the Macuco boat at the 2025 price, before lunch and the ride across the bridge…
+- brazil/foz-do-iguacu `faqs[0].a` price list dated 2025-12-31: …the falls (R$134) and Parque das Aves (R$120), or about R$640 with the Macuco boat at its 2025 price of R$384, before lunch and the ride across t…
+- rwanda/rwanda-trip-cost `sections[3].paragraphs[0]` price list dated 2024-12-31: …. Add USD 60 per vehicle for each airport–hotel transfer on day one and day ten (the same 2024 price list), and the USD 10 Akagera vehicle fee: U…
+- rwanda/transport-rwanda `answer` price list dated 2019-12-31: …icle. From the airport, a taxi from the airport ranks costs about **RWF 9,200** on RURA's 2019 tariff for the 12 km into the centre, or book a tra…
+- rwanda/transport-rwanda `faqs[0].a` price list dated 2019-12-31: Take an airport taxi from the ranks outside arrivals, at any hour: on RURA's 2019 tariff the 12 km to the city centre costs about RWF…
+- rwanda/kigali `answer` price list dated 2019-12-31: …gera on the nine-day route. An airport taxi costs about RWF 9,200 to the centre on RURA's 2019 tariff. International adults pay RWF 15,000 at Kand…
+- rwanda/kigali `sections[6].paragraphs[0]` price list dated 2019-12-31: …kswagen's mobility service, the two operators Rwanda Airports Company lists. Under RURA's 2019 tariff, taxi fares are regulated by distance: RWF 1…
+- rwanda/kigali `airport.onward` price list dated 2019-12-31: …TAK or Move taxi from the ranks outside arrivals, about RWF 9,200 to the centre on RURA's 2019 tariff, or book a USD 60 transfer (Visit Rwanda's 2…
+- bolivia/bolivia-trip-cost `sections[2].bullets[2]` price list dated 2018-12-31: …en the airport and central La Paz on days 1, 6, 10 and 11 (BOB 62 a car each way in ATT's 2018 tariff), the two lake buses (USD 7 each, plus BOB 2…
+- bolivia/transport-bolivia `sections[2].paragraphs[0]` price list dated 2018-12-31: …nd a radio taxi, whose company name and telephone number are on the roof. The regulator's 2018 tariff gives BOB 62 to the centre and BOB 67 to Sop…
+- poland/zakopane `faqs[1].a` price list dated 2025-12-31: PLN 11 a day, PLN 5.50 reduced, or PLN 55 for seven days, under the park's 2025 tariff.
+- rwanda/where-to-stay-kigali `answer` price list dated 2019-12-31: …side arrivals at any hour, with a ride to the centre estimated at **RWF 9,200** using the 2019 tariff. Check the current fare before boarding. On …
+- cyprus/food-cyprus `sections[1].paragraphs[1]` price list dated 2025-12-31: In supermarkets halloumi cost €13.70 to €16.50 a kilo in the tourism ministry's March 2025 price list, a good souvenir if you can keep it coo…
+- zambia/zambia-safari-park-fees `sections[0].paragraphs[2]` price list dated 2023-12-31: These are the amounts on DNPW's 2023 fee sheet, still the latest published; camps suc…
+- zimbabwe/harare `sections[5].paragraphs[0]` price list dated 2025-12-31: …budget choice: about USD 70 a night for a standard double or twin, bed only, on its March 2025 rate sheet, with breakfast from about USD 5.
+- zimbabwe/harare `hotelBases[0].hotels[0].rate` price list dated 2025-12-31: About USD 70 per night for a standard double or twin, bed only, on the hotel's March 2025 rate sheet (VAT and levy included); breakfast fro…
+- zimbabwe/where-to-stay-zimbabwe `sections[6].paragraphs[1]` price list dated 2025-12-31: …*N1 Hotel Samora Machel** lists a standard double at about USD 70, bed only, on its March 2025 rate sheet; **Cresta Oasis** on the edge of the c…
+- zimbabwe/where-to-stay-zimbabwe `hotelBases[5].hotels[0].rate` price list dated 2025-12-31: About USD 70 per night for a standard double, bed only, on the March 2025 rate sheet.
+- bolivia/where-to-stay-la-paz `sections[0].paragraphs[2]` price list dated 2018-12-31: | Area | What it is like | Getting around | Airport taxi (ATT 2018 tariff) | Room, a night | Best for | | --- | --- | …
+- italy/where-to-stay-italy `faqs[4].a` price list dated 2025-12-31: Of the four cities compared here, Venice had the highest average room rate in 2025 at about EUR 251. Milan averaged EUR 208, Fl…
+- czechia/czechia-trip-cost `sections[2].paragraphs[0]` price list dated 2025-12-31: …e: **Opitzův dům** at **CZK 2,460** a night with breakfast and the tourist tax (its April 2025 price list), **Pension Gardena** at **CZK 2,680**,…
+- netherlands/money-netherlands `sections[2].paragraphs[1]` price list dated 2024-12-31: …night, subject to confirmation | | Delft | EUR 4.50 per person per night in the published 2024 tariff. Check your stay dates | | Maastricht | EUR …
+- peru/peru-classic-route `sections[9].paragraphs[2]` price list dated 2025-12-31: …each), three taxi rides on day 2 at about S/17 a ride for both of you, based on published 2025 fares, and Inca Rail's 2027 fares from Ollantaytam…
+- rwanda/where-to-stay-kigali `sections[4].paragraphs[1]` price list dated 2019-12-31: | To | Distance from KGL | Taxi estimate using 2019 rates | Hotel transfer | | --- | --- | --- | --- |…
