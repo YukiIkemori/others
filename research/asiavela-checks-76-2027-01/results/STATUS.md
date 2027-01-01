@@ -2,11 +2,11 @@
 
 ## 再開地点
 
-次は leads.md 76行目の austria。
+次は leads.md 78行目の croatia。
 
-保存済み 261 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 273 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
-- leads.md の候補は箇条書き66行。完了 53 行、部分完了 0 行（なし）。未完の行番号は 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, 97, 98, 99。
+- leads.md の候補は箇条書き66行。完了 54 行、部分完了 0 行（なし）。未完の行番号は 78, 82, 84, 86, 88, 90, 92, 94, 96, 97, 98, 99。
 - 期限 0/92。残り 1–92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
@@ -38,7 +38,8 @@
 | [peru](peru.jsonl) | 11 | 2 | 0 | 7 | 0 | 2 | 2027-01-01 18:12 JST | 67 |
 | [canada](canada.jsonl) | 8 | 5 | 0 | 3 | 0 | 0 | 2027-01-01 18:12 JST | 69 |
 | [netherlands](netherlands.jsonl) | 6 | 0 | 0 | 6 | 0 | 0 | 2027-01-01 18:14 JST | 74 |
-| 計 | 261 | 46 | 0 | 151 | 1 | 63 | | |
+| [austria](austria.jsonl) | 12 | 7 | 0 | 3 | 1 | 1 | 2027-01-01 18:14 JST | 76 |
+| 計 | 273 | 53 | 0 | 154 | 2 | 64 | | |
 
 ## 対象の内訳
 
@@ -46,7 +47,7 @@
 
 - 候補あり 69 か国　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、iceland、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
 - 国別候補なし 7 か国　azerbaijan、bahrain、cuba、dominican-republic、qatar、tunisia、uruguay
-- 候補ありのうち未保存　albania、argentina、armenia、austria、belgium、bolivia、botswana、brazil、bulgaria、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、estonia、fiji、finland、french-polynesia、georgia、guatemala、hungary、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、montenegro、namibia、norway、oman、panama、poland、romania、rwanda、serbia、seychelles、slovenia、south-africa、sweden、tanzania、zambia、zimbabwe
+- 候補ありのうち未保存　albania、argentina、armenia、belgium、bolivia、botswana、brazil、bulgaria、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、estonia、fiji、finland、french-polynesia、georgia、guatemala、hungary、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、montenegro、namibia、norway、oman、panama、poland、romania、rwanda、serbia、seychelles、slovenia、south-africa、sweden、tanzania、zambia、zimbabwe
 
 ## 照合方法
 
@@ -54,4 +55,4 @@
 
 最終再照合 2027-01-01 18:11 JST。main は 07d1ac28c785fed848cbb26a51a78dff055ca1fd、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事と入国表に変更なし。
 
-others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 40 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
+others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 45 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
