@@ -18,7 +18,7 @@
 | 区分 | 判定数 | wrong | will_change | correct | already_fixed | unverified | A・B独立検収 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 優先調査（安全・元日） | 89 | 11 | 0 | 56 | 0 | 22 | 11 |
-| leads 残り | 275 | 50 | 0 | 163 | 4 | 58 | 40 |
+| leads 残り | 275 | 50 | 0 | 163 | 5 | 57 | 40 |
 | 期限 | 144 | 9 | 1 | 97 | 0 | 37 | 9 |
 | リンク | 526 | 11 | 0 | 171 | 0 | 344 | 11 |
 | 料金 | 67 | 0 | 0 | 59 | 2 | 6 | 0 |
@@ -58,7 +58,7 @@
 | [hungary](hungary.jsonl) | 15 | 3 | 0 | 12 | 0 | 0 | 2027-01-01 19:17 JST | 88 D30 D35 |
 | [poland](poland.jsonl) | 10 | 2 | 0 | 6 | 1 | 1 | 2027-01-01 19:18 JST | 90 F20 |
 | [denmark](denmark.jsonl) | 7 | 0 | 0 | 4 | 0 | 3 | 2027-01-01 19:17 JST | 92 D21 |
-| [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:19 JST | 94 |
+| [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 1 | 0 | 2027-01-01 19:18 JST | 94 |
 | [estonia](estonia.jsonl) | 20 | 2 | 0 | 14 | 0 | 4 | 2027-01-01 19:17 JST | 96 D24 D25 D26 D27 D28 D29 |
 | [malta](malta.jsonl) | 13 | 2 | 0 | 9 | 0 | 2 | 2027-01-01 18:29 JST | 97 D58 D59 |
 | [slovenia](slovenia.jsonl) | 13 | 0 | 0 | 11 | 1 | 1 | 2027-01-01 19:18 JST | 98 D75 |
@@ -88,7 +88,7 @@
 | [links-montenegro](links-montenegro.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:40 JST | L13 L14 L15 L44 L139 L194 L232 |
 | [links-georgia](links-georgia.jsonl) | 4 | 0 | 0 | 3 | 0 | 1 | 2027-01-01 18:40 JST | L10 L72 L151 |
 | [links-costa-rica](links-costa-rica.jsonl) | 9 | 0 | 0 | 5 | 0 | 4 | 2027-01-01 18:40 JST | L17 L20 L136 L145 L192 L237 |
-| [links-sweden](links-sweden.jsonl) | 4 | 0 | 0 | 1 | 0 | 3 | 2027-01-01 18:41 JST | L12 L30 L301 |
+| [links-sweden](links-sweden.jsonl) | 4 | 0 | 0 | 1 | 0 | 3 | 2027-01-01 19:18 JST | L12 L30 L301 |
 | [links-botswana](links-botswana.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 18:41 JST | L23 L24 L25 L27 |
 | [links-czechia](links-czechia.jsonl) | 4 | 0 | 0 | 2 | 0 | 2 | 2027-01-01 19:17 JST | L18 |
 | [links-tanzania](links-tanzania.jsonl) | 7 | 0 | 0 | 4 | 0 | 3 | 2027-01-01 18:42 JST | L22 L182 L190 L280 L307 L312 L313 |
@@ -146,7 +146,7 @@
 | [brazil](brazil.jsonl) | 5 | 0 | 0 | 2 | 2 | 1 | 2027-01-01 19:08 JST | F10 F11 |
 | [zambia](zambia.jsonl) | 11 | 0 | 0 | 10 | 0 | 1 | 2027-01-01 19:10 JST | F23 |
 | [bolivia](bolivia.jsonl) | 6 | 0 | 0 | 5 | 0 | 1 | 2027-01-01 19:10 JST | F18 F19 F28 |
-| 計 | 1101 | 81 | 1 | 546 | 6 | 467 | | |
+| 計 | 1101 | 81 | 1 | 546 | 7 | 466 | | |
 
 ## 対象の内訳
 
@@ -180,7 +180,7 @@ main 更新で追加の12か国に英文の変更があり、採用版の303記�
 - A班　ireland、czechia、belgium、sweden
 - B班　estonia、hungary、poland、norway
 - C班　denmark、slovenia、malta、finland
-- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia、belgium、norway
-- 旧版で保存中、再照合の反映待ち　malta、sweden、finland
+- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia、belgium、norway、sweden
+- 旧版で保存中、再照合の反映待ち　malta、finland
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
