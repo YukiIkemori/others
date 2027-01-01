@@ -4,10 +4,10 @@
 
 次は期限 D1 の argentina。
 
-保存済み 369 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 371 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
-- 期限 6/92。残り 1–4、11–92。
+- 期限 7/92。残り 1–4、12–92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
 
@@ -51,7 +51,8 @@
 | [malta](malta.jsonl) | 7 | 1 | 0 | 4 | 0 | 2 | 2027-01-01 18:20 JST | 97 |
 | [slovenia](slovenia.jsonl) | 10 | 0 | 0 | 8 | 1 | 1 | 2027-01-01 18:22 JST | 98 |
 | [finland](finland.jsonl) | 7 | 1 | 0 | 4 | 0 | 2 | 2027-01-01 18:22 JST | 99 |
-| 計 | 369 | 61 | 0 | 224 | 3 | 81 | | |
+| [bulgaria](bulgaria.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:23 JST | D11 |
+| 計 | 371 | 61 | 0 | 226 | 3 | 81 | | |
 
 ## 対象の内訳
 
@@ -59,7 +60,7 @@
 
 - 候補あり 69 か国　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、iceland、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
 - 国別候補なし 7 か国　azerbaijan、bahrain、cuba、dominican-republic、qatar、tunisia、uruguay
-- 候補ありのうち未保存　albania、argentina、armenia、bolivia、botswana、brazil、bulgaria、chile、colombia、costa-rica、cyprus、ecuador、fiji、french-polynesia、georgia、guatemala、jamaica、jordan、kenya、latvia、lithuania、madagascar、mauritius、montenegro、namibia、oman、panama、romania、rwanda、serbia、seychelles、south-africa、tanzania、zambia、zimbabwe
+- 候補ありのうち未保存　albania、argentina、armenia、bolivia、botswana、brazil、chile、colombia、costa-rica、cyprus、ecuador、fiji、french-polynesia、georgia、guatemala、jamaica、jordan、kenya、latvia、lithuania、madagascar、mauritius、montenegro、namibia、oman、panama、romania、rwanda、serbia、seychelles、south-africa、tanzania、zambia、zimbabwe
 
 ## 調査分担
 
@@ -69,7 +70,7 @@
 |---|---|---|---|
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
-| 期限 | — | austria | belgium |
+| 期限 | — | austria、bulgaria | belgium |
 
 ## 照合方法
 
