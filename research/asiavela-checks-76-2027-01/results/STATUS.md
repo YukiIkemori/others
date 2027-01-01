@@ -2,12 +2,12 @@
 
 ## 再開地点
 
-次は期限 D24 の estonia。
+次は期限 D31 の finland。
 
-保存済み 400 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 410 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
-- 期限 29/92。残り 24–29、31、34、36–38、40–56、58–92。
+- 期限 35/92。残り 31、34、36–38、40–56、58–92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
 
@@ -47,7 +47,7 @@
 | [poland](poland.jsonl) | 8 | 2 | 0 | 5 | 0 | 1 | 2027-01-01 18:18 JST | 90 |
 | [denmark](denmark.jsonl) | 7 | 0 | 0 | 4 | 0 | 3 | 2027-01-01 18:24 JST | 92 D21 |
 | [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:19 JST | 94 |
-| [estonia](estonia.jsonl) | 10 | 0 | 0 | 9 | 0 | 1 | 2027-01-01 18:19 JST | 96 |
+| [estonia](estonia.jsonl) | 20 | 2 | 0 | 14 | 0 | 4 | 2027-01-01 18:26 JST | 96 D24 D25 D26 D27 D28 D29 |
 | [malta](malta.jsonl) | 7 | 1 | 0 | 4 | 0 | 2 | 2027-01-01 18:20 JST | 97 |
 | [slovenia](slovenia.jsonl) | 10 | 0 | 0 | 8 | 1 | 1 | 2027-01-01 18:22 JST | 98 |
 | [finland](finland.jsonl) | 7 | 1 | 0 | 4 | 0 | 2 | 2027-01-01 18:22 JST | 99 |
@@ -58,7 +58,7 @@
 | [colombia](colombia.jsonl) | 1 | 0 | 0 | 1 | 0 | 0 | 2027-01-01 18:25 JST | D15 D16 D17 |
 | [ecuador](ecuador.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:26 JST | D22 D23 |
 | [lithuania](lithuania.jsonl) | 1 | 0 | 0 | 1 | 0 | 0 | 2027-01-01 18:26 JST | D57 |
-| 計 | 400 | 63 | 0 | 243 | 3 | 91 | | |
+| 計 | 410 | 65 | 0 | 248 | 3 | 94 | | |
 
 ## 対象の内訳
 
@@ -76,7 +76,7 @@
 |---|---|---|---|
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
-| 期限 | argentina、colombia、ecuador | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania | belgium、chile、czechia |
+| 期限 | argentina、colombia、ecuador | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania | belgium、chile、czechia、estonia |
 
 ## 照合方法
 
@@ -84,4 +84,4 @@
 
 最終再照合 2027-01-01 18:26 JST。main は 07d1ac28c785fed848cbb26a51a78dff055ca1fd、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事と入国表に変更なし。
 
-others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 53 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
+others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 55 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
