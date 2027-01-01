@@ -6,4 +6,5 @@
 
 | 国・地域 | 件数 | wrong | will_change | correct | unverified | 保存時刻 |
 |---|---:|---:|---:|---:|---:|---|
+| kyrgyzstan | 5 | 0 | 0 | 5 | 0 | 2027-01-01 14:27 JST |
 | mongolia | 2 | 1 | 0 | 1 | 0 | 2027-01-01 14:26 JST |
