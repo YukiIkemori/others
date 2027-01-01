@@ -1,0 +1,364 @@
+# 月次チェックに出た、公開中24か国の分（2026-12-29の自動レポートから抜粋）
+
+機械が見つけた候補です。1月1日に直したものも混ざっています（`already_fixed` にしてください）。リンクは一時的な不具合も多いので、まず開き直してください。
+
+## 期限が過ぎた日付（15件）
+
+- china/guangzhou `sections[6].paragraphs[1]` 2026-12-28: …houdong) in Tianhe; check which one is on your ticket. On MTR's timetable for trains from 28 December 2026, Guangzhou South takes **51 to 85 minutes** …
+- china/guangzhou `sources[37].label` 2026-12-28: MTR High Speed Rail: short-haul train schedule from Hong Kong (from 28 December 2026)
+- china/guangzhou `sources[38].label` 2026-12-28: MTR High Speed Rail: implemented fare chart in RMB (from 28 December 2026)
+- china/guangzhou `sources[39].label` 2026-12-28: MTR High Speed Rail: implemented fare chart in HKD (from 28 December 2026)
+- indonesia/where-to-stay-jakarta `sources[5].supports` 2026-12-18: 17-18 December 2026, two travellers: Deluxe 36 m2, Room Only Rp …
+- indonesia/where-to-stay-jakarta `sources[6].supports` 2026-12-18: 17-18 December 2026, two adults: Superior Room Double 32 m2, Roo…
+- kazakhstan/family-kazakhstan `faqs[4].a` 2026-12-28: Winter holidays run from 28 December 2026 to 10 January 2027 and spring holidays from …
+- kyrgyzstan/day-trips-from-karakol `sections[4].paragraphs[1]` 2026-12-25: …o 16:00 on Tuesdays to Thursdays and KGS 2,000 from Friday to Monday, from 18 November to 25 December 2026 and from 13 January to 31 March 2027; over t…
+- kyrgyzstan/day-trips-from-karakol `sources[6].supports` 2026-12-25: Lift tariff 18 November-25 December 2026 and 13 January-31 March 2027: day 09:00-16:0…
+- mongolia/where-to-stay-mongolia `sources[12].supports` 2026-12-23: …0; Deluxe Suite from MNT 1,660,288; offer of up to 30% off all room categories from 12 to 23 December 2026.
+- philippines/day-trips-from-manila `faqs[3].a` 2026-12-23: …aller and PHP 1,000 for children between 36 and 47 inches; under 36 inches is free. Until 23 December 2026 the park opens daily 11:00–20:00; from 4 Jan…
+- philippines/day-trips-from-manila `sections[7].paragraphs[0]` 2026-12-23: …online in advance cost **PHP 800** (PHP 500 junior). The park keeps seasonal hours: until 23 December 2026 it opens daily from 11:00 to 20:00, and from…
+- philippines/day-trips-from-manila `sources[19].supports` 2026-12-23: Until 23 December 2026 (7–23 December) open daily 11:00–20:00; 4–31…
+- philippines/where-to-stay-philippines `sources[5].supports` 2026-12-28: …rmita-Manila PHP 2,000++ and Go Hotels Manila Airport Road PHP 2,200++; booking period to 28 December 2026, stay period to 31 December 2026; booked 72 …
+- sri-lanka/where-to-stay-galle `sources[5].supports` 2026-12-19: 25% off for three or more consecutive nights for stays 1 May-19 December 2026, 1-21 March 2027 and 5-30 April 2027 (valid …
+
+## 古い料金（11件）
+
+- sri-lanka/ella `sections[1].paragraphs[3]` price list dated 2022-09-02: …hen the line from Kandy reopens: ordinary tickets per passenger, on fares last updated on 2 September 2022, cost LKR 1,200 in first class, LKR 600 in s…
+- kyrgyzstan/first-trip-kyrgyzstan `sections[4].paragraphs[1]` price list dated 2025-12-31: …her than quotes for your dates. Gate fees use travel-site estimates: Central Asia Guide's 2025 price of about KGS 220 per independent foreign vis…
+- mongolia/solo-female-travel-mongolia `sections[5].paragraphs[1]` price list dated 2022-12-31: …cy contraception is sold in local pharmacies without a prescription, for around £2 to £3 (2022 price), and is taken within five days.
+- mongolia/solo-female-travel-mongolia `faqs[3].a` price list dated 2022-12-31: …cy contraception is sold in local pharmacies without a prescription, for around £2 to £3 (2022 price), and is taken within five days. HIV PEP nee…
+- uzbekistan/connectivity-uzbekistan `answer` price list dated 2025-12-31: …ntral office at **1 Bukhara Street** by Amir Temur Square in Tashkent. Beeline’s December 2025 tariff lists **Hello 1 at UZS 60,000 a month with 2…
+- uzbekistan/connectivity-uzbekistan `sections[6].paragraphs[0]` price list dated 2025-12-31: At the December 2025 rate, two Hello 1 plans cost **UZS 120,000** for …
+- uzbekistan/connectivity-uzbekistan `faqs[0].a` price list dated 2025-12-31: Beeline’s December 2025 tariff lists Hello 1 at UZS 60,000 a month includin…
+- indonesia/day-trips-from-ubud `faqs[1].a` price list dated 2025-12-31: The tourism ministry’s January 2025 prices were IDR 75,000 for adults, IDR 50,000 for c…
+- japan/day-trips-from-kyoto `sections[4].paragraphs[1]` price list dated 2024-12-31: …en Kyoto Bus route 19 to Ohara. Allow about 55 minutes to the temple. The operator's June 2024 fare table listed adult one-way bus fares of ¥630…
+- indonesia/day-trips-from-jakarta `sections[0].paragraphs[1]` price list dated 2024-12-31: …ang, Pasar Lama | KRL to Duri, change for Tangerang | Museum Benteng Heritage IDR 30,000 (2024 price) | Tours 10:00 to 17:00, Tuesday to Sunday |…
+- indonesia/day-trips-from-jakarta `sections[5].paragraphs[1]` price list dated 2024-12-31: …kets | | Tangerang | Four KRL rides (under IDR 28,000) and Museum Benteng Heritage at the 2024 price (IDR 60,000) | Under IDR 88,000 | | Bandung …
+
+## 開けないリンク（repeat は2か月続けて）（220件）
+
+- **repeat** source: https://all.accor.com/hotel/3115/index.en.shtml — HTTP 410 — china/beijing-to-ulaanbaatar-2-weeks
+- **repeat** source: https://angkornationalmuseum.bemyguest.com.sg/tours/cambodia/siem-reap/angkor-national-museum-e-ticket-1 — HTTP 404 — cambodia/cambodia-5-days, cambodia/siem-reap
+- **repeat** source: https://baovanhoa.vn/dan-toc-ton-giao/cho-phien-dong-van-noi-luu-giu-van-hoa-truyen-thong-vung-cao-nguyen-da-159341.html — HTTP 404 — vietnam/ha-giang
+- **repeat** source: https://baovanhoa.vn/doi-song/ha-noi-va-cac-dia-phuong-san-sang-cho-dem-hoi-phao-hoa-tet-2026-203953.html — HTTP 404 — vietnam/tet-vietnam
+- **repeat** source: https://baovanhoa.vn/doi-song/phu-tho-xe-o-to-29-cho-mat-phanh-lao-xuong-vuc-tai-tam-dao-251224.html — HTTP 404 — vietnam/tam-dao
+- **repeat** source: https://baovanhoa.vn/du-lich/giam-phi-tham-quan-combo-vi-vu-tron-goi-chi-tu-2-trieu-dong-du-lich-toi-sa-pa-chua-bao-gio-tuyet-den-the-5757.html — HTTP 404 — vietnam/sapa
+- **repeat** source: https://baovanhoa.vn/du-lich/le-hoi-chua-huong-2026-quy-hoach-ben-bai-cong-bo-gia-ve-cap-treo-moi-204494.html — HTTP 404 — vietnam/day-trips-from-hanoi
+- **repeat** source: https://beta.tourism.gov.ph/?p=10629 — unknown host — philippines/philippines-safety
+- **repeat** source: https://boi.gov.in/boi/contents/visa-oci/apply-for-visa/how-to-apply — HTTP 404 — india/entry-india
+- **repeat** source: https://castle.kumamoto-guide.jp/news/detail/1459 — HTTP 404 — japan/kyushu-7-days
+- **repeat** source: https://changunarayanmun.gov.np/ne/node/3 — HTTP 404 — nepal/bhaktapur, nepal/nagarkot
+- **repeat** source: https://dalat-info.gov.vn/bai-viet/festival-hoa-da-lat-2026-du-kien-to-chuc-11-chuong-trinh-chinh — unknown host — vietnam/da-lat
+- **repeat** source: https://dalat-info.gov.vn/bai-viet/lam-dong-uoc-don-620000-luot-du-khach-dip-le-304-va-15 — unknown host — vietnam/best-time-vietnam, vietnam/da-lat
+- **repeat** source: https://documents.gov.lk/view/egz/2026/5/2490-02_E.pdf — HTTP 404 — sri-lanka/entry-sri-lanka, sri-lanka/sri-lanka-trip-cost
+- **repeat** source: https://i0.wp.com/havencambodia.com/wp-content/uploads/2026/07/5-724x1024.jpg?ssl=1 — HTTP 404 — cambodia/angkor, cambodia/siem-reap, cambodia/where-to-stay-cambodia
+- **repeat** source: https://mimaropa.emb.gov.ph/water-quality-management/ — HTTP 404 — philippines/philippines-14-days
+- **repeat** source: https://nongthon.vietnamtourism.gov.vn/cai-rang-floating-market-an-ecotourism-highlight-in-the-waterways-of-can-tho/?lang=en — HTTP 404 — vietnam/mekong-delta, vietnam/vietnam-14-days, vietnam/where-to-stay-vietnam
+- **repeat** source: https://otsu.or.jp/en/thingstodo/funai — HTTP 404 — japan/otsu
+- **repeat** source: https://serenitybali.com/en/contact — HTTP 404 — indonesia/where-to-stay-bali
+- **repeat** source: https://sf.nepalconsulate.gov.np/pages/public-holidays-8/ — unknown host — nepal/festivals-and-events-nepal
+- **repeat** source: https://t-citypresidentialhotel.uz/en/ — unknown host — uzbekistan/tashkent, uzbekistan/uzbekistan-7-days, uzbekistan/uzbekistan-trip-cost
+- **repeat** source: https://tianjin.dandyhotel.com.tw/en/rooms-e/ — HTTP 404 — taiwan/where-to-stay-taipei
+- **repeat** source: https://timetables.jreast.co.jp/2611/timetable/tt0382/0382010.html — HTTP 404 — japan/japan-21-days
+- **repeat** source: https://vr.com.vn/cac-quy-dinh.html — HTTP 404 — thailand/thailand-cambodia-vietnam-3-weeks, vietnam/da-nang, vietnam/nha-trang +3
+- **repeat** source: https://vr.com.vn/cac-uu-dai-danh-cho-khach-hang/di-tau-hue--tho-loc-theo-nhom-duoc-uu-dai-gia-ve.html — HTTP 404 — vietnam/hue, vietnam/phong-nha
+- **repeat** source: https://vr.com.vn/cac-uu-dai-danh-cho-khach-hang/duong-sat-mo-ban-ve-tau-khach-sau-he-2026.html — HTTP 404 — vietnam/da-lat
+- **repeat** source: https://vr.com.vn/cam-nang-di-tau/ngung-chay-4-mac-tau-thong-nhat-trong-ngay-1911-do-mua-lu-tai-khanh-hoa.html — HTTP 404 — vietnam/best-time-vietnam, vietnam/nha-trang
+- **repeat** source: https://vr.com.vn/cam-nang-di-tau/tiep-tuc-ngung-chay-tau-lien-van-quoc-te-den-ngay-308-do-anh-huong-cua-bao-so-4.html — HTTP 404 — vietnam/best-time-vietnam, vietnam/health-vietnam
+- **repeat** source: https://vr.com.vn/cam-nang-di-tau/ve-tau-da-lat-di-trai-mat-se-duoc-ban-online-tu-thang-3.html — HTTP 404 — vietnam/da-lat
+- **repeat** source: https://vr.com.vn/dau-tu-du-an/chu-tich-hdtv-dang-sy-manh-tham-du-hoat-dong-cua-doan-dai-bieu-cap-cao-viet-nam-tai-cong-hoa-phap.html — HTTP 404 — vietnam/trains-vietnam
+- **repeat** source: https://vr.com.vn/news--events/vnr-installs-vending-machines-at-hot-tourist-destinations-and-accepts-international-payments.html — HTTP 404 — vietnam/trains-vietnam
+- **repeat** source: https://vr.com.vn/tin-tuc--su-kien/khai-truong-doan-tau-du-lich-hanh-trinh-dem-da-lat.html — HTTP 404 — vietnam/da-lat
+- **repeat** source: https://www.alpen-route.com/en/same-day-tickets-round-trip-sold-at-dentetsu-toyama-and-tateyama-station-2 — HTTP 404 — japan/tateyama-kurobe-alpine-route
+- **repeat** source: https://www.bambooairways.com/vn/en/domestic-journeys — unknown host — vietnam/cat-ba, vietnam/con-dao, vietnam/phong-nha +2
+- **repeat** source: https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d083941.html — HTTP 404 — japan/hokkaido-7-days
+- **repeat** source: https://www.city.sapporo.jp/st/english/fareandticket.html — HTTP 404 — japan/sapporo-snow-festival
+- **repeat** source: https://www.eastinhotelsresidences.com/eastintanchiangmai/location — HTTP 404 — thailand/thailand-2-weeks
+- **repeat** source: https://www.gov.kz/memleket/entities/qazalem/activities/27929?lang=en — HTTP 404 — kazakhstan/kazakhstan-food, kazakhstan/silk-road-almaty-to-khiva-3-weeks
+- **repeat** source: https://www.hakubavalley.jp/english/sightseeing/ — HTTP 404 — japan/hakuba
+- **repeat** source: https://www.haneda-tokyo-access.com/en/haneda-airport/taxi.html — HTTP 404 — japan/tokyo
+- **repeat** source: https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsId=PNEWSM033375 — HTTP 404 — south-korea/jirisan
+- **repeat** source: https://www.koreaferry.kr/bbs/content.php?co_id=userguide — HTTP 410 — japan/fukuoka-to-busan-by-ferry
+- **repeat** source: https://www.mandai.com/content/dam/mandai/singapore-zoo/dine/ah-meng-restaurant-menu.pdf — HTTP 404 — singapore/mandai-wildlife-parks
+- **repeat** source: https://www.nationalmuseum.mn/index.php?p=exhibition&tab=permanent&lang=en — HTTP 404 — mongolia/ulaanbaatar
+- **repeat** source: https://www.parkhotelgroup.com/grand-park-kodhipparu-maldives/breeze-food-menu — HTTP 404 — maldives/maldives-10-days, maldives/maldives-7-days, maldives/maldives-food +1
+- **repeat** source: https://www.qingjing-farm.com.tw/grassland/index.php?index_id=25 — HTTP 404 — taiwan/cingjing
+- **repeat** source: https://www.qingjing-farm.com.tw/mien/ins.php?index_id=26 — HTTP 404 — taiwan/cingjing
+- **repeat** source: https://www.qingjing-farm.com.tw/mien/ins.php?index_id=30 — HTTP 404 — taiwan/cingjing
+- **repeat** source: https://www.qingjing-farm.com.tw/mien/ins.php?index_id=33 — HTTP 404 — taiwan/cingjing
+- **repeat** source: https://www.qingjing-farm.com.tw/mien/ins.php?index_id=34 — HTTP 404 — taiwan/cingjing
+- **repeat** source: https://www.qingjing-farm.com.tw/mien/ins.php?index_id=36 — HTTP 404 — taiwan/cingjing
+- **repeat** source: https://www.qingjing-farm.com.tw/mien/ins.php?index_id=37 — HTTP 404 — taiwan/cingjing
+- **repeat** source: https://www.qingjing-farm.com.tw/mien/ins.php?index_id=39 — HTTP 404 — taiwan/cingjing
+- **repeat** source: https://www.tamarindlaos.com/s/2025-Full-menu-high-resolution.pdf — HTTP 404 — laos/food-laos, laos/laos-14-days
+- **repeat** source: https://www.thepeak.com.hk/en/ticket-and-booking/tickets-and-booking — HTTP 404 — hong-kong/hong-kong-trip-cost
+- **repeat** source: https://www.uhotelsresorts.com/unimmanchiangmai/location — HTTP 404 — thailand/where-to-stay-chiang-mai
+- **repeat** source: https://www.ymcaih.com.sg/ — unknown host — singapore/singapore-family-travel
+- **repeat** source: https://www.ymcaih.com.sg/booking — unknown host — singapore/singapore-to-bangkok
+- **repeat** source: https://www.ymcaih.com.sg/location/ — unknown host — singapore/singapore-family-travel, singapore/where-to-stay-singapore
+- **repeat** source: https://www.ymcaih.com.sg/rooms/ — unknown host — singapore/where-to-stay-singapore
+- source: http://diadaocuchi.com.vn/dia-dao-ben-duoc-22.html — unknown host — vietnam/cu-chi-tunnels, vietnam/day-trips-from-ho-chi-minh-city
+- source: http://mykhe2hoteldana.com/ — HTTP 404 — vietnam/da-nang, vietnam/where-to-stay-da-nang, vietnam/where-to-stay-vietnam
+- source: https://banahills.sunworld.vn/en/banahills — HTTP 404 — vietnam/da-nang
+- source: https://banahills.sunworld.vn/en/banahills/about-us — HTTP 404 — vietnam/da-nang
+- source: https://baophapluat.vn/tam-dao-mong-post68379.html — HTTP 404 — vietnam/tam-dao
+- source: https://barahi.com/hotel/2-nights-3-days-pokhara-package-for-friends-and-family-in-aabas-pokhara/ — unknown host — nepal/nepal-7-days, nepal/nepal-trip-cost
+- source: https://barahi.com/hotel/deluxe/ — unknown host — nepal/nepal-7-days
+- source: https://burabaypark.qr-pib.kz/ru/p/23234 — unknown host — kazakhstan/kazakhstan-10-days
+- source: https://cambodiatourtaxi.com/private-tour/ — unknown host — cambodia/kampot
+- source: https://cambodiatourtaxi.com/taxi-service/kampot-to-kep/ — unknown host — cambodia/cambodia-14-days, cambodia/day-trips-from-kampot, cambodia/kep
+- source: https://cubehotels.com.sg/family/ — unknown host — singapore/singapore-trip-cost
+- source: https://documents.gov.lk/view/extra-gazettes/2022/8/2292-11_E.pdf#page=11 — HTTP 404 — sri-lanka/family-sri-lanka
+- source: https://english.shanghai.gov.cn/en-ShanghaiMust-Visit/20261211/bc8c4ca6c4344254a59c5c43751884e0.html — HTTP 404 — china/day-trips-from-shanghai
+- source: https://evolution.com.ph/fun-diving/fun-dives/ — unknown host — philippines/malapascua
+- source: https://fireworks.macaotourism.gov.mo/en/about — unknown host — macau/best-time-macau, macau/festivals-and-events-macau, site/calendar.json (rows[315].source.url)
+- source: https://fr.laos-adventures.com/guide-de-voyage-prix-et-argent-au-laos — HTTP 404 — laos/food-laos, laos/laos-trip-cost
+- source: https://hermanteas.com/book-a-tour/ — unknown host — sri-lanka/day-trips-from-galle
+- source: https://i0.wp.com/havencambodia.com/wp-content/uploads/2026/07/6-724x1024.jpg?ssl=1 — HTTP 404 — cambodia/bangkok-to-siem-reap, cambodia/cambodia-5-days, cambodia/cambodia-7-days +4
+- source: https://i0.wp.com/havencambodia.com/wp-content/uploads/2026/07/7-724x1024.jpg?ssl=1 — HTTP 404 — cambodia/angkor
+- source: https://immigration.gov.kh/ — unknown host — cambodia/bangkok-to-siem-reap, cambodia/cambodia-10-days, cambodia/cambodia-14-days +6
+- source: https://internal.imd.gov.in/press_release/20260101_pr_4602.pdf — HTTP 404 — india/best-time-india, india/first-trip-india, india/hampi +3
+- source: https://internationalmountainmuseum.org/ — unknown host — nepal/pokhara
+- source: https://inthirahotels.com/vangvieng/ — unknown host — laos/laos-7-days, laos/vang-vieng, laos/where-to-stay-laos
+- source: https://jdih.baliprov.go.id/uploads/produk-hukum/peraturan/2025/perda/2025pd0051003.pdf#page=5 — HTTP 404 — indonesia/family-indonesia, site/entry-table.json (rows[2].byLang.vi.sources[2])
+- source: https://kelaniyatemple.lk/ — unknown host — sri-lanka/day-trips-from-colombo
+- source: https://khumbupasanglhamumun.gov.np/content/trek-card — HTTP 404 — nepal/everest-base-camp-trek, nepal/trekking-permits-nepal
+- source: https://khunodod.com/ — unknown host — mongolia/festivals-and-events-mongolia, mongolia/lake-khovsgol, mongolia/mongolia-14-days +2
+- source: https://laoairlines.com/en/flight-schedule/ — unknown host — laos/best-time-laos
+- source: https://laoairlines.com/wp-content/uploads/2026/09/Untitled-12-01_w.jpg — HTTP 404 — laos/best-time-laos
+- source: https://laoairlines.com/wp-content/uploads/2026/10/Untitled-13-01-1-scaled.jpg — HTTP 404 — laos/best-time-laos, laos/first-trip-laos, laos/hanoi-to-bangkok-via-laos +3
+- source: https://laoairlines.com/wp-content/uploads/2026/10/Untitled-13-02-scaled.jpg — HTTP 404 — laos/laos-14-days, laos/plain-of-jars, laos/transport-laos +1
+- source: https://lrtjabodebek.kai.id/lrt-jabodebek-event/lrt-jabodebek-peringati-hari-kartini-21-april-2025 — unknown host — indonesia/solo-female-travel-indonesia
+- source: https://media.radissonhotels.net/asset/radisson-blu-hotel-cebu/meeting-room/16256-116570-m27425628.pdf#page=2 — HTTP 404 — philippines/where-to-stay-cebu
+- source: https://nuhotelsentral.com/en-gb/ — unknown host — malaysia/malaysia-trip-cost
+- source: https://rajasthan-tour.com/our-tariffs/car-tariffs/ — unknown host — india/day-trips-from-jaipur
+- source: https://recbn.mfaic.gov.kh/ConsularServices — HTTP 404 — cambodia/cambodia-10-days, cambodia/cambodia-7-days, cambodia/cambodia-trip-cost
+- source: https://redplanethotels.helpshift.com/hc/en/18-red-planet---cebu/faq/1055-what-is-the-hotel-address/ — HTTP 404 — philippines/where-to-stay-cebu
+- source: https://saparzhai.kz/search/?date=2026-12-20&from=%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0&to=%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0 — HTTP 404 — kazakhstan/day-trips-from-astana
+- source: https://saparzhai.kz/search/?date=2026-12-20&from=%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0&to=%D0%9A%D0%BE%D1%80%D0%B3%D0%B0%D0%BB%D0%B6%D1%8B%D0%BD — HTTP 404 — kazakhstan/day-trips-from-astana
+- source: https://saparzhai.kz/search/?date=2026-12-20&from=%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0&to=%D0%A9%D1%83%D1%87%D0%B8%D0%BD%D1%81%D0%BA — HTTP 404 — kazakhstan/day-trips-from-astana
+- source: https://sriaksataubudresort.com/ — unknown host — indonesia/indonesia-trip-cost
+- source: https://store.smart.com.ph/smart-prepaid/smart-prepaid-digital-tourist-esim-599/CDSMPD13400ACM.html — HTTP 404 — philippines/connectivity-philippines
+- source: https://supasia.org/faqs/ — unknown host — cambodia/cambodia-10-days, cambodia/cambodia-14-days, cambodia/kampot
+- source: https://supasia.org/project/river-discovery-tour/ — unknown host — cambodia/cambodia-10-days, cambodia/cambodia-14-days, cambodia/kampot
+- source: https://teropongnews.com/2026/08/pemkab-raja-ampat-tunda-tarif-retribusi-kawasan-konservasi-utamakan-dialog-dan-iklim-pariwisata/ — unknown host — indonesia/raja-ampat
+- source: https://thebhutanese.bt/?p=17791 — unknown host — bhutan/thimphu-and-punakha
+- source: https://travel.nantou.gov.tw/attractions/%e6%b8%85%e5%a2%83%e9%ab%98%e7%a9%ba%e8%a7%80%e6%99%af%e6%ad%a5%e9%81%93/ — unknown host — taiwan/cingjing
+- source: https://travel.nantou.gov.tw/dark-sky-park/ — unknown host — taiwan/cingjing
+- source: https://travel.nantou.gov.tw/food/ — unknown host — taiwan/cingjing
+- source: https://ttbc-hcm.gov.vn/tong-hop-thong-tin-bao-chi-lien-quan-den-tp-hcm-ngay-13-3-2025-1018190.html — unknown host — vietnam/ho-chi-minh-city
+- source: https://udankhatola.com/destination/mansa-devi — HTTP 404 — india/rishikesh
+- source: https://visituva.lk/destination/demodara-railway-station-and-railway-loop — HTTP 404 — sri-lanka/ella, sri-lanka/kandy-to-ella-train, sri-lanka/transport-sri-lanka
+- source: https://visituva.lk/destination/ella-mini-adams-peak — HTTP 404 — sri-lanka/ella, sri-lanka/first-trip-sri-lanka, sri-lanka/sri-lanka-10-days +3
+- source: https://visituva.lk/destination/ella-rock — HTTP 404 — sri-lanka/ella, sri-lanka/sri-lanka-10-days, sri-lanka/sri-lanka-7-days
+- source: https://visituva.lk/destination/nine-arches-railway-bridge — HTTP 404 — sri-lanka/ella, sri-lanka/kandy-to-ella-train, sri-lanka/sri-lanka-10-days +2
+- source: https://visituva.lk/destination/ravana-cave — HTTP 404 — sri-lanka/ella
+- source: https://visituva.lk/destination/ravana-ella-ancient-temple — HTTP 404 — sri-lanka/ella
+- source: https://visituva.lk/destination/ravana-water-falls — HTTP 404 — sri-lanka/ella, sri-lanka/sri-lanka-10-days
+- source: https://visituva.lk/destination/walasbeddha-view-point-demodara-railway-loop-view-point — HTTP 404 — sri-lanka/ella
+- source: https://visituva.lk/thingstodoinuvaprovince/beauty-of-ravana-falls-a-popular-stop-with-cascading-waters-steeped-in-legend — HTTP 404 — sri-lanka/ella
+- source: https://visituva.lk/thingstodoinuvaprovince/food-and-cultural-experiences-a-taste-of-uvas-rich-heritage — HTTP 404 — sri-lanka/ella
+- source: https://visituva.lk/thingstodoinuvaprovince/hike-to-ella-rock-scenic-adventure-in-ella — HTTP 404 — sri-lanka/ella, sri-lanka/first-trip-sri-lanka, sri-lanka/sri-lanka-10-days
+- source: https://visituva.lk/thingstodoinuvaprovince/journey-to-to-liptons-seat-majestic-views-of-uvas-tea-plantations — HTTP 404 — sri-lanka/ella
+- source: https://visituva.lk/thingstodoinuvaprovince/little-adams-peak-a-beginner-friendly-trek-with-stunning-vistas — HTTP 404 — sri-lanka/ella, sri-lanka/sri-lanka-7-days
+- source: https://visituva.lk/thingstodoinuvaprovince/nine-arches-bridge-a-colonial-masterpiece-in-ella — HTTP 404 — sri-lanka/ella, sri-lanka/first-trip-sri-lanka, sri-lanka/sri-lanka-14-days +3
+- source: https://visituva.lk/thingstodoinuvaprovince/scenic-train-rides-a-journey-through-sri-lankas-breathtaking-landscapes — HTTP 404 — sri-lanka/kandy-to-ella-train, sri-lanka/transport-sri-lanka
+- source: https://visituva.lk/thingstodoinuvaprovince/tea-plantation-tour-in-ella-discover-sri-lankas-tea-heritage — HTTP 404 — sri-lanka/ella
+- source: https://visituva.lk/thingstodoinuvaprovince/udawalawe-national-park-safari-wildlife-encounters-in-uva — HTTP 404 — sri-lanka/best-time-sri-lanka, sri-lanka/udawalawe
+- source: https://visituva.lk/thingstodoinuvaprovince/uva-halpewatte-tea-factory-tour-a-journey-through-uvas-tea-heritage — HTTP 404 — sri-lanka/ella, sri-lanka/sri-lanka-10-days, sri-lanka/sri-lanka-14-days +2
+- source: https://visituva.lk/zone/ella — HTTP 404 — sri-lanka/ella, sri-lanka/kandy-to-ella-train, sri-lanka/sri-lanka-10-days +1
+- source: https://wedid.ntpc.gov.tw/Governance/Detail/bRpVL3p8l5qj — HTTP 404 — taiwan/day-trips-from-taipei
+- source: https://whly.gd.gov.cn/attachment/0/580/580061/4710888.pdf#page=140 — HTTP 404 — china/guangzhou
+- source: https://www.agc.gov.bn/AGC%20Images/LAWS/ACT_PDF/R/CHAPTER%20068%20RG10%20%282022%29.pdf#page=6 — HTTP 404 — brunei/family-brunei
+- source: https://www.amanjaya-pancam-hotel.com/ — unknown host — cambodia/where-to-stay-cambodia, thailand/thailand-cambodia-vietnam-3-weeks
+- source: https://www.andamanwavemaster.com/destination/railay-beach/ — HTTP 404 — thailand/andaman-coast-7-days, thailand/krabi
+- source: https://www.andamanwavemaster.com/ferry/krabi-to-phiphi/ — HTTP 404 — thailand/andaman-coast-7-days, thailand/best-time-thailand, thailand/koh-phi-phi +3
+- source: https://www.andamanwavemaster.com/ferry/lanta-to-phiphi/ — HTTP 404 — thailand/andaman-coast-7-days
+- source: https://www.andamanwavemaster.com/ferry/phiphi-to-krabi/ — HTTP 404 — thailand/best-time-thailand
+- source: https://www.andamanwavemaster.com/ferry/phiphi-to-lanta/ — HTTP 404 — thailand/andaman-coast-7-days
+- source: https://www.andamanwavemaster.com/ferry/phiphi-to-phuket/ — HTTP 404 — thailand/day-trips-from-phuket, thailand/phuket, thailand/thailand-10-days
+- source: https://www.andamanwavemaster.com/ferry/phuket-to-phiphi/ — HTTP 404 — thailand/andaman-coast-7-days, thailand/day-trips-from-phuket, thailand/koh-phi-phi +6
+- source: https://www.andamanwavemaster.com/tours/oneday-standard/ — HTTP 404 — thailand/andaman-coast-7-days, thailand/day-trips-from-phuket, thailand/koh-phi-phi +4
+- source: https://www.barpeepalresort.com/contact-us — HTTP 404 — nepal/where-to-stay-pokhara
+- source: https://www.bhaktapurmun.gov.np/sites/bhaktapurmun.gov.np/files/documents/%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%A8%E0%A4%97%E0%A4%B0%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%95%E0%A5%8B%20%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%90%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8.pdf#page=1 — HTTP 404 — nepal/day-trips-from-kathmandu
+- source: https://www.bruneitourism.com/wp-content/uploads/2026/11/VBY27_Calendar-of-Events_261126.jpg — HTTP 404 — brunei/best-time-brunei, brunei/festivals-and-events-brunei, site/calendar.json (rows[493].source[1].url) +10
+- source: https://www.cafechill.lk/ — unknown host — sri-lanka/food-sri-lanka
+- source: https://www.cambodiaembassyuk.org/visa-cosular-services/tourist-visa-t-class/ — HTTP 404 — cambodia/entry-cambodia
+- source: https://www.changiairport.com/en/experience/attractions-directory/sunflower-garden.html — HTTP 404 — singapore/singapore-layover
+- source: https://www.chankiri.com/ — unknown host — cambodia/kep
+- source: https://www.cubehotels.com.sg/chinatown/ — unknown host — singapore/solo-female-travel-singapore
+- source: https://www.dbm.gov.ph/wp-content/uploads/Bids/Lease_of_Real_Property_and_Venue/2024/NOA-NTP-Contract-LoV-for-the-PH-OGP-Institutionalization-Activities-%28Central-Visayas-Region%29_compressed.pdf#page=4 — unknown host — philippines/where-to-stay-cebu
+- source: https://www.forest.gov.tw/t/news/0078643 — HTTP 404 — taiwan/alishan, taiwan/hiking-taiwan
+- source: https://www.hkpm.org.hk/en/announcement/2026-07-14/temporary-closure-of-galleries-updates — HTTP 404 — hong-kong/best-time-hong-kong, hong-kong/first-trip-hong-kong, hong-kong/hong-kong-3-days +3
+- source: https://www.hotelgautam.com/tariff-goa.html — unknown host — india/goa
+- source: https://www.immigration.gov.bn/Borang%20PDF/FAQS%20E-ARRIVAL%20CARD.pdf#page=2 — HTTP 404 — brunei/family-brunei
+- source: https://www.indembkathmandu.gov.in/page/valid-travel-documents/ — unknown host — nepal/entry-nepal
+- source: https://www.inthira.com/khop-chai-deu/ — unknown host — laos/laos-10-days, laos/laos-14-days, laos/laos-7-days +2
+- source: https://www.jeongeup.go.kr/eng/index.jeongeup?menuCd=DOM_000000304003002000 — unknown host — south-korea/hiking-south-korea
+- source: https://www.kintetsu.co.jp/senden/aoniyoshi/assets/pdf/ao2024_leaf.pdf#page=1 — HTTP 404 — japan/day-trips-from-kyoto
+- source: https://www.ktmb.com.my/assets/pdf/2022/30-minutes-ETS.pdf — HTTP 404 — malaysia/first-trip-malaysia, malaysia/ipoh, malaysia/transport-malaysia
+- source: https://www.ktmb.com.my/assets/pdf/2023/COC-Eng.pdf — HTTP 404 — malaysia/penang-to-singapore-by-train
+- source: https://www.ktmb.com.my/assets/pdf/2025/APPENDIX%201_TERMS%20AND%20CONDITIONS_%20ETS,%20INTERCITY%20&%20SHUTTLE%20TICKET%20SEP%202025.pdf — HTTP 404 — malaysia/transport-malaysia, singapore/singapore-7-days
+- source: https://www.ktmb.com.my/assets/pdf/2026/Kemaskini%20T&C%20Perkhidmatan%20Komuter%20Jun%202026.pdf — HTTP 404 — malaysia/batu-caves, malaysia/kuala-lumpur, malaysia/money-malaysia +1
+- source: https://www.ktnp.gov.tw/News_Content.aspx?n=5900082022C17E11&sms=C3C8C7E3C8A38EF2&s=D2860A8B5F98499C — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=28AB1D16ECF7E63C&sms=C88B5251F308CE96&s=A1760FC0FC85F27D — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=5C28A0E32DF925F9&s=B478F47E0ABC39D7&sms=C88B5251F308CE96 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=5C28A0E32DF925F9&sms=C88B5251F308CE96&s=22486EF6EB59B864 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=5C28A0E32DF925F9&sms=C88B5251F308CE96&s=457C6666A19DD0E6 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=5C28A0E32DF925F9&sms=C88B5251F308CE96&s=9C8B9499841F2B1D — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=5C28A0E32DF925F9&sms=C88B5251F308CE96&s=CC1B26C5C0691F1E — unknown host — taiwan/kenting, taiwan/taiwan-14-days
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=85E1E406503C665B&s=AF9EF3A8785FF5A8&sms=C88B5251F308CE96 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=85E1E406503C665B&s=EFF54F261A7391A8&sms=C88B5251F308CE96 — unknown host — taiwan/taiwan-14-days
+- source: https://www.ktnp.gov.tw/News_Content2.aspx?n=85E1E406503C665B&sms=C88B5251F308CE96&s=AF9EF3A8785FF5A8 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content4.aspx?n=3D7C9BFC4F86BF4A&sms=CBE2AF4E776CBCD5&s=1B16E501EC436A1F — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content4.aspx?n=3D7C9BFC4F86BF4A&sms=CBE2AF4E776CBCD5&s=569EFF3AF1E8FFFC — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/News_Content4.aspx?n=3D7C9BFC4F86BF4A&sms=CBE2AF4E776CBCD5&s=60F395AA55B14C8A — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/cp.aspx?n=4752B9BC22AAF612 — unknown host — taiwan/best-time-taiwan, taiwan/kenting
+- source: https://www.ktnp.gov.tw/cp.aspx?n=872E51DB9B88306C — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/cp.aspx?n=D7B9F1DAF6192D32 — unknown host — taiwan/taiwan-14-days
+- source: https://www.ktnp.gov.tw/en/News_Content.aspx?n=604CBAA3DB3DDA11&sms=3F5C056D38E60B29&s=391F539DBE4FB484 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/News_Content.aspx?n=E7540492EC7ADFCE&s=410A6241FF252546 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/News_Content.aspx?n=E7540492EC7ADFCE&s=4D3FE79A778A7AEE — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/News_Content.aspx?n=E7540492EC7ADFCE&s=85FE4EAD209B1F75 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/News_Content.aspx?n=E7540492EC7ADFCE&s=88D9C55C783FEC2F — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/News_Content.aspx?n=E7540492EC7ADFCE&s=9B4A1E1089B8D016 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/News_Content.aspx?n=E7540492EC7ADFCE&sms=20AEA0313DE54E2C&s=F06B85657E38FA83 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/cp.aspx?n=14A4A39C7F2FF322 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/cp.aspx?n=D153EBB599C8AFA6 — unknown host — taiwan/kenting
+- source: https://www.ktnp.gov.tw/en/cp.aspx?n=D7E361B1290BB8C5 — unknown host — taiwan/kenting
+- source: https://www.mora.gov.bn/Muat%20Turun%20Library/JPI/Kalendar/KALENDAR%20JPI%202026.pdf — HTTP 404 — brunei/best-time-brunei, brunei/brunei-trip-cost, brunei/festivals-and-events-brunei
+- source: https://www.muziumnegara.gov.my/ — unknown host — malaysia/kuala-lumpur
+- source: https://www.myttx.customs.gov.my/legislation-guides-forms/ — HTTP 404 — malaysia/first-trip-malaysia, malaysia/ipoh, malaysia/kuala-lumpur +3
+- source: https://www.nomadicjourneys.com/tours/dos-and-donts-in-mongolia/ — HTTP 404 — mongolia/first-trip-mongolia, mongolia/ger-stays-mongolia, mongolia/gobi-desert +5
+- source: https://www.nomadmongolia.com/mongolianfoods.html — unknown host — mongolia/gobi-desert, mongolia/kharkhorin-and-orkhon-valley, mongolia/lake-khovsgol +3
+- source: https://www.ohlala-tours.com/copy-of-private-sam-roy-yot — unknown host — thailand/hua-hin
+- source: https://www.parkregissingapore.com/ — unknown host — singapore/where-to-stay-singapore
+- source: https://www.sabaideevalley.com/stuff/SabaideeValleyMenu.2025.11.pdf — HTTP 404 — laos/food-laos, laos/pakse-bolaven
+- source: https://www.samanea-resort.com/wp-content/uploads/2025/10/TRANSFERS-BROCHURE-SAMANEA-BEACH-RESORT-SPA.pdf — unknown host — cambodia/day-trips-from-kampot, cambodia/kep
+- source: https://www.shanghai.gov.cn/nw4411/20241201/355174adb3be4f5c9ca686c00b3b39a2.html — HTTP 404 — china/day-trips-from-shanghai
+- source: https://www.shukubo.net/contents/news/discription.php?seq=203 — HTTP 404 — japan/koyasan
+- source: https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310 — unknown host — taiwan/alishan
+- source: https://www.soryakayaking.com/full-day-dolphin-cycling-tour/ — HTTP 404 — cambodia/kratie-mekong
+- source: https://www.suzhou.gov.cn/szsrmzf/szyw/202407/b9adeadc7d134766a4654cff216dfcf1.shtml — HTTP 404 — china/day-trips-from-shanghai
+- source: https://www.sweethomebhaktapur.com.np/ — unknown host — nepal/where-to-stay-nepal
+- source: https://www.taiwantrip.com.tw/Frontend/Route/Select_p_en?RouteID=R0031 — HTTP 404 — taiwan/penghu
+- source: https://www.taiwantrip.com.tw/Frontend/Route/Select_p_en?RouteID=R0112 — HTTP 404 — taiwan/penghu
+- source: https://www.taiwantrip.com.tw/Frontend/Route/Select_p_en?RouteID=R0117 — HTTP 404 — taiwan/tainan
+- source: https://www.taiwantrip.com.tw/Frontend/Route/Select_p_en?RouteID=R0118 — HTTP 404 — taiwan/tainan
+- source: https://www.tourismlaos.org/2022/12/29/buddha-park-in-vientiane-capital-listed-as-national-heritage-site/ — unknown host — laos/day-trips-from-vientiane
+- source: https://www.tourismlaos.org/2023/11/28/how-to-pay-in-laos-unlocking-the-convenience-of-lao-qr-payments-with-loca-pay-and-your-credit-card/ — unknown host — laos/money-laos
+- source: https://www.treelodgecambodia.com/ — unknown host — cambodia/mondulkiri
+- source: https://www.treelodgecambodia.com/accommodation/standard-double-bungalow-hot-shower/ — unknown host — cambodia/mondulkiri
+- source: https://www.vill.tokashiki.okinawa.jp/material/files/group/1/20260901.pdf — HTTP 404 — japan/okinawa
+- source: https://www.vill.tokashiki.okinawa.jp/material/files/group/1/20261001.pdf — HTTP 404 — japan/okinawa
+- source: https://www.visitmelaka.com.my/index.php/culture-heritagemenu/heritage — HTTP 404 — malaysia/melaka
+- source: https://www.visitmelaka.com.my/index.php/lifestyles/food — HTTP 404 — malaysia/melaka
+- source: https://www.visitsoutheastasia.travel/about/ — unknown host — cambodia/koh-rong
+- source: https://www.visitsoutheastasia.travel/activity/attractions-in-laos/ — unknown host — laos/laos-14-days, laos/vientiane, laos/where-to-stay-laos
+- source: https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai/ — HTTP 404 — japan/japan-rail-pass, japan/osaka, japan/transport-japan
+- source: https://youticket.kz/events/astana/national-museum-astana — HTTP 404 — kazakhstan/kazakhstan-7-days
+
+## 手で確かめるもの（転送されたリンクなど）（103件）
+
+- **repeat** https://redbridge.visithoian.com/cooking-school/ — vietnam/food-vietnam
+- **repeat** https://www.alohaontheganges.com/contact-us — india/where-to-stay-india
+- **repeat** https://www.crosshotel.com/osaka/ — japan/japan-10-days, japan/japan-14-days, japan/japan-21-days +1
+- **repeat** https://www.ipohworld.org/booking/page-reservation-0.php — malaysia/ipoh
+- **repeat** https://www.meteorology.gov.mv/forecast — maldives/best-time-maldives
+- https://english.visitseoul.net/City-Hall-Area/Namdaemun-Market/ENP000085 — south-korea/myeongdong-seoul, south-korea/south-korea-5-days, south-korea/where-to-stay-seoul
+- https://english.visitseoul.net/City-Hall-Area/NeungradoMyeongdongBranch/ENP5biuc6 — south-korea/myeongdong-seoul
+- https://english.visitseoul.net/City-Hall-Area/seoul-streetside-architecture-3_/39527 — south-korea/myeongdong-seoul
+- https://english.visitseoul.net/MapoArea/Rolling-Hall-EN_/11526 — south-korea/hongdae-seoul
+- https://english.visitseoul.net/MapoArea/hongdaedak/ENP2flbke — south-korea/hongdae-seoul, south-korea/south-korea-5-days
+- https://english.visitseoul.net/Tourist-Attractions-list/Seochon-Traditional-Sundae-Soup-House/ENP020006 — south-korea/first-trip-south-korea, south-korea/food-south-korea, south-korea/jeju +6
+- https://english.visitseoul.net/etiquette — south-korea/first-trip-south-korea, south-korea/food-south-korea
+- https://english.visitseoul.net/hallyu/Seochon-Golmokgil/ENN019206 — south-korea/jongno-seoul
+- https://english.visitseoul.net/hallyu/Story-filled-Hongdae--Mangwon-Village-Tour_/29512 — south-korea/hongdae-seoul
+- https://english.visitseoul.net/miscellaneous — south-korea/first-trip-south-korea, south-korea/health-and-safety-south-korea, south-korea/hongdae-seoul
+- https://english.visitseoul.net/other/Jokbal-Alley/ENP028336 — south-korea/hongdae-seoul
+- https://english.visitseoul.net/other/Seoullo-7017_/23965 — south-korea/myeongdong-seoul
+- https://english.visitseoul.net/tours/seoulsyouthculture_/15387 — south-korea/hongdae-seoul
+- https://english.visitseoul.net/yongsan&yeouido-area/SeonyudoPark/ENP000378 — south-korea/hongdae-seoul
+- https://english.visitseoul.net/yongsan&yeouido-area/Things-To-Do-at-Hangang-Park-a-Place-Beloved-by-Seoulites/ENN031255 — south-korea/seoul
+- https://faridivecenterdhigurah.com/excursions/manta-ray-snorkeling/ — maldives/snorkelling-and-diving-maldives
+- https://hotel.chingjing.com.tw/booking/ — taiwan/cingjing
+- https://recreation.forest.gov.tw/News/News?id=20261001001 — taiwan/yilan
+- https://trekkingclub.kz/eng/index.php?p=194 — kazakhstan/best-time-kazakhstan, kazakhstan/first-trip-kazakhstan
+- https://www.ferizy.com/topics/news/detail?news_code=6707a18005fc6bcd10d902df — indonesia/lake-toba
+- https://www.gridoto.com/read/224337023/uji-coba-selesai-ini-tarif-bus-listrik-trans-jogja-per-1-januari-2026 — indonesia/day-trips-from-yogyakarta
+- https://www.sapporobeer.jp/english/brewery/s_museum/ — japan/sapporo
+- https://www.winedineniseko.com/cuisine/soup-curry — japan/niseko
+- http://www.railway.gov.lk/web/images/pdf/Ticket_Price_Line/main_line/1_fot.pdf — timed out — sri-lanka/anuradhapura, sri-lanka/colombo, sri-lanka/ella +12
+- http://www.railway.gov.lk/web/images/pdf/Ticket_Price_Line/main_line/63_noa.pdf — timed out — sri-lanka/nuwara-eliya, sri-lanka/sri-lanka-14-days
+- http://www.railway.gov.lk/web/images/pdf/Ticket_Price_Line/matale_line/2_kdt.pdf — timed out — sri-lanka/ella, sri-lanka/first-trip-sri-lanka, sri-lanka/kandy +6
+- https://akmaral.kg/ — HTTP 500 — kyrgyzstan/issyk-kul-and-karakol, kyrgyzstan/kyrgyzstan-7-days, kyrgyzstan/kyrgyzstan-trip-cost +1
+- https://akmaral.kg/contact — HTTP 500 — kyrgyzstan/where-to-stay-kyrgyzstan
+- https://akmaral.kg/rooms/lyuks-2-x-mestnyi — HTTP 500 — kyrgyzstan/issyk-kul-and-karakol, kyrgyzstan/kyrgyzstan-trip-cost, kyrgyzstan/where-to-stay-kyrgyzstan
+- https://akmaral.kg/rooms/standartnyi-2-x-mestnyi-odnokomnatnyi — HTTP 500 — kyrgyzstan/issyk-kul-and-karakol, kyrgyzstan/kyrgyzstan-7-days, kyrgyzstan/kyrgyzstan-trip-cost +1
+- https://archaeology.gov.lk/index.php/sigiriya — timed out — sri-lanka/first-trip-sri-lanka, sri-lanka/sigiriya-and-dambulla, sri-lanka/sri-lanka-10-days +2
+- https://archaeology.gov.lk/index.php/updates/news/anuradhapura-archaeological-museum-temporarily-closed — timed out — sri-lanka/anuradhapura
+- https://bapenda.jakarta.go.id/artikel/berkunjung-ke-museum-bahari-belajar-sejarah-sekaligus-berkontribusi-untuk-jakarta — [Errno 104] Connection reset by peer — indonesia/jakarta
+- https://bapenda.jakarta.go.id/artikel/museum-wayang-jakarta-warisan-budaya-yang-menghidupkan-retribusi-daerah — [Errno 104] Connection reset by peer — indonesia/jakarta, indonesia/where-to-stay-jakarta
+- https://barat.jakarta.go.id/siaran-pers/4495-SP-JAKBAR-08-2026 — [Errno 104] Connection reset by peer — indonesia/jakarta
+- https://berlin.embassy.mn/category/103 — HTTP 523 — mongolia/best-time-mongolia, mongolia/festivals-and-events-mongolia, site/calendar.json (rows[498].source[0].url)
+- https://berlin.embassy.mn/page/464 — HTTP 523 — asia/where-to-go-in-asia-july, asia/where-to-go-in-asia-september, mongolia/best-time-mongolia +9
+- https://bjmoa.cn/trainTimeList_363.html?sline=26 — RemoteDisconnected: Remote end closed connection without response — china/transport-china
+- https://booking.cherdchaitour.com/bus/กรุงเทพมหานคร/ตราด/668670 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-22: ordinal not in range(128) — thailand/koh-chang
+- https://camly.lamdong.gov.vn/chi-tiet-tin-tuc/?param=le-hoi-hoa-mai-anh-dao-da-lat-khai-mac-tu-ngay-16-1-fa8b3375-0fb1-4378-8bf6-927361ec433e — [Errno 101] Network is unreachable — vietnam/da-lat
+- https://ccf.gov.lk/?p=1839 — timed out — sri-lanka/first-trip-sri-lanka, sri-lanka/galle, sri-lanka/sri-lanka-10-days +2
+- https://ccf.gov.lk/heritage-sites/ — timed out — sri-lanka/anuradhapura
+- https://ccf.gov.lk/heritage-sites/anuradhapura/ — timed out — sri-lanka/anuradhapura
+- https://ccf.gov.lk/heritage-sites/dambulla-cave-temple/ — timed out — sri-lanka/sigiriya-and-dambulla
+- https://ccf.gov.lk/heritage-sites/polonnaruwa/ — timed out — sri-lanka/polonnaruwa, sri-lanka/sri-lanka-14-days
+- https://ccf.gov.lk/heritage-sites/sigiriya-rock-fortress/ — timed out — sri-lanka/best-time-sri-lanka, sri-lanka/sigiriya-and-dambulla, sri-lanka/sri-lanka-14-days
+- https://ccf.gov.lk/heritage-sites/temple-of-the-tooth/ — timed out — sri-lanka/first-trip-sri-lanka, sri-lanka/kandy
+- https://ccf.gov.lk/is/index.php — timed out — sri-lanka/anuradhapura, sri-lanka/best-time-sri-lanka, sri-lanka/day-trips-from-kandy +10
+- https://ccf.gov.lk/museums/galle-museum/ — timed out — sri-lanka/galle
+- https://ccf.gov.lk/permission-for-filming-photographs/ — timed out — sri-lanka/polonnaruwa, sri-lanka/sigiriya-and-dambulla
+- https://ccf.gov.lk/ticket-issuance/ — timed out — sri-lanka/anuradhapura, sri-lanka/polonnaruwa, sri-lanka/sigiriya-and-dambulla
+- https://ccf.gov.lk/vsl/destinations — timed out — sri-lanka/kandy, sri-lanka/sigiriya-and-dambulla, sri-lanka/sri-lanka-14-days +1
+- https://ccf.gov.lk/vsl/heritage — timed out — sri-lanka/day-trips-from-kandy, sri-lanka/sigiriya-and-dambulla, sri-lanka/sri-lanka-10-days +4
+- https://ccf.gov.lk/vsl/museums — timed out — sri-lanka/anuradhapura, sri-lanka/galle, sri-lanka/polonnaruwa +1
+- https://ccf.gov.lk/vsl/tickets — timed out — sri-lanka/anuradhapura, sri-lanka/day-trips-from-kandy, sri-lanka/first-trip-sri-lanka +8
+- https://cpcb.nic.in/APPs_CPCB.pdf — [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081) — india/diwali-india, india/health-and-safety-india
+- https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg== — [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081) — india/best-time-india, india/diwali-india, india/health-and-safety-india
+- https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvR3VpZGVsaW5lcy5wZGY= — [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081) — india/best-time-india, india/health-and-safety-india
+- https://db.nagoya-info.jp/en/spot/detail/13/ — [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'db.nagoya-i — japan/nagoya
+- https://dulich.quangninh.gov.vn/Trang/ChiTietTinTuc.aspx?nid=591 — timed out — vietnam/ha-long-bay
+- https://e-services.immigration.gov.ph — timed out — philippines/entry-requirements-philippines
+- https://en.consul.mn/visa/c/82 — HTTP 523 — mongolia/entry-mongolia, mongolia/first-trip-mongolia
+- https://en.consul.mn/visa/c/83 — HTTP 523 — china/beijing-to-ulaanbaatar-2-weeks, mongolia/entry-mongolia, mongolia/first-trip-mongolia +3
+- https://en.grand-hirafu.jp/snow/tickets/ — timeout — japan/niseko
+- https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/3718bbsDetail.do — timed out — south-korea/incheon
+- https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/5228bbsDetail.do — timed out — south-korea/incheon
+- https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/5294bbsDetail.do — timed out — south-korea/incheon
+- https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/6267bbsDetail.do — timed out — south-korea/incheon
+- https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/6307bbsDetail.do — timed out — south-korea/incheon
+- https://enghunan.gov.cn/hneng/Tourism/TourHunan/Zhangjiajie_1/TouristAttractions_12/201607/t20160715_3085568.html — [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1081) — china/zhangjiajie
+- https://english.taichung.gov.tw/1139889/post — _ssl.c:1063: The handshake operation timed out — taiwan/money-taiwan
+- https://english.taichung.gov.tw/798796/post — _ssl.c:1063: The handshake operation timed out — taiwan/money-taiwan
+- https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=104589 — HTTP 400 — south-korea/first-trip-south-korea, south-korea/jongno-seoul, south-korea/seoul +3
+- https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110823 — HTTP 400 — south-korea/day-trips-from-seoul, south-korea/gangneung, south-korea/south-korea-14-days
+- https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=113322 — HTTP 400 — south-korea/cherry-blossom-south-korea
+- https://eticket.petronastwintowers.com.my/ — [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081) — malaysia/first-trip-malaysia, malaysia/kuala-lumpur
+- https://event.visitalmaty.kz/en — timed out — kazakhstan/festivals-and-events-kazakhstan
+- https://fgw.hunan.gov.cn/fgw/xxgk_70899/tzgg/202507/t20250724_33748630.html — [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1081) — china/zhangjiajie
+- https://fgw.hunan.gov.cn/fgw/xxgk_70899/tzgg/202508/t20250825_33782047.html — [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1081) — china/zhangjiajie
+- https://flights.cathaypacific.com/destinations/en_DE/flights-from-frankfurt-to-cebu — timeout — philippines/philippines-trip-cost
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-cebu — timeout — philippines/bohol, philippines/cebu-and-bohol-7-days, philippines/cebu +6
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-denpasar-bali — timeout — indonesia/first-trip-indonesia
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-fukuoka — timeout — japan/fukuoka-to-busan-by-ferry, japan/kyushu-7-days
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-hong-kong — timeout — macau/first-trip-macau, macau/macau-2-days, macau/macau-trip-cost +1
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-kaohsiung — timeout — taiwan/kenting, taiwan/penghu, taiwan/taiwan-10-days +1
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-manila — timeout — philippines/banaue, philippines/boracay, philippines/coron +9
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-osaka — timeout — japan/kansai-5-days, japan/otsu
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-phnom-penh — timeout — cambodia/battambang, cambodia/cambodia-10-days, cambodia/cambodia-14-days +9
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-sapporo — timeout — japan/hokkaido-7-days
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-singapore — timeout — singapore/first-trip-singapore, singapore/katong-joo-chiat, singapore/marina-bay +9
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-taipei — timeout — taiwan/alishan, taiwan/cingjing, taiwan/east-rift-valley +16
+- https://flights.cathaypacific.com/destinations/en_GB/flights-from-london-to-tokyo — timeout — japan/japan-and-korea-2-weeks
+- https://flyasiana.com/C/KR/EN/contents/free-baggage — timeout — south-korea/transport-south-korea
+- https://fuelpass.gic.gov.lk/ — timed out — sri-lanka/transport-sri-lanka
+- https://fzggw.cq.gov.cn/zwgk/zfxxgkml/jgxx/jgzc/202503/t20250324_14434363.html — [Errno 101] Network is unreachable — china/chongqing-and-yangtze
+- https://icrs.gcg.gov.ph/profiles/mciaa/ — timed out — philippines/malapascua
+- https://immigration.gov.ph/faqs/ — [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081) — philippines/entry-requirements-philippines
+- https://immigration.gov.ph/visas/visa-waiver/ — [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081) — philippines/entry-requirements-philippines
