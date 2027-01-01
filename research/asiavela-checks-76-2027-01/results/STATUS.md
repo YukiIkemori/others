@@ -4,10 +4,10 @@
 
 次は期限 D40 の kenya。
 
-保存済み 430 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 433 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
-- 期限 50/92。残り 40–56、63–64、66–70、75–92。
+- 期限 51/92。残り 40–56、63–64、66–70、76–92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
 
@@ -49,7 +49,7 @@
 | [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:19 JST | 94 |
 | [estonia](estonia.jsonl) | 20 | 2 | 0 | 14 | 0 | 4 | 2027-01-01 18:26 JST | 96 D24 D25 D26 D27 D28 D29 |
 | [malta](malta.jsonl) | 13 | 2 | 0 | 9 | 0 | 2 | 2027-01-01 18:29 JST | 97 D58 D59 |
-| [slovenia](slovenia.jsonl) | 10 | 0 | 0 | 8 | 1 | 1 | 2027-01-01 18:22 JST | 98 |
+| [slovenia](slovenia.jsonl) | 13 | 0 | 0 | 11 | 1 | 1 | 2027-01-01 18:29 JST | 98 D75 |
 | [finland](finland.jsonl) | 9 | 2 | 0 | 5 | 0 | 2 | 2027-01-01 18:26 JST | 99 D31 |
 | [bulgaria](bulgaria.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:23 JST | D11 |
 | [cyprus](cyprus.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:24 JST | D18 D19 |
@@ -60,7 +60,7 @@
 | [lithuania](lithuania.jsonl) | 1 | 0 | 0 | 1 | 0 | 0 | 2027-01-01 18:26 JST | D57 |
 | [mauritius](mauritius.jsonl) | 3 | 0 | 0 | 2 | 0 | 1 | 2027-01-01 18:27 JST | D60 D61 D62 |
 | [rwanda](rwanda.jsonl) | 4 | 0 | 0 | 4 | 0 | 0 | 2027-01-01 18:28 JST | D71 D72 D73 D74 |
-| 計 | 430 | 67 | 0 | 264 | 3 | 96 | | |
+| 計 | 433 | 67 | 0 | 267 | 3 | 96 | | |
 
 ## 対象の内訳
 
@@ -78,7 +78,7 @@
 |---|---|---|---|
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
-| 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda | belgium、chile、czechia、estonia |
+| 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia | belgium、chile、czechia、estonia |
 
 ## 照合方法
 
