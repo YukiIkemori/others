@@ -4,11 +4,11 @@
 
 次はリンク L82 の namibia。
 
-保存済み 844 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 849 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
-- リンク 229/313。残り 82、135、141–142、146–148、155–156、158、161–164、167–169、173–174、176–180、184–187、191、193、196–205、210–211、215–216、223–225、240、245、247–248、252–256、259–261、265–268、270、272、275–276、279、281–282、284–285、288–289、291–292、294、296、298–300、302、305–306。
+- リンク 232/313。残り 82、135、141–142、146–148、155–156、158、161–164、167–169、173–174、176–180、184、186–187、191、193、196–205、210–211、215–216、223–225、240、245、247–248、252–256、259–261、265–268、270、272、275–276、279、281、284–285、288–289、291、294、296、298–300、302、305–306。
 - 古い料金 0/33。残り 1–33。
 
 下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
@@ -100,7 +100,8 @@
 | [links-morocco](links-morocco.jsonl) | 3 | 0 | 0 | 0 | 0 | 3 | 2027-01-01 18:51 JST | L175 L273 |
 | [links-brazil](links-brazil.jsonl) | 17 | 0 | 0 | 4 | 0 | 13 | 2027-01-01 18:52 JST | L73 L137 L165 L304 L308 L309 L310 L311 |
 | [links-egypt](links-egypt.jsonl) | 12 | 2 | 0 | 6 | 0 | 4 | 2027-01-01 18:53 JST | L134 L172 |
-| 計 | 844 | 78 | 1 | 431 | 3 | 331 | | |
+| [links-germany](links-germany.jsonl) | 5 | 1 | 0 | 0 | 0 | 4 | 2027-01-01 18:53 JST | L185 L282 L292 |
+| 計 | 849 | 79 | 1 | 431 | 3 | 335 | | |
 
 ## 対象の内訳
 
@@ -119,7 +120,7 @@
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
 | 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae、zimbabwe | belgium、chile、czechia、estonia、kenya、united-kingdom |
-| リンク | turkey、albania、ecuador、costa-rica、botswana、new-zealand、argentina、panama、slovenia、denmark、united-states、estonia、belgium、egypt | peru、poland、armenia、serbia、montenegro、tanzania、romania、mexico、morocco | australia、bulgaria、georgia、sweden、czechia、bolivia、latvia、united-kingdom、malta、fiji、jordan、ireland、brazil |
+| リンク | turkey、albania、ecuador、costa-rica、botswana、new-zealand、argentina、panama、slovenia、denmark、united-states、estonia、belgium、egypt | peru、poland、armenia、serbia、montenegro、tanzania、romania、mexico、morocco、germany | australia、bulgaria、georgia、sweden、czechia、bolivia、latvia、united-kingdom、malta、fiji、jordan、ireland、brazil |
 
 ## 照合方法
 
@@ -127,4 +128,4 @@
 
 最終再照合 2027-01-01 18:51 JST。main は 6d72500960fee99e97f6b0646555dbd63b37735e、Claude 枝は 5ad087a992c5d010ca82a11ec120bd6374ea247b。初回の採用版から対象の英語記事・共通表の該当欄に変更なし。入国表で変更のあった国は前回対象の kyrgyzstan のみ。
 
-others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 68 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
+others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 69 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
