@@ -2,7 +2,7 @@
 
 ## 再開地点
 
-当初の504候補行を保存済み。main 更新の再照合を継続。次は slovenia。
+当初の504候補行を保存済み。main 更新の再照合を継続。次は belgium。
 
 保存済み 1101 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
@@ -61,7 +61,7 @@
 | [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:19 JST | 94 |
 | [estonia](estonia.jsonl) | 20 | 2 | 0 | 14 | 0 | 4 | 2027-01-01 19:17 JST | 96 D24 D25 D26 D27 D28 D29 |
 | [malta](malta.jsonl) | 13 | 2 | 0 | 9 | 0 | 2 | 2027-01-01 18:29 JST | 97 D58 D59 |
-| [slovenia](slovenia.jsonl) | 13 | 0 | 0 | 11 | 1 | 1 | 2027-01-01 18:29 JST | 98 D75 |
+| [slovenia](slovenia.jsonl) | 13 | 0 | 0 | 11 | 1 | 1 | 2027-01-01 19:18 JST | 98 D75 |
 | [finland](finland.jsonl) | 9 | 2 | 0 | 5 | 0 | 2 | 2027-01-01 18:26 JST | 99 D31 |
 | [bulgaria](bulgaria.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:23 JST | D11 |
 | [cyprus](cyprus.jsonl) | 4 | 0 | 0 | 3 | 0 | 1 | 2027-01-01 19:11 JST | D18 D19 F22 |
@@ -100,7 +100,7 @@
 | [links-united-kingdom](links-united-kingdom.jsonl) | 6 | 0 | 0 | 5 | 0 | 1 | 2027-01-01 18:45 JST | L32 L233 L283 |
 | [links-panama](links-panama.jsonl) | 7 | 1 | 0 | 4 | 0 | 2 | 2027-01-01 18:45 JST | L46 L47 L143 L219 |
 | [links-malta](links-malta.jsonl) | 3 | 0 | 0 | 2 | 0 | 1 | 2027-01-01 18:45 JST | L39 L277 L278 |
-| [links-slovenia](links-slovenia.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 18:46 JST | L53 L150 L212 L242 L258 |
+| [links-slovenia](links-slovenia.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 19:18 JST | L53 L150 L212 L242 L258 |
 | [links-denmark](links-denmark.jsonl) | 12 | 0 | 0 | 0 | 0 | 12 | 2027-01-01 19:17 JST | L56 L57 L64 L65 L66 L166 L249 L250 |
 | [links-fiji](links-fiji.jsonl) | 21 | 0 | 0 | 8 | 0 | 13 | 2027-01-01 18:49 JST | L48 L49 L50 L58 L59 L79 L80 L81 L213 L217 L218 L290 |
 | [links-jordan](links-jordan.jsonl) | 1 | 0 | 0 | 1 | 0 | 0 | 2027-01-01 18:49 JST | L61 |
@@ -180,7 +180,7 @@ main 更新で追加の12か国に英文の変更があり、採用版の303記�
 - A班　ireland、czechia、belgium、sweden
 - B班　estonia、hungary、poland、norway
 - C班　denmark、slovenia、malta、finland
-- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland
-- 旧版で保存中、再照合の反映待ち　slovenia、belgium、malta、sweden、norway、finland
+- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia
+- 旧版で保存中、再照合の反映待ち　belgium、malta、sweden、norway、finland
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
