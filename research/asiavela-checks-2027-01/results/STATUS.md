@@ -2,7 +2,7 @@
 
 急ぎ17項目を74件に分けて照合。誤り11、変更予定9、現行のまま29、修正済み6、未確認19。
 
-国別候補の照合は9 / 23か国・地域を保存済み。 次は vietnam。残りは vietnam, hong-kong, malaysia, macau, sri-lanka, china, cambodia, laos, uzbekistan, kazakhstan, kyrgyzstan, bhutan, brunei, mongolia。
+国別候補の照合は10 / 23か国・地域を保存済み。 次は hong-kong。残りは hong-kong, malaysia, macau, sri-lanka, china, cambodia, laos, uzbekistan, kazakhstan, kyrgyzstan, bhutan, brunei, mongolia。
 
 月次は期限15件、料金11件、リンク220件（repeat優先）、手確認103件の順で未着手。シンガポールは月次のみ。
 
@@ -29,4 +29,5 @@
 | taiwan | 国別まで | 24 | 8 | 0 | 9 | 2 | 5 | 2027-01-01 14:41 JST |
 | thailand | 国別まで | 8 | 2 | 0 | 3 | 1 | 2 | 2027-01-01 14:33 JST |
 | uzbekistan | 急ぎのみ | 2 | 1 | 0 | 0 | 1 | 0 | 2027-01-01 14:27 JST |
-| 合計 |  | 222 | 32 | 10 | 102 | 21 | 57 |  |
+| vietnam | 国別まで | 36 | 2 | 0 | 14 | 5 | 15 | 2027-01-01 14:47 JST |
+| 合計 |  | 258 | 34 | 10 | 116 | 26 | 72 |  |
