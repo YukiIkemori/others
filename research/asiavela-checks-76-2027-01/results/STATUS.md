@@ -2,11 +2,11 @@
 
 ## 再開地点
 
-次は leads.md 52行目の new-zealand。
+次は leads.md 54行目の germany。
 
-保存済み 177 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 182 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
-- leads.md の候補は箇条書き66行。完了 40 行、部分完了 2 行（61、63）。未完の行番号は 52, 54, 56, 57, 59, 61, 63, 64, 65, 67, 69, 72, 74, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, 97, 98, 99。
+- leads.md の候補は箇条書き66行。完了 41 行、部分完了 2 行（61、63）。未完の行番号は 54, 56, 57, 59, 61, 63, 64, 65, 67, 69, 72, 74, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, 97, 98, 99。
 - 期限 0/92。残り 1–92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
@@ -31,7 +31,8 @@
 | [spain](spain.jsonl) | 8 | 3 | 0 | 5 | 0 | 0 | 2027-01-01 17:59 JST | 9 10 11 |
 | [france](france.jsonl) | 3 | 0 | 0 | 2 | 0 | 1 | 2027-01-01 17:59 JST | 13 14 |
 | [morocco](morocco.jsonl) | 13 | 1 | 0 | 6 | 0 | 6 | 2027-01-01 18:05 JST | 40 41 42 |
-| 計 | 177 | 25 | 0 | 105 | 1 | 46 | | |
+| [new-zealand](new-zealand.jsonl) | 5 | 1 | 0 | 4 | 0 | 0 | 2027-01-01 18:06 JST | 52 |
+| 計 | 182 | 26 | 0 | 109 | 1 | 46 | | |
 
 ## 対象の内訳
 
@@ -39,7 +40,7 @@
 
 - 候補あり 69 か国　albania、argentina、armenia、australia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、egypt、estonia、fiji、finland、france、french-polynesia、georgia、germany、greece、guatemala、hungary、iceland、ireland、italy、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、mexico、montenegro、morocco、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、portugal、romania、rwanda、serbia、seychelles、slovenia、south-africa、spain、sweden、switzerland、tanzania、turkey、uae、united-kingdom、united-states、zambia、zimbabwe
 - 国別候補なし 7 か国　azerbaijan、bahrain、cuba、dominican-republic、qatar、tunisia、uruguay
-- 候補ありのうち未保存　albania、argentina、armenia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、estonia、fiji、finland、french-polynesia、georgia、germany、greece、guatemala、hungary、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、montenegro、namibia、netherlands、new-zealand、norway、oman、panama、peru、poland、romania、rwanda、serbia、seychelles、slovenia、south-africa、sweden、switzerland、tanzania、zambia、zimbabwe
+- 候補ありのうち未保存　albania、argentina、armenia、austria、belgium、bolivia、botswana、brazil、bulgaria、canada、chile、colombia、costa-rica、croatia、cyprus、czechia、denmark、ecuador、estonia、fiji、finland、french-polynesia、georgia、germany、greece、guatemala、hungary、jamaica、jordan、kenya、latvia、lithuania、madagascar、malta、mauritius、montenegro、namibia、netherlands、norway、oman、panama、peru、poland、romania、rwanda、serbia、seychelles、slovenia、south-africa、sweden、switzerland、tanzania、zambia、zimbabwe
 
 ## 照合方法
 
