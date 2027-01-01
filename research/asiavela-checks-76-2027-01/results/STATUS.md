@@ -4,10 +4,10 @@
 
 次は期限 D1 の argentina。
 
-保存済み 373 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 374 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
-- 期限 9/92。残り 1–4、12–17、20–92。
+- 期限 10/92。残り 1–4、12–17、20、22–92。
 - リンク 0/313。残り 1–313。
 - 古い料金 0/33。残り 1–33。
 
@@ -45,7 +45,7 @@
 | [belgium](belgium.jsonl) | 7 | 0 | 0 | 5 | 0 | 2 | 2027-01-01 18:23 JST | 86 D8 D9 D10 |
 | [hungary](hungary.jsonl) | 12 | 3 | 0 | 9 | 0 | 0 | 2027-01-01 18:17 JST | 88 |
 | [poland](poland.jsonl) | 8 | 2 | 0 | 5 | 0 | 1 | 2027-01-01 18:18 JST | 90 |
-| [denmark](denmark.jsonl) | 6 | 0 | 0 | 3 | 0 | 3 | 2027-01-01 18:18 JST | 92 |
+| [denmark](denmark.jsonl) | 7 | 0 | 0 | 4 | 0 | 3 | 2027-01-01 18:24 JST | 92 D21 |
 | [sweden](sweden.jsonl) | 8 | 0 | 0 | 7 | 0 | 1 | 2027-01-01 18:19 JST | 94 |
 | [estonia](estonia.jsonl) | 10 | 0 | 0 | 9 | 0 | 1 | 2027-01-01 18:19 JST | 96 |
 | [malta](malta.jsonl) | 7 | 1 | 0 | 4 | 0 | 2 | 2027-01-01 18:20 JST | 97 |
@@ -53,7 +53,7 @@
 | [finland](finland.jsonl) | 7 | 1 | 0 | 4 | 0 | 2 | 2027-01-01 18:22 JST | 99 |
 | [bulgaria](bulgaria.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:23 JST | D11 |
 | [cyprus](cyprus.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:24 JST | D18 D19 |
-| 計 | 373 | 61 | 0 | 228 | 3 | 81 | | |
+| 計 | 374 | 61 | 0 | 229 | 3 | 81 | | |
 
 ## 対象の内訳
 
@@ -71,7 +71,7 @@
 |---|---|---|---|
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
-| 期限 | — | austria、bulgaria、cyprus | belgium |
+| 期限 | — | austria、bulgaria、cyprus、denmark | belgium |
 
 ## 照合方法
 
