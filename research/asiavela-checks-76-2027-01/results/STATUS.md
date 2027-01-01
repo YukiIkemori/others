@@ -2,13 +2,13 @@
 
 ## 再開地点
 
-次はリンク L8 の bulgaria。
+次はリンク L10 の georgia。
 
-保存済み 592 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 597 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
-- リンク 51/313。残り 8、10、12–15、17–18、20–28、30–39、44–50、53、56–59、61、64–69、72–75、77、79–82、84–137、139–152、154–170、172–180、182、184–187、189–194、196–207、210–227、231–235、237、240、242、244–261、264–268、270、272–273、275–292、294–313。
+- リンク 54/313。残り 10、12–15、17–18、20–28、30–39、44–50、53、56–59、61、64–69、72–75、77、79–82、84–137、139–152、155–170、172–180、182、184–187、189–194、196–207、210–227、231–235、237、240、242、244–261、264–268、270、272–273、275–286、288–292、294–313。
 - 古い料金 0/33。残り 1–33。
 
 下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
@@ -72,7 +72,8 @@
 | [links-albania](links-albania.jsonl) | 24 | 0 | 0 | 11 | 0 | 13 | 2027-01-01 18:39 JST | L4 L51 L52 L55 L62 L63 L70 L71 L76 L153 L171 L209 L230 L241 |
 | [links-serbia](links-serbia.jsonl) | 6 | 0 | 0 | 2 | 0 | 4 | 2027-01-01 18:39 JST | L9 L40 L41 L42 L43 L183 L274 |
 | [links-ecuador](links-ecuador.jsonl) | 13 | 0 | 0 | 13 | 0 | 0 | 2027-01-01 18:39 JST | L11 L19 L238 L239 |
-| 計 | 592 | 74 | 1 | 358 | 3 | 156 | | |
+| [links-bulgaria](links-bulgaria.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 18:39 JST | L8 L154 L287 |
+| 計 | 597 | 74 | 1 | 358 | 3 | 161 | | |
 
 ## 対象の内訳
 
@@ -91,7 +92,7 @@
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
 | 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae、zimbabwe | belgium、chile、czechia、estonia、kenya、united-kingdom |
-| リンク | turkey、albania、ecuador | peru、poland、armenia、serbia | australia |
+| リンク | turkey、albania、ecuador | peru、poland、armenia、serbia | australia、bulgaria |
 
 ## 照合方法
 
