@@ -4,11 +4,11 @@
 
 次はリンク L3 の australia。
 
-保存済み 520 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 523 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
-- リンク 9/313。残り 3–59、61–77、79–137、139–187、189–235、237–242、244–270、272–313。
+- リンク 12/313。残り 3–4、6–59、61–77、79–82、84–137、139–180、182–187、189–235、237–242、244–270、272–313。
 - 古い料金 0/33。残り 1–33。
 
 下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
@@ -66,7 +66,8 @@
 | [zimbabwe](zimbabwe.jsonl) | 3 | 1 | 0 | 2 | 0 | 0 | 2027-01-01 18:34 JST | D92 |
 | [links-turkey](links-turkey.jsonl) | 4 | 0 | 0 | 0 | 0 | 4 | 2027-01-01 18:36 JST | L1 L188 L271 |
 | [links-peru](links-peru.jsonl) | 8 | 1 | 0 | 3 | 0 | 4 | 2027-01-01 18:37 JST | L2 L60 L78 L138 L236 L243 |
-| 計 | 520 | 71 | 1 | 320 | 3 | 125 | | |
+| [links-poland](links-poland.jsonl) | 3 | 0 | 0 | 0 | 0 | 3 | 2027-01-01 18:37 JST | L5 L83 L181 |
+| 計 | 523 | 71 | 1 | 320 | 3 | 128 | | |
 
 ## 対象の内訳
 
@@ -85,7 +86,7 @@
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
 | 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae、zimbabwe | belgium、chile、czechia、estonia、kenya、united-kingdom |
-| リンク | turkey | peru | — |
+| リンク | turkey | peru、poland | — |
 
 ## 照合方法
 
