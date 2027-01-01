@@ -2,14 +2,14 @@
 
 ## 再開地点
 
-次は料金 F9 の rwanda。
+次は料金 F22 の cyprus。
 
-保存済み 1073 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 1081 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
 - リンク 313/313。残り なし。
-- 古い料金 16/33。残り 9、12–17、21–22、24–27、29、31–33。
+- 古い料金 25/33。残り 22、24–27、29、31–32。
 
 下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
 
@@ -21,7 +21,7 @@
 | leads 残り | 275 | 50 | 0 | 164 | 3 | 58 | 40 |
 | 期限 | 144 | 9 | 1 | 97 | 0 | 37 | 9 |
 | リンク | 526 | 11 | 0 | 171 | 0 | 344 | 11 |
-| 料金 | 39 | 0 | 0 | 34 | 2 | 3 | 0 |
+| 料金 | 47 | 0 | 0 | 41 | 2 | 4 | 0 |
 
 優先調査と leads 残りを合わせて leads.md 66行。期限 D85 は優先調査の united-kingdom-012～015 で再照合し、期限欄に判定を重ねて計上していない。リンクの未確認には、旧URLが開かず代替先で本文と一致したものも含む。
 
@@ -71,7 +71,7 @@
 | [ecuador](ecuador.jsonl) | 2 | 0 | 0 | 2 | 0 | 0 | 2027-01-01 18:26 JST | D22 D23 |
 | [lithuania](lithuania.jsonl) | 1 | 0 | 0 | 1 | 0 | 0 | 2027-01-01 18:26 JST | D57 |
 | [mauritius](mauritius.jsonl) | 3 | 0 | 0 | 2 | 0 | 1 | 2027-01-01 18:27 JST | D60 D61 D62 |
-| [rwanda](rwanda.jsonl) | 4 | 0 | 0 | 4 | 0 | 0 | 2027-01-01 18:28 JST | D71 D72 D73 D74 |
+| [rwanda](rwanda.jsonl) | 12 | 0 | 0 | 11 | 0 | 1 | 2027-01-01 19:11 JST | D71 D72 D73 D74 F9 F12 F13 F14 F15 F16 F17 F21 F33 |
 | [tanzania](tanzania.jsonl) | 6 | 0 | 0 | 3 | 0 | 3 | 2027-01-01 18:31 JST | D81 |
 | [kenya](kenya.jsonl) | 28 | 0 | 0 | 18 | 0 | 10 | 2027-01-01 18:32 JST | D40 D41 D42 D43 D44 D45 D46 D47 D48 D49 D50 D51 D52 D53 D54 D55 D56 |
 | [south-africa](south-africa.jsonl) | 5 | 1 | 0 | 1 | 0 | 3 | 2027-01-01 18:32 JST | D76 |
@@ -146,7 +146,7 @@
 | [brazil](brazil.jsonl) | 5 | 0 | 0 | 2 | 2 | 1 | 2027-01-01 19:08 JST | F10 F11 |
 | [zambia](zambia.jsonl) | 11 | 0 | 0 | 10 | 0 | 1 | 2027-01-01 19:10 JST | F23 |
 | [bolivia](bolivia.jsonl) | 6 | 0 | 0 | 5 | 0 | 1 | 2027-01-01 19:10 JST | F18 F19 F28 |
-| 計 | 1073 | 81 | 1 | 522 | 5 | 464 | | |
+| 計 | 1081 | 81 | 1 | 529 | 5 | 465 | | |
 
 ## 対象の内訳
 
@@ -167,7 +167,7 @@
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
 | 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae、zimbabwe | belgium、chile、czechia、estonia、kenya、united-kingdom |
 | リンク | turkey、albania、ecuador、costa-rica、botswana、new-zealand、argentina、panama、slovenia、denmark、united-states、estonia、belgium、egypt、hungary、croatia、guatemala、italy、austria、kenya、norway、greece | peru、poland、armenia、serbia、montenegro、tanzania、romania、mexico、morocco、germany、finland、french-polynesia、nepal、iceland、jamaica、colombia、oman、south-africa、lithuania、madagascar、spain、france、switzerland | australia、bulgaria、georgia、sweden、czechia、bolivia、latvia、united-kingdom、malta、fiji、jordan、ireland、brazil、namibia、zambia、cyprus、canada、seychelles、chile、uae、rwanda |
-| 料金 | europe、zambia、czechia | — | brazil、bolivia、poland |
+| 料金 | europe、zambia、czechia | rwanda | brazil、bolivia、poland |
 
 ## 照合方法
 
