@@ -2,7 +2,7 @@
 
 ## 再開地点
 
-当初の504候補行を保存済み。main 更新の再照合を継続。次は belgium。
+当初の504候補行を保存済み。main 更新の再照合を継続。次は malta。
 
 保存済み 1101 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
@@ -54,7 +54,7 @@
 | [croatia](croatia.jsonl) | 6 | 0 | 0 | 5 | 0 | 1 | 2027-01-01 18:15 JST | 78 |
 | [norway](norway.jsonl) | 7 | 0 | 0 | 5 | 0 | 2 | 2027-01-01 18:27 JST | 82 D65 |
 | [czechia](czechia.jsonl) | 15 | 1 | 0 | 14 | 0 | 0 | 2027-01-01 19:17 JST | 84 D20 F30 |
-| [belgium](belgium.jsonl) | 7 | 0 | 0 | 5 | 0 | 2 | 2027-01-01 18:23 JST | 86 D8 D9 D10 |
+| [belgium](belgium.jsonl) | 7 | 0 | 0 | 5 | 0 | 2 | 2027-01-01 19:18 JST | 86 D8 D9 D10 |
 | [hungary](hungary.jsonl) | 15 | 3 | 0 | 12 | 0 | 0 | 2027-01-01 19:17 JST | 88 D30 D35 |
 | [poland](poland.jsonl) | 10 | 2 | 0 | 6 | 1 | 1 | 2027-01-01 19:18 JST | 90 F20 |
 | [denmark](denmark.jsonl) | 7 | 0 | 0 | 4 | 0 | 3 | 2027-01-01 19:17 JST | 92 D21 |
@@ -108,7 +108,7 @@
 | [links-united-states](links-united-states.jsonl) | 14 | 0 | 0 | 1 | 0 | 13 | 2027-01-01 18:50 JST | L68 L160 L189 L231 L234 L244 L264 L286 L297 |
 | [links-mexico](links-mexico.jsonl) | 61 | 1 | 0 | 8 | 0 | 52 | 2027-01-01 18:51 JST | L33 L34 L35 L36 L37 L69 L84 L85 L86 L87 L88 L89 L90 L91 L92 L93 L94 L95 L96 L97 L98 L99 L100 L101 L102 L103 L104 L105 L106 L107 L108 L109 L110 L111 L112 L113 L114 L115 L116 L117 L118 L119 L120 L121 L122 L123 L124 L125 L126 L127 L128 L129 L130 L131 L132 L144 L207 L226 L227 L235 L246 |
 | [links-estonia](links-estonia.jsonl) | 1 | 0 | 0 | 0 | 0 | 1 | 2027-01-01 18:51 JST | L75 |
-| [links-belgium](links-belgium.jsonl) | 2 | 0 | 0 | 1 | 0 | 1 | 2027-01-01 18:51 JST | L133 L140 |
+| [links-belgium](links-belgium.jsonl) | 2 | 0 | 0 | 1 | 0 | 1 | 2027-01-01 19:18 JST | L133 L140 |
 | [links-morocco](links-morocco.jsonl) | 3 | 0 | 0 | 0 | 0 | 3 | 2027-01-01 18:51 JST | L175 L273 |
 | [links-brazil](links-brazil.jsonl) | 17 | 0 | 0 | 4 | 0 | 13 | 2027-01-01 18:52 JST | L73 L137 L165 L304 L308 L309 L310 L311 |
 | [links-egypt](links-egypt.jsonl) | 12 | 2 | 0 | 6 | 0 | 4 | 2027-01-01 18:53 JST | L134 L172 |
@@ -180,7 +180,7 @@ main 更新で追加の12か国に英文の変更があり、採用版の303記�
 - A班　ireland、czechia、belgium、sweden
 - B班　estonia、hungary、poland、norway
 - C班　denmark、slovenia、malta、finland
-- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia
-- 旧版で保存中、再照合の反映待ち　belgium、malta、sweden、norway、finland
+- 更新後の再照合を保存済み　ireland、estonia、denmark、hungary、czechia、poland、slovenia、belgium
+- 旧版で保存中、再照合の反映待ち　malta、sweden、norway、finland
 
 others 起点 2f6fc7d660c99f9053ce41e797a8a0924a84f378。前回の d3f968ad2b67dd532dd989c30a2e36bdf53edb27 の838件と発表調査は今回の件数に含めない。3班が調査し統括が検収、国別に直列保存。独立再確認済みの A・B の wrong / will_change は 71 件。current_en は先頭の該当欄からの連続引用。guides と fields は同じ順に対応する。
