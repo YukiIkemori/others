@@ -4,11 +4,11 @@
 
 次はリンク L173 の rwanda。
 
-保存済み 991 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
+保存済み 998 件。未確認は実査済みで、理由は各行の note に記載。作業中の下書きは集計外。未保存の確定判定はなし。契約残量は取得不能で不明。
 
 - leads.md の候補は箇条書き66行。完了 66 行、部分完了 0 行（なし）。未完の行番号は なし。
 - 期限 92/92。残り なし。
-- リンク 302/313。残り 173、177–180、252–254、260、279、291。
+- リンク 308/313。残り 173、177–180。
 - 古い料金 0/33。残り 1–33。
 
 下表の番号は leads.md の行番号。61a はマデイラの閉鎖、63a はプラヤ・デル・カルメンの衛生料。後半の 61b はフェリー、63b はバカラル。月次の D・L・F は期限、リンク、料金それぞれの先頭を1とした番号。複数の事実を分けるため判定数と候補行数は異なる。
@@ -20,7 +20,7 @@
 | 優先調査（安全・元日） | 89 | 11 | 0 | 56 | 0 | 22 | 11 |
 | leads 残り | 275 | 50 | 0 | 164 | 3 | 58 | 40 |
 | 期限 | 144 | 9 | 1 | 97 | 0 | 37 | 9 |
-| リンク | 483 | 11 | 0 | 169 | 0 | 303 | 11 |
+| リンク | 490 | 11 | 0 | 170 | 0 | 309 | 11 |
 
 優先調査と leads 残りを合わせて leads.md 66行。期限 D85 は優先調査の united-kingdom-012～015 で再照合し、期限欄に判定を重ねて計上していない。リンクの未確認には、旧URLが開かず代替先で本文と一致したものも含む。
 
@@ -139,7 +139,8 @@
 | [links-kenya](links-kenya.jsonl) | 27 | 0 | 0 | 11 | 0 | 16 | 2027-01-01 19:02 JST | L169 L196 L205 L245 L247 L270 L284 L288 |
 | [links-norway](links-norway.jsonl) | 5 | 0 | 0 | 0 | 0 | 5 | 2027-01-01 19:02 JST | L191 L193 L300 |
 | [links-greece](links-greece.jsonl) | 4 | 0 | 0 | 0 | 0 | 4 | 2027-01-01 19:04 JST | L215 L225 L266 |
-| 計 | 991 | 81 | 1 | 486 | 3 | 420 | | |
+| [links-switzerland](links-switzerland.jsonl) | 7 | 0 | 0 | 1 | 0 | 6 | 2027-01-01 19:04 JST | L252 L253 L254 L260 L279 L291 |
+| 計 | 998 | 81 | 1 | 487 | 3 | 426 | | |
 
 ## 対象の内訳
 
@@ -159,7 +160,7 @@
 | 優先項目 | iceland、egypt、united-states | australia、uae、united-kingdom | portugal、ireland、turkey、mexico |
 | leads 残り | italy、united-kingdom、egypt、australia、switzerland、mexico、iceland、croatia、belgium、denmark、malta | spain、united-states、morocco、new-zealand、greece、peru、netherlands、norway、hungary、sweden、slovenia | france、turkey、uae、germany、portugal、canada、austria、czechia、poland、estonia、finland |
 | 期限 | argentina、colombia、ecuador、finland、greece、ireland、malta、morocco、peru、south-africa | austria、bulgaria、cyprus、denmark、hungary、france、italy、lithuania、mauritius、norway、rwanda、slovenia、spain、united-states、tanzania、uae、zimbabwe | belgium、chile、czechia、estonia、kenya、united-kingdom |
-| リンク | turkey、albania、ecuador、costa-rica、botswana、new-zealand、argentina、panama、slovenia、denmark、united-states、estonia、belgium、egypt、hungary、croatia、guatemala、italy、austria、kenya、norway、greece | peru、poland、armenia、serbia、montenegro、tanzania、romania、mexico、morocco、germany、finland、french-polynesia、nepal、iceland、jamaica、colombia、oman、south-africa、lithuania、madagascar、spain、france | australia、bulgaria、georgia、sweden、czechia、bolivia、latvia、united-kingdom、malta、fiji、jordan、ireland、brazil、namibia、zambia、cyprus、canada、seychelles、chile、uae |
+| リンク | turkey、albania、ecuador、costa-rica、botswana、new-zealand、argentina、panama、slovenia、denmark、united-states、estonia、belgium、egypt、hungary、croatia、guatemala、italy、austria、kenya、norway、greece | peru、poland、armenia、serbia、montenegro、tanzania、romania、mexico、morocco、germany、finland、french-polynesia、nepal、iceland、jamaica、colombia、oman、south-africa、lithuania、madagascar、spain、france、switzerland | australia、bulgaria、georgia、sweden、czechia、bolivia、latvia、united-kingdom、malta、fiji、jordan、ireland、brazil、namibia、zambia、cyprus、canada、seychelles、chile、uae |
 
 ## 照合方法
 
