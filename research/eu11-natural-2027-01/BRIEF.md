@@ -23,15 +23,20 @@ Never run `apply`. Save after every 2-3 guides so that nothing is lost if you ar
    (visa, cost, how many days, when to go). A page title must not get noticeably longer.
 4. **Source reports and work notes**: "the tourist board lists ...", "in our check", "the edition", "the budget is in", "as a comparison" -> state the fact.
    KEEP who says it for government warnings, disputed claims and an operator's promises.
-5. Local typography and one form of each place name inside a guide.
+5. Local typography (but leave number spacing such as 10% or S$45 alone) and one form of each place name inside a guide.
 
 ## Leave alone
 Numbers, prices, currencies, dates, times, names, conditions, hedges, negations, warnings, hotel names, links and their order, number of `**`, table shape,
-`{placeholders}`. Add no fact. A sentence that is clear and natural stays as it is: no matters of taste.
+`{placeholders}`. Every number the English writes in digits stays in digits (24 hours = "24 Stunden", never "rund um die Uhr"; ratio 4:1 stays); never put two numbers
+side by side ("Highway 2 205 km"). Add no fact. A sentence that is clear and natural stays as it is: no matters of taste.
 
 ## Form of address (keep it everywhere)
 de Sie · fr vous · es tú · it voi · pt European Portuguese (autocarro, comboio, pequeno-almoço) with the form the guides already use ·
 nl je · pl ty form (zarezerwuj, możesz) · sv du · da du · no du (bokmål) · fi sinä form (varaa, voit)
+
+## Dates
+Write a full date the way this language does in prose, month in words ("14. Oktober 2026", "14 octobre 2026"); an ISO date in the text (2026-10-14) becomes that, with
+` ## FACT iso`. In narrow table cells keep the short form that the table already uses.
 
 ## Reply
 Only: number of edits; then, one line each, mistranslations or contradictions you could NOT settle (slug, line). No summary.
